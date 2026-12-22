@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "automatizacion-de-procesos",
+  "variables": {
+    "activeNav": "servicios",
+    "activePageNav": "servicios"
+  }
+}

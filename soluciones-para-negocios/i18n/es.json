@@ -40,7 +40,8 @@
       "businessFaqQuestion3Text": "Describe cómo haces hoy la tarea, quién la realiza, cuántas sucursales intervienen y dónde están los datos. Un ejemplo del flujo ayuda a definir entregables y prioridades.",
       "businessEndTitle": "Elige la tarea que quieres mejorar",
       "businessEndLead": "Cuéntanos qué pasa desde que empieza esa tarea hasta que se completa. Revisamos contigo cómo medir el resultado de una primera versión.",
-      "businessEndLink": "Consultar una solución a medida"
+      "businessEndLink": "Consultar una solución a medida",
+      "applicationFlow": "Aplicaciones para almacén"
     }
   }
 }

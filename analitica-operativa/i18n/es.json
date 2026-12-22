@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "analitica-operativa",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "flowLabel": "Datos y analítica de operación",
+      "flowTitle": "¿Cuánto tarda un pedido en llegar a almacén?",
+      "flowLead": "Relacionamos el folio de Ventas con la orden del ERP y la primera salida. Así puedes localizar la espera por sucursal y revisar el pedido que la explica.",
+      "flowBack": "Consultoría para distribuidoras",
+      "flowDemo": "Probar la simulación",
+      "orderSlipKey2": "Autorización",
+      "orderSlipValue2": "09:10",
+      "orderSlipKey4": "Alta en ERP",
+      "orderSlipValue4": "09:18",
+      "orderSlipKey6": "Primera salida",
+      "orderSlipValue6": "09:58",
+      "orderSlipLabel": "Tiempo hasta la primera salida",
+      "orderSlipNumber": "48 min",
+      "orderSlipNote": "Ejemplo ficticio",
+      "flowHeading": "Un indicador que se pueda reconstruir",
+      "flowStepsItem0Index": "01",
+      "flowStepsItem0Title": "Definir el reloj",
+      "flowStepsItem0Text": "Operaciones elige el inicio y el cierre. En el ejemplo transcurren 8 minutos hasta el alta y 40 más hasta la salida. Las entregas siguientes se miden aparte.",
+      "flowStepsItem1Index": "02",
+      "flowStepsItem1Title": "Conciliar antes de sumar",
+      "flowStepsItem1Text": "Unimos cotización y orden por referencia y versión. Los avisos repetidos se agrupan. Un pedido sin hora de salida queda pendiente y no cuenta como una entrega inmediata.",
+      "flowStepsItem2Index": "03",
+      "flowStepsItem2Title": "Asignar la revisión",
+      "flowStepsItem2Text": "El responsable puede abrir los folios detrás del indicador, separar faltantes de demoras de autorización y revisar al cierre del turno las diferencias entre fuentes.",
+      "moreTitle": "En el mismo proceso",
+      "nextinventario": "Existencias por sucursal",
+      "nextapps": "Aplicaciones empresariales a medida",
+      "nexterp": "Integración de pedidos con ERP",
+      "endTitle": "Reproducir el cálculo para una sucursal",
+      "endLead": "Entregamos el diccionario del indicador, la conciliación y una vista de excepciones. TI y Operaciones deben poder reconstruir el mismo intervalo desde los registros de origen.",
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
+    }
+  }
+}

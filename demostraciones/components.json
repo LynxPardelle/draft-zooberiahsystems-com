@@ -1,0 +1,4598 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "demostraciones",
+  "components": [
+    {
+      "id": "ordercotizacionProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 6%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordercotizacionStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercotizacionStep"
+    },
+    {
+      "id": "ordercotizacionHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercotizacionHeading"
+    },
+    {
+      "id": "ordercotizacionCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercotizacionCount"
+    },
+    {
+      "id": "ordercotizacionRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercotizacionRef"
+    },
+    {
+      "id": "ordercotizacionText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercotizacionText"
+    },
+    {
+      "id": "ordercotizacionGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reabrir C-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_version,location,demostraciones;setScopeValue:paso,version;focusElementById:paso-version"
+    },
+    {
+      "id": "ordercotizacionActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordercotizacionGo"
+        ]
+      }
+    },
+    {
+      "id": "ordercotizacion",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordercotizacionProgress",
+          "ordercotizacionStep",
+          "ordercotizacionHeading",
+          "ordercotizacionCount",
+          "ordercotizacionRef",
+          "ordercotizacionText",
+          "ordercotizacionActions"
+        ],
+        "id": "paso-cotizacion",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,cotizacion"
+    },
+    {
+      "id": "orderversionProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 12%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderversionStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderversionStep"
+    },
+    {
+      "id": "orderversionHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderversionHeading"
+    },
+    {
+      "id": "orderversionCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderversionCount"
+    },
+    {
+      "id": "orderversionRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderversionRef"
+    },
+    {
+      "id": "orderversionText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderversionText"
+    },
+    {
+      "id": "orderversionGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Confirmar 12 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_orden,location,demostraciones;setScopeValue:paso,orden;focusElementById:paso-orden"
+    },
+    {
+      "id": "orderversionReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderversionActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderversionGo",
+          "orderversionReset"
+        ]
+      }
+    },
+    {
+      "id": "orderversion",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderversionProgress",
+          "orderversionStep",
+          "orderversionHeading",
+          "orderversionCount",
+          "orderversionRef",
+          "orderversionText",
+          "orderversionActions"
+        ],
+        "id": "paso-version",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,version"
+    },
+    {
+      "id": "orderordenProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 18%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderordenStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderordenStep"
+    },
+    {
+      "id": "orderordenHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderordenHeading"
+    },
+    {
+      "id": "orderordenCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderordenCount"
+    },
+    {
+      "id": "orderordenRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderordenRef"
+    },
+    {
+      "id": "orderordenText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderordenText"
+    },
+    {
+      "id": "orderordenGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reenviar las 12 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_reenvio,location,demostraciones;setScopeValue:paso,reenvio;focusElementById:paso-reenvio"
+    },
+    {
+      "id": "orderordenReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderordenActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderordenGo",
+          "orderordenReset"
+        ]
+      }
+    },
+    {
+      "id": "orderorden",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderordenProgress",
+          "orderordenStep",
+          "orderordenHeading",
+          "orderordenCount",
+          "orderordenRef",
+          "orderordenText",
+          "orderordenActions"
+        ],
+        "id": "paso-orden",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,orden"
+    },
+    {
+      "id": "orderreenvioProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 24%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderreenvioStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderreenvioStep"
+    },
+    {
+      "id": "orderreenvioHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderreenvioHeading"
+    },
+    {
+      "id": "orderreenvioCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderreenvioCount"
+    },
+    {
+      "id": "orderreenvioRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderreenvioRef"
+    },
+    {
+      "id": "orderreenvioText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderreenvioText"
+    },
+    {
+      "id": "orderreenvioGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Solicitar 15 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_revision,location,demostraciones;setScopeValue:paso,revision;focusElementById:paso-revision"
+    },
+    {
+      "id": "orderreenvioReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderreenvioActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderreenvioGo",
+          "orderreenvioReset"
+        ]
+      }
+    },
+    {
+      "id": "orderreenvio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderreenvioProgress",
+          "orderreenvioStep",
+          "orderreenvioHeading",
+          "orderreenvioCount",
+          "orderreenvioRef",
+          "orderreenvioText",
+          "orderreenvioActions"
+        ],
+        "id": "paso-reenvio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,reenvio"
+    },
+    {
+      "id": "orderrevisionProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 30%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderrevisionStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrevisionStep"
+    },
+    {
+      "id": "orderrevisionHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrevisionHeading"
+    },
+    {
+      "id": "orderrevisionCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrevisionCount"
+    },
+    {
+      "id": "orderrevisionRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrevisionRef"
+    },
+    {
+      "id": "orderrevisionText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrevisionText"
+    },
+    {
+      "id": "orderrevisionGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Autorizar 15 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_aprobado,location,demostraciones;setScopeValue:paso,aprobado;focusElementById:paso-aprobado"
+    },
+    {
+      "id": "orderrevisionOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Conservar 12 cajas",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_original,location,demostraciones;setScopeValue:paso,original;focusElementById:paso-original"
+    },
+    {
+      "id": "orderrevisionReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderrevisionActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderrevisionGo",
+          "orderrevisionOther",
+          "orderrevisionReset"
+        ]
+      }
+    },
+    {
+      "id": "orderrevision",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderrevisionProgress",
+          "orderrevisionStep",
+          "orderrevisionHeading",
+          "orderrevisionCount",
+          "orderrevisionRef",
+          "orderrevisionText",
+          "orderrevisionActions"
+        ],
+        "id": "paso-revision",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,revision"
+    },
+    {
+      "id": "orderaprobadoProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 36%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderaprobadoStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaprobadoStep"
+    },
+    {
+      "id": "orderaprobadoHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaprobadoHeading"
+    },
+    {
+      "id": "orderaprobadoCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaprobadoCount"
+    },
+    {
+      "id": "orderaprobadoRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaprobadoRef"
+    },
+    {
+      "id": "orderaprobadoText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaprobadoText"
+    },
+    {
+      "id": "orderaprobadoGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Cancelar O-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cancelada,location,demostraciones;setScopeValue:paso,cancelada;focusElementById:paso-cancelada"
+    },
+    {
+      "id": "orderaprobadoReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderaprobadoActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderaprobadoGo",
+          "orderaprobadoReset"
+        ]
+      }
+    },
+    {
+      "id": "orderaprobado",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderaprobadoProgress",
+          "orderaprobadoStep",
+          "orderaprobadoHeading",
+          "orderaprobadoCount",
+          "orderaprobadoRef",
+          "orderaprobadoText",
+          "orderaprobadoActions"
+        ],
+        "id": "paso-aprobado",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,aprobado"
+    },
+    {
+      "id": "ordercanceladaProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 42%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordercanceladaStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercanceladaStep"
+    },
+    {
+      "id": "ordercanceladaHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercanceladaHeading"
+    },
+    {
+      "id": "ordercanceladaCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercanceladaCount"
+    },
+    {
+      "id": "ordercanceladaRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercanceladaRef"
+    },
+    {
+      "id": "ordercanceladaText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercanceladaText"
+    },
+    {
+      "id": "ordercanceladaGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Confirmar 15 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_nueva,location,demostraciones;setScopeValue:paso,nueva;focusElementById:paso-nueva"
+    },
+    {
+      "id": "ordercanceladaReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordercanceladaActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordercanceladaGo",
+          "ordercanceladaReset"
+        ]
+      }
+    },
+    {
+      "id": "ordercancelada",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordercanceladaProgress",
+          "ordercanceladaStep",
+          "ordercanceladaHeading",
+          "ordercanceladaCount",
+          "ordercanceladaRef",
+          "ordercanceladaText",
+          "ordercanceladaActions"
+        ],
+        "id": "paso-cancelada",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,cancelada"
+    },
+    {
+      "id": "ordernuevaProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 48%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordernuevaStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordernuevaStep"
+    },
+    {
+      "id": "ordernuevaHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordernuevaHeading"
+    },
+    {
+      "id": "ordernuevaCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordernuevaCount"
+    },
+    {
+      "id": "ordernuevaRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordernuevaRef"
+    },
+    {
+      "id": "ordernuevaText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordernuevaText"
+    },
+    {
+      "id": "ordernuevaGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Aceptar O-105",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_quince,location,demostraciones;setScopeValue:paso,quince;focusElementById:paso-quince"
+    },
+    {
+      "id": "ordernuevaReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordernuevaActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordernuevaGo",
+          "ordernuevaReset"
+        ]
+      }
+    },
+    {
+      "id": "ordernueva",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordernuevaProgress",
+          "ordernuevaStep",
+          "ordernuevaHeading",
+          "ordernuevaCount",
+          "ordernuevaRef",
+          "ordernuevaText",
+          "ordernuevaActions"
+        ],
+        "id": "paso-nueva",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,nueva"
+    },
+    {
+      "id": "orderoriginalProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 54%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderoriginalStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderoriginalStep"
+    },
+    {
+      "id": "orderoriginalHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderoriginalHeading"
+    },
+    {
+      "id": "orderoriginalCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderoriginalCount"
+    },
+    {
+      "id": "orderoriginalRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderoriginalRef"
+    },
+    {
+      "id": "orderoriginalText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderoriginalText"
+    },
+    {
+      "id": "orderoriginalGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Aceptar O-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_doce,location,demostraciones;setScopeValue:paso,doce;focusElementById:paso-doce"
+    },
+    {
+      "id": "orderoriginalReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderoriginalActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderoriginalGo",
+          "orderoriginalReset"
+        ]
+      }
+    },
+    {
+      "id": "orderoriginal",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderoriginalProgress",
+          "orderoriginalStep",
+          "orderoriginalHeading",
+          "orderoriginalCount",
+          "orderoriginalRef",
+          "orderoriginalText",
+          "orderoriginalActions"
+        ],
+        "id": "paso-original",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,original"
+    },
+    {
+      "id": "orderquinceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderquinceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderquinceStep"
+    },
+    {
+      "id": "orderquinceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderquinceHeading"
+    },
+    {
+      "id": "orderquinceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderquinceCount"
+    },
+    {
+      "id": "orderquinceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderquinceRef"
+    },
+    {
+      "id": "orderquinceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderquinceText"
+    },
+    {
+      "id": "orderquinceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Registrar 8 de 15",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_siete,location,demostraciones;setScopeValue:paso,siete;focusElementById:paso-siete"
+    },
+    {
+      "id": "orderquinceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderquinceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderquinceGo",
+          "orderquinceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderquince",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderquinceProgress",
+          "orderquinceStep",
+          "orderquinceHeading",
+          "orderquinceCount",
+          "orderquinceRef",
+          "orderquinceText",
+          "orderquinceActions"
+        ],
+        "id": "paso-quince",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,quince"
+    },
+    {
+      "id": "orderdoceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 66%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderdoceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceStep"
+    },
+    {
+      "id": "orderdoceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceHeading"
+    },
+    {
+      "id": "orderdoceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceCount"
+    },
+    {
+      "id": "orderdoceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceRef"
+    },
+    {
+      "id": "orderdoceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceText"
+    },
+    {
+      "id": "orderdoceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Registrar 8 de 12",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cuatro,location,demostraciones;setScopeValue:paso,cuatro;focusElementById:paso-cuatro"
+    },
+    {
+      "id": "orderdoceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderdoceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderdoceGo",
+          "orderdoceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderdoce",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderdoceProgress",
+          "orderdoceStep",
+          "orderdoceHeading",
+          "orderdoceCount",
+          "orderdoceRef",
+          "orderdoceText",
+          "orderdoceActions"
+        ],
+        "id": "paso-doce",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,doce"
+    },
+    {
+      "id": "ordersieteProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 72%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordersieteStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersieteStep"
+    },
+    {
+      "id": "ordersieteHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersieteHeading"
+    },
+    {
+      "id": "ordersieteCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersieteCount"
+    },
+    {
+      "id": "ordersieteRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersieteRef"
+    },
+    {
+      "id": "ordersieteText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersieteText"
+    },
+    {
+      "id": "ordersieteGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Probar un total de 16",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_limiteQuince,location,demostraciones;setScopeValue:paso,limiteQuince;focusElementById:paso-limiteQuince"
+    },
+    {
+      "id": "ordersieteReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordersieteActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordersieteGo",
+          "ordersieteReset"
+        ]
+      }
+    },
+    {
+      "id": "ordersiete",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordersieteProgress",
+          "ordersieteStep",
+          "ordersieteHeading",
+          "ordersieteCount",
+          "ordersieteRef",
+          "ordersieteText",
+          "ordersieteActions"
+        ],
+        "id": "paso-siete",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,siete"
+    },
+    {
+      "id": "ordercuatroProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 78%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordercuatroStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroStep"
+    },
+    {
+      "id": "ordercuatroHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroHeading"
+    },
+    {
+      "id": "ordercuatroCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroCount"
+    },
+    {
+      "id": "ordercuatroRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroRef"
+    },
+    {
+      "id": "ordercuatroText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroText"
+    },
+    {
+      "id": "ordercuatroGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Probar un total de 13",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_limiteDoce,location,demostraciones;setScopeValue:paso,limiteDoce;focusElementById:paso-limiteDoce"
+    },
+    {
+      "id": "ordercuatroReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordercuatroActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordercuatroGo",
+          "ordercuatroReset"
+        ]
+      }
+    },
+    {
+      "id": "ordercuatro",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordercuatroProgress",
+          "ordercuatroStep",
+          "ordercuatroHeading",
+          "ordercuatroCount",
+          "ordercuatroRef",
+          "ordercuatroText",
+          "ordercuatroActions"
+        ],
+        "id": "paso-cuatro",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,cuatro"
+    },
+    {
+      "id": "orderlimiteQuinceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 84%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderlimiteQuinceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteQuinceStep"
+    },
+    {
+      "id": "orderlimiteQuinceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteQuinceHeading"
+    },
+    {
+      "id": "orderlimiteQuinceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteQuinceCount"
+    },
+    {
+      "id": "orderlimiteQuinceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteQuinceRef"
+    },
+    {
+      "id": "orderlimiteQuinceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteQuinceText"
+    },
+    {
+      "id": "orderlimiteQuinceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Completar 15 de 15",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_finQuince,location,demostraciones;setScopeValue:paso,finQuince;focusElementById:paso-finQuince"
+    },
+    {
+      "id": "orderlimiteQuinceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderlimiteQuinceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderlimiteQuinceGo",
+          "orderlimiteQuinceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderlimiteQuince",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderlimiteQuinceProgress",
+          "orderlimiteQuinceStep",
+          "orderlimiteQuinceHeading",
+          "orderlimiteQuinceCount",
+          "orderlimiteQuinceRef",
+          "orderlimiteQuinceText",
+          "orderlimiteQuinceActions"
+        ],
+        "id": "paso-limiteQuince",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,limiteQuince"
+    },
+    {
+      "id": "orderlimiteDoceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 90%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderlimiteDoceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteDoceStep"
+    },
+    {
+      "id": "orderlimiteDoceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteDoceHeading"
+    },
+    {
+      "id": "orderlimiteDoceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteDoceCount"
+    },
+    {
+      "id": "orderlimiteDoceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteDoceRef"
+    },
+    {
+      "id": "orderlimiteDoceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlimiteDoceText"
+    },
+    {
+      "id": "orderlimiteDoceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Completar 12 de 12",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_finDoce,location,demostraciones;setScopeValue:paso,finDoce;focusElementById:paso-finDoce"
+    },
+    {
+      "id": "orderlimiteDoceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderlimiteDoceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderlimiteDoceGo",
+          "orderlimiteDoceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderlimiteDoce",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderlimiteDoceProgress",
+          "orderlimiteDoceStep",
+          "orderlimiteDoceHeading",
+          "orderlimiteDoceCount",
+          "orderlimiteDoceRef",
+          "orderlimiteDoceText",
+          "orderlimiteDoceActions"
+        ],
+        "id": "paso-limiteDoce",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,limiteDoce"
+    },
+    {
+      "id": "orderfinQuinceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 100%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderfinQuinceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceStep"
+    },
+    {
+      "id": "orderfinQuinceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceHeading"
+    },
+    {
+      "id": "orderfinQuinceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceCount"
+    },
+    {
+      "id": "orderfinQuinceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceRef"
+    },
+    {
+      "id": "orderfinQuinceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceText"
+    },
+    {
+      "id": "orderfinQuinceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderfinQuinceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderfinQuinceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderfinQuince",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderfinQuinceProgress",
+          "orderfinQuinceStep",
+          "orderfinQuinceHeading",
+          "orderfinQuinceCount",
+          "orderfinQuinceRef",
+          "orderfinQuinceText",
+          "orderfinQuinceActions"
+        ],
+        "id": "paso-finQuince",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,finQuince"
+    },
+    {
+      "id": "orderfinDoceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 100%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderfinDoceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinDoceStep"
+    },
+    {
+      "id": "orderfinDoceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinDoceHeading"
+    },
+    {
+      "id": "orderfinDoceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinDoceCount"
+    },
+    {
+      "id": "orderfinDoceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinDoceRef"
+    },
+    {
+      "id": "orderfinDoceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinDoceText"
+    },
+    {
+      "id": "orderfinDoceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderfinDoceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderfinDoceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderfinDoce",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderfinDoceProgress",
+          "orderfinDoceStep",
+          "orderfinDoceHeading",
+          "orderfinDoceCount",
+          "orderfinDoceRef",
+          "orderfinDoceText",
+          "orderfinDoceActions"
+        ],
+        "id": "paso-finDoce",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "orderSimulator",
+      "type": "interaction-scope",
+      "config": {
+        "tag": "div",
+        "scopeId": "orderSimulator",
+        "initialValues": {
+          "paso": "cotizacion"
+        },
+        "classes": "ank-width-100per ank-boxSizing-borderMINbox ank-bg-HASH041c22 ank-padding-20px ank-padding-md-32px ank-borderTop-3px__solid__accentColor",
+        "components": [
+          "ordercotizacion",
+          "orderversion",
+          "orderorden",
+          "orderreenvio",
+          "orderrevision",
+          "orderaprobado",
+          "ordercancelada",
+          "ordernueva",
+          "orderoriginal",
+          "orderquince",
+          "orderdoce",
+          "ordersiete",
+          "ordercuatro",
+          "orderlimiteQuince",
+          "orderlimiteDoce",
+          "orderfinQuince",
+          "orderfinDoce"
+        ]
+      }
+    },
+    {
+      "id": "demoKicker",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.demoKicker"
+    },
+    {
+      "id": "demoTitle",
+      "type": "text",
+      "config": {
+        "tag": "h1",
+        "classes": "zPageTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.demoTitle"
+    },
+    {
+      "id": "demoLead",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zLead",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.demoLead"
+    },
+    {
+      "id": "demoLimit",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.demoLimit"
+    },
+    {
+      "id": "quickNav",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Otros ejercicios por problema",
+        "classes": "zTextLink ank-color-linkColor ank-fontSize-1rem ank-cursor-pointer ank-bg-transparent ank-border-none ank-p-0"
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,quickNav,location,demostraciones;skipToMain:ejercicios"
+    },
+    {
+      "id": "demoIntro",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "demoKicker",
+          "demoTitle",
+          "demoLead",
+          "demoLimit",
+          "quickNav"
+        ]
+      }
+    },
+    {
+      "id": "demoGrid",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zSplit",
+        "components": [
+          "demoIntro",
+          "orderSimulator"
+        ]
+      }
+    },
+    {
+      "id": "demoHero",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "ank-paddingInline-24px ank-paddingInline-md-40px ank-paddingBlock-28px ank-paddingBlock-lg-64px",
+        "components": [
+          "demoGrid"
+        ],
+        "id": "pedido",
+        "styles": {
+          "background": "radial-gradient(ellipse at 76% 55%, #063138 0%, transparent 54%), linear-gradient(125deg, #00171c, #000 62%)"
+        }
+      }
+    },
+    {
+      "id": "problemPicker",
+      "type": "input",
+      "config": {
+        "fieldId": "problem",
+        "controlType": "button-group",
+        "label": "Elige un problema de operación",
+        "value": "lotes",
+        "options": [
+          {
+            "value": "lotes",
+            "label": "Inventario"
+          },
+          {
+            "value": "manual",
+            "label": "Procedimientos"
+          },
+          {
+            "value": "visitas",
+            "label": "Visitas"
+          },
+          {
+            "value": "sedes",
+            "label": "Mantenimiento"
+          },
+          {
+            "value": "curso",
+            "label": "Capacitación"
+          },
+          {
+            "value": "abonos",
+            "label": "Conciliación"
+          },
+          {
+            "value": "entrega",
+            "label": "Aceptación de software"
+          },
+          {
+            "value": "empaque",
+            "label": "Portal B2B"
+          }
+        ],
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-12px",
+        "labelClasses": "ank-color-titleColor ank-fontWeight-700",
+        "optionContainerClasses": "zActions",
+        "optionClasses": "ank-cursor-pointer ank-bg-transparent ank-color-white ank-border-1px__solid__HASH668388 ank-borderRadius-3px ank-paddingInline-16px ank-paddingBlock-12px ank-minHeight-46px ank-fontSize-1rem ank-fontWeight-600 ank-bgHover-HASH14323A ank-outlineFocus-2px__solid__accentColor ank-outlineOffsetFocus-4px ank-transition-backgroundMINcolor__180ms__ease",
+        "activeOptionClasses": "ank-bg-HASH17434A ank-borderColor-accentColor ank-color-linkColor"
+      }
+    },
+    {
+      "id": "caselotesBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesBrand"
+    },
+    {
+      "id": "caselotesTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesTitle"
+    },
+    {
+      "id": "caselotesContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesContext"
+    },
+    {
+      "id": "caselotesInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caselotesBrand",
+          "caselotesTitle",
+          "caselotesContext"
+        ]
+      }
+    },
+    {
+      "id": "caselotesMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesMode"
+    },
+    {
+      "id": "caselotesLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Retirar 4 de A",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caselotes_opcionA,location,demostraciones;setScopeValue:lotes,opcionA;focusElementById:lotes-opcionA"
+    },
+    {
+      "id": "caselotesRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Retirar 3 de A",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caselotes_opcionB,location,demostraciones;setScopeValue:lotes,opcionB;focusElementById:lotes-opcionB"
+    },
+    {
+      "id": "caselotesChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "caselotesLeft",
+          "caselotesRight"
+        ]
+      }
+    },
+    {
+      "id": "caselotesinicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caselotesChoices"
+        ],
+        "id": "lotes-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.lotes,inicio"
+    },
+    {
+      "id": "caselotesopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesopcionAChoice"
+    },
+    {
+      "id": "caselotesopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesopcionAText"
+    },
+    {
+      "id": "caselotesopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caselotes_inicio,location,demostraciones;setScopeValue:lotes,inicio;focusElementById:lotes-inicio"
+    },
+    {
+      "id": "caselotesopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caselotesopcionAChoice",
+          "caselotesopcionAText",
+          "caselotesopcionAAgain"
+        ],
+        "id": "lotes-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.lotes,opcionA"
+    },
+    {
+      "id": "caselotesopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesopcionBChoice"
+    },
+    {
+      "id": "caselotesopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caselotesopcionBText"
+    },
+    {
+      "id": "caselotesopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caselotes_inicio,location,demostraciones;setScopeValue:lotes,inicio;focusElementById:lotes-inicio"
+    },
+    {
+      "id": "caselotesopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caselotesopcionBChoice",
+          "caselotesopcionBText",
+          "caselotesopcionBAgain"
+        ],
+        "id": "lotes-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.lotes,opcionB"
+    },
+    {
+      "id": "caselotesAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caselotesMode",
+          "caselotesinicio",
+          "caselotesopcionA",
+          "caselotesopcionB"
+        ]
+      }
+    },
+    {
+      "id": "caselotes",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "caselotesInfo",
+          "caselotesAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,lotes"
+    },
+    {
+      "id": "casemanualBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualBrand"
+    },
+    {
+      "id": "casemanualTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualTitle"
+    },
+    {
+      "id": "casemanualContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualContext"
+    },
+    {
+      "id": "casemanualInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casemanualBrand",
+          "casemanualTitle",
+          "casemanualContext"
+        ]
+      }
+    },
+    {
+      "id": "casemanualMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualMode"
+    },
+    {
+      "id": "casemanualLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Quién autoriza el cambio",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casemanual_opcionA,location,demostraciones;setScopeValue:manual,opcionA;focusElementById:manual-opcionA"
+    },
+    {
+      "id": "casemanualRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Horario de devoluciones",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casemanual_opcionB,location,demostraciones;setScopeValue:manual,opcionB;focusElementById:manual-opcionB"
+    },
+    {
+      "id": "casemanualChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "casemanualLeft",
+          "casemanualRight"
+        ]
+      }
+    },
+    {
+      "id": "casemanualinicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casemanualChoices"
+        ],
+        "id": "manual-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.manual,inicio"
+    },
+    {
+      "id": "casemanualopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualopcionAChoice"
+    },
+    {
+      "id": "casemanualopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualopcionAText"
+    },
+    {
+      "id": "casemanualopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casemanual_inicio,location,demostraciones;setScopeValue:manual,inicio;focusElementById:manual-inicio"
+    },
+    {
+      "id": "casemanualopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casemanualopcionAChoice",
+          "casemanualopcionAText",
+          "casemanualopcionAAgain"
+        ],
+        "id": "manual-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.manual,opcionA"
+    },
+    {
+      "id": "casemanualopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualopcionBChoice"
+    },
+    {
+      "id": "casemanualopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casemanualopcionBText"
+    },
+    {
+      "id": "casemanualopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casemanual_inicio,location,demostraciones;setScopeValue:manual,inicio;focusElementById:manual-inicio"
+    },
+    {
+      "id": "casemanualopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casemanualopcionBChoice",
+          "casemanualopcionBText",
+          "casemanualopcionBAgain"
+        ],
+        "id": "manual-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.manual,opcionB"
+    },
+    {
+      "id": "casemanualAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casemanualMode",
+          "casemanualinicio",
+          "casemanualopcionA",
+          "casemanualopcionB"
+        ]
+      }
+    },
+    {
+      "id": "casemanual",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "casemanualInfo",
+          "casemanualAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,manual"
+    },
+    {
+      "id": "casevisitasBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasBrand"
+    },
+    {
+      "id": "casevisitasTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasTitle"
+    },
+    {
+      "id": "casevisitasContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasContext"
+    },
+    {
+      "id": "casevisitasInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casevisitasBrand",
+          "casevisitasTitle",
+          "casevisitasContext"
+        ]
+      }
+    },
+    {
+      "id": "casevisitasMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasMode"
+    },
+    {
+      "id": "casevisitasLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Probar a las 9:30",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casevisitas_opcionA,location,demostraciones;setScopeValue:visitas,opcionA;focusElementById:visitas-opcionA"
+    },
+    {
+      "id": "casevisitasRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Probar a las 10:00",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casevisitas_opcionB,location,demostraciones;setScopeValue:visitas,opcionB;focusElementById:visitas-opcionB"
+    },
+    {
+      "id": "casevisitasChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "casevisitasLeft",
+          "casevisitasRight"
+        ]
+      }
+    },
+    {
+      "id": "casevisitasinicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casevisitasChoices"
+        ],
+        "id": "visitas-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.visitas,inicio"
+    },
+    {
+      "id": "casevisitasopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasopcionAChoice"
+    },
+    {
+      "id": "casevisitasopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasopcionAText"
+    },
+    {
+      "id": "casevisitasopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casevisitas_inicio,location,demostraciones;setScopeValue:visitas,inicio;focusElementById:visitas-inicio"
+    },
+    {
+      "id": "casevisitasopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casevisitasopcionAChoice",
+          "casevisitasopcionAText",
+          "casevisitasopcionAAgain"
+        ],
+        "id": "visitas-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.visitas,opcionA"
+    },
+    {
+      "id": "casevisitasopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasopcionBChoice"
+    },
+    {
+      "id": "casevisitasopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casevisitasopcionBText"
+    },
+    {
+      "id": "casevisitasopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casevisitas_inicio,location,demostraciones;setScopeValue:visitas,inicio;focusElementById:visitas-inicio"
+    },
+    {
+      "id": "casevisitasopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casevisitasopcionBChoice",
+          "casevisitasopcionBText",
+          "casevisitasopcionBAgain"
+        ],
+        "id": "visitas-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.visitas,opcionB"
+    },
+    {
+      "id": "casevisitasAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casevisitasMode",
+          "casevisitasinicio",
+          "casevisitasopcionA",
+          "casevisitasopcionB"
+        ]
+      }
+    },
+    {
+      "id": "casevisitas",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "casevisitasInfo",
+          "casevisitasAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,visitas"
+    },
+    {
+      "id": "casesedesBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesBrand"
+    },
+    {
+      "id": "casesedesTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesTitle"
+    },
+    {
+      "id": "casesedesContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesContext"
+    },
+    {
+      "id": "casesedesInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casesedesBrand",
+          "casesedesTitle",
+          "casesedesContext"
+        ]
+      }
+    },
+    {
+      "id": "casesedesMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesMode"
+    },
+    {
+      "id": "casesedesLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Revisar Puebla",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casesedes_opcionA,location,demostraciones;setScopeValue:sedes,opcionA;focusElementById:sedes-opcionA"
+    },
+    {
+      "id": "casesedesRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Revisar Querétaro",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casesedes_opcionB,location,demostraciones;setScopeValue:sedes,opcionB;focusElementById:sedes-opcionB"
+    },
+    {
+      "id": "casesedesChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "casesedesLeft",
+          "casesedesRight"
+        ]
+      }
+    },
+    {
+      "id": "casesedesinicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casesedesChoices"
+        ],
+        "id": "sedes-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.sedes,inicio"
+    },
+    {
+      "id": "casesedesopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesopcionAChoice"
+    },
+    {
+      "id": "casesedesopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesopcionAText"
+    },
+    {
+      "id": "casesedesopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casesedes_inicio,location,demostraciones;setScopeValue:sedes,inicio;focusElementById:sedes-inicio"
+    },
+    {
+      "id": "casesedesopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casesedesopcionAChoice",
+          "casesedesopcionAText",
+          "casesedesopcionAAgain"
+        ],
+        "id": "sedes-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.sedes,opcionA"
+    },
+    {
+      "id": "casesedesopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesopcionBChoice"
+    },
+    {
+      "id": "casesedesopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casesedesopcionBText"
+    },
+    {
+      "id": "casesedesopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casesedes_inicio,location,demostraciones;setScopeValue:sedes,inicio;focusElementById:sedes-inicio"
+    },
+    {
+      "id": "casesedesopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casesedesopcionBChoice",
+          "casesedesopcionBText",
+          "casesedesopcionBAgain"
+        ],
+        "id": "sedes-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.sedes,opcionB"
+    },
+    {
+      "id": "casesedesAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casesedesMode",
+          "casesedesinicio",
+          "casesedesopcionA",
+          "casesedesopcionB"
+        ]
+      }
+    },
+    {
+      "id": "casesedes",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "casesedesInfo",
+          "casesedesAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,sedes"
+    },
+    {
+      "id": "casecursoBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoBrand"
+    },
+    {
+      "id": "casecursoTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoTitle"
+    },
+    {
+      "id": "casecursoContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoContext"
+    },
+    {
+      "id": "casecursoInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casecursoBrand",
+          "casecursoTitle",
+          "casecursoContext"
+        ]
+      }
+    },
+    {
+      "id": "casecursoMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoMode"
+    },
+    {
+      "id": "casecursoLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "31 de diciembre",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casecurso_opcionA,location,demostraciones;setScopeValue:curso,opcionA;focusElementById:curso-opcionA"
+    },
+    {
+      "id": "casecursoRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "1 de enero siguiente",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casecurso_opcionB,location,demostraciones;setScopeValue:curso,opcionB;focusElementById:curso-opcionB"
+    },
+    {
+      "id": "casecursoChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "casecursoLeft",
+          "casecursoRight"
+        ]
+      }
+    },
+    {
+      "id": "casecursoinicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casecursoChoices"
+        ],
+        "id": "curso-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.curso,inicio"
+    },
+    {
+      "id": "casecursoopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoopcionAChoice"
+    },
+    {
+      "id": "casecursoopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoopcionAText"
+    },
+    {
+      "id": "casecursoopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casecurso_inicio,location,demostraciones;setScopeValue:curso,inicio;focusElementById:curso-inicio"
+    },
+    {
+      "id": "casecursoopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casecursoopcionAChoice",
+          "casecursoopcionAText",
+          "casecursoopcionAAgain"
+        ],
+        "id": "curso-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.curso,opcionA"
+    },
+    {
+      "id": "casecursoopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoopcionBChoice"
+    },
+    {
+      "id": "casecursoopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.casecursoopcionBText"
+    },
+    {
+      "id": "casecursoopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,casecurso_inicio,location,demostraciones;setScopeValue:curso,inicio;focusElementById:curso-inicio"
+    },
+    {
+      "id": "casecursoopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "casecursoopcionBChoice",
+          "casecursoopcionBText",
+          "casecursoopcionBAgain"
+        ],
+        "id": "curso-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.curso,opcionB"
+    },
+    {
+      "id": "casecursoAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "casecursoMode",
+          "casecursoinicio",
+          "casecursoopcionA",
+          "casecursoopcionB"
+        ]
+      }
+    },
+    {
+      "id": "casecurso",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "casecursoInfo",
+          "casecursoAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,curso"
+    },
+    {
+      "id": "caseabonosBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosBrand"
+    },
+    {
+      "id": "caseabonosTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosTitle"
+    },
+    {
+      "id": "caseabonosContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosContext"
+    },
+    {
+      "id": "caseabonosInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caseabonosBrand",
+          "caseabonosTitle",
+          "caseabonosContext"
+        ]
+      }
+    },
+    {
+      "id": "caseabonosMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosMode"
+    },
+    {
+      "id": "caseabonosLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Revisar AB-201",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseabonos_opcionA,location,demostraciones;setScopeValue:abonos,opcionA;focusElementById:abonos-opcionA"
+    },
+    {
+      "id": "caseabonosRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Revisar AB-202",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseabonos_opcionB,location,demostraciones;setScopeValue:abonos,opcionB;focusElementById:abonos-opcionB"
+    },
+    {
+      "id": "caseabonosChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "caseabonosLeft",
+          "caseabonosRight"
+        ]
+      }
+    },
+    {
+      "id": "caseabonosinicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseabonosChoices"
+        ],
+        "id": "abonos-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.abonos,inicio"
+    },
+    {
+      "id": "caseabonosopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosopcionAChoice"
+    },
+    {
+      "id": "caseabonosopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosopcionAText"
+    },
+    {
+      "id": "caseabonosopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseabonos_inicio,location,demostraciones;setScopeValue:abonos,inicio;focusElementById:abonos-inicio"
+    },
+    {
+      "id": "caseabonosopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseabonosopcionAChoice",
+          "caseabonosopcionAText",
+          "caseabonosopcionAAgain"
+        ],
+        "id": "abonos-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.abonos,opcionA"
+    },
+    {
+      "id": "caseabonosopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosopcionBChoice"
+    },
+    {
+      "id": "caseabonosopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseabonosopcionBText"
+    },
+    {
+      "id": "caseabonosopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseabonos_inicio,location,demostraciones;setScopeValue:abonos,inicio;focusElementById:abonos-inicio"
+    },
+    {
+      "id": "caseabonosopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseabonosopcionBChoice",
+          "caseabonosopcionBText",
+          "caseabonosopcionBAgain"
+        ],
+        "id": "abonos-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.abonos,opcionB"
+    },
+    {
+      "id": "caseabonosAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caseabonosMode",
+          "caseabonosinicio",
+          "caseabonosopcionA",
+          "caseabonosopcionB"
+        ]
+      }
+    },
+    {
+      "id": "caseabonos",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "caseabonosInfo",
+          "caseabonosAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,abonos"
+    },
+    {
+      "id": "caseentregaBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaBrand"
+    },
+    {
+      "id": "caseentregaTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaTitle"
+    },
+    {
+      "id": "caseentregaContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaContext"
+    },
+    {
+      "id": "caseentregaInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caseentregaBrand",
+          "caseentregaTitle",
+          "caseentregaContext"
+        ]
+      }
+    },
+    {
+      "id": "caseentregaMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaMode"
+    },
+    {
+      "id": "caseentregaLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver primera revisión",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseentrega_opcionA,location,demostraciones;setScopeValue:entrega,opcionA;focusElementById:entrega-opcionA"
+    },
+    {
+      "id": "caseentregaRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver segunda revisión",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseentrega_opcionB,location,demostraciones;setScopeValue:entrega,opcionB;focusElementById:entrega-opcionB"
+    },
+    {
+      "id": "caseentregaChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "caseentregaLeft",
+          "caseentregaRight"
+        ]
+      }
+    },
+    {
+      "id": "caseentregainicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseentregaChoices"
+        ],
+        "id": "entrega-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.entrega,inicio"
+    },
+    {
+      "id": "caseentregaopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaopcionAChoice"
+    },
+    {
+      "id": "caseentregaopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaopcionAText"
+    },
+    {
+      "id": "caseentregaopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseentrega_inicio,location,demostraciones;setScopeValue:entrega,inicio;focusElementById:entrega-inicio"
+    },
+    {
+      "id": "caseentregaopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseentregaopcionAChoice",
+          "caseentregaopcionAText",
+          "caseentregaopcionAAgain"
+        ],
+        "id": "entrega-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.entrega,opcionA"
+    },
+    {
+      "id": "caseentregaopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaopcionBChoice"
+    },
+    {
+      "id": "caseentregaopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseentregaopcionBText"
+    },
+    {
+      "id": "caseentregaopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseentrega_inicio,location,demostraciones;setScopeValue:entrega,inicio;focusElementById:entrega-inicio"
+    },
+    {
+      "id": "caseentregaopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseentregaopcionBChoice",
+          "caseentregaopcionBText",
+          "caseentregaopcionBAgain"
+        ],
+        "id": "entrega-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.entrega,opcionB"
+    },
+    {
+      "id": "caseentregaAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caseentregaMode",
+          "caseentregainicio",
+          "caseentregaopcionA",
+          "caseentregaopcionB"
+        ]
+      }
+    },
+    {
+      "id": "caseentrega",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "caseentregaInfo",
+          "caseentregaAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,entrega"
+    },
+    {
+      "id": "caseempaqueBrand",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueBrand"
+    },
+    {
+      "id": "caseempaqueTitle",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueTitle"
+    },
+    {
+      "id": "caseempaqueContext",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueContext"
+    },
+    {
+      "id": "caseempaqueInfo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caseempaqueBrand",
+          "caseempaqueTitle",
+          "caseempaqueContext"
+        ]
+      }
+    },
+    {
+      "id": "caseempaqueMode",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueMode"
+    },
+    {
+      "id": "caseempaqueLeft",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Cajas de 6 rollos",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseempaque_opcionA,location,demostraciones;setScopeValue:empaque,opcionA;focusElementById:empaque-opcionA"
+    },
+    {
+      "id": "caseempaqueRight",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Cajas de 12 rollos",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseempaque_opcionB,location,demostraciones;setScopeValue:empaque,opcionB;focusElementById:empaque-opcionB"
+    },
+    {
+      "id": "caseempaqueChoices",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "caseempaqueLeft",
+          "caseempaqueRight"
+        ]
+      }
+    },
+    {
+      "id": "caseempaqueinicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseempaqueChoices"
+        ],
+        "id": "empaque-inicio",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.empaque,inicio"
+    },
+    {
+      "id": "caseempaqueopcionAChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueopcionAChoice"
+    },
+    {
+      "id": "caseempaqueopcionAText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueopcionAText"
+    },
+    {
+      "id": "caseempaqueopcionAAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseempaque_inicio,location,demostraciones;setScopeValue:empaque,inicio;focusElementById:empaque-inicio"
+    },
+    {
+      "id": "caseempaqueopcionA",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseempaqueopcionAChoice",
+          "caseempaqueopcionAText",
+          "caseempaqueopcionAAgain"
+        ],
+        "id": "empaque-opcionA",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.empaque,opcionA"
+    },
+    {
+      "id": "caseempaqueopcionBChoice",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueopcionBChoice"
+    },
+    {
+      "id": "caseempaqueopcionBText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.caseempaqueopcionBText"
+    },
+    {
+      "id": "caseempaqueopcionBAgain",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a probar",
+        "classes": "zSecondaryAction ank-color-titleColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,caseempaque_inicio,location,demostraciones;setScopeValue:empaque,inicio;focusElementById:empaque-inicio"
+    },
+    {
+      "id": "caseempaqueopcionB",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseempaqueopcionBChoice",
+          "caseempaqueopcionBText",
+          "caseempaqueopcionBAgain"
+        ],
+        "id": "empaque-opcionB",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      },
+      "condition": "all:scopeEq,values.empaque,opcionB"
+    },
+    {
+      "id": "caseempaqueAction",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "caseempaqueMode",
+          "caseempaqueinicio",
+          "caseempaqueopcionA",
+          "caseempaqueopcionB"
+        ]
+      }
+    },
+    {
+      "id": "caseempaque",
+      "type": "container",
+      "config": {
+        "tag": "article",
+        "classes": "zRow ank-width-100per ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "caseempaqueInfo",
+          "caseempaqueAction"
+        ]
+      },
+      "condition": "all:scopeEq,values.problem,empaque"
+    },
+    {
+      "id": "quickTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.quickTitle"
+    },
+    {
+      "id": "quickDescription",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.quickDescription"
+    },
+    {
+      "id": "quickScope",
+      "type": "interaction-scope",
+      "config": {
+        "tag": "div",
+        "scopeId": "quickScope",
+        "classes": "zProse ank-width-100per ank-gap-24px",
+        "components": [
+          "problemPicker",
+          "caselotes",
+          "casemanual",
+          "casevisitas",
+          "casesedes",
+          "casecurso",
+          "caseabonos",
+          "caseentrega",
+          "caseempaque"
+        ],
+        "initialValues": {
+          "problem": "lotes",
+          "lotes": "inicio",
+          "manual": "inicio",
+          "visitas": "inicio",
+          "sedes": "inicio",
+          "curso": "inicio",
+          "abonos": "inicio",
+          "entrega": "inicio",
+          "empaque": "inicio"
+        }
+      }
+    },
+    {
+      "id": "quickCasesInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zProse ank-gap-24px",
+        "components": [
+          "quickTitle",
+          "quickDescription",
+          "quickScope"
+        ]
+      }
+    },
+    {
+      "id": "quickCases",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection zBand",
+        "components": [
+          "quickCasesInner"
+        ],
+        "id": "ejercicios",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      }
+    },
+    {
+      "id": "demoHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.demoHeading"
+    },
+    {
+      "id": "sample0Link",
+      "type": "link",
+      "config": {
+        "href": "/servicios/integracion-pedidos-erp",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample0Link",
+      "eventInstructions": "trackEvent:nav_click,navigation,erp,location,demostraciones"
+    },
+    {
+      "id": "sample0Name",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zEyebrow",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample0Name"
+    },
+    {
+      "id": "sample0Problem",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample0Problem"
+    },
+    {
+      "id": "sample0Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "sample0Name",
+          "sample0Problem"
+        ]
+      }
+    },
+    {
+      "id": "sample0Description",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample0Description"
+    },
+    {
+      "id": "sample0Detail",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "sample0Description",
+          "sample0Link"
+        ]
+      }
+    },
+    {
+      "id": "sample0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "sample0Head",
+          "sample0Detail"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "sample1Link",
+      "type": "link",
+      "config": {
+        "href": "/tiendas-en-linea",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample1Link",
+      "eventInstructions": "trackEvent:nav_click,navigation,portal,location,demostraciones"
+    },
+    {
+      "id": "sample1Name",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zEyebrow",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample1Name"
+    },
+    {
+      "id": "sample1Problem",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample1Problem"
+    },
+    {
+      "id": "sample1Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "sample1Name",
+          "sample1Problem"
+        ]
+      }
+    },
+    {
+      "id": "sample1Description",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample1Description"
+    },
+    {
+      "id": "sample1Detail",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "sample1Description",
+          "sample1Link"
+        ]
+      }
+    },
+    {
+      "id": "sample1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "sample1Head",
+          "sample1Detail"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "sample2Link",
+      "type": "link",
+      "config": {
+        "href": "https://roadmap2u.com/#product",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Explorar el árbol de ejemplo (se abre en una pestaña nueva)"
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample2Link",
+      "eventInstructions": "trackEvent:nav_click,navigation,roadmap,location,demostraciones"
+    },
+    {
+      "id": "sample2Name",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zEyebrow",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample2Name"
+    },
+    {
+      "id": "sample2Problem",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample2Problem"
+    },
+    {
+      "id": "sample2Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "sample2Name",
+          "sample2Problem"
+        ]
+      }
+    },
+    {
+      "id": "sample2Description",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample2Description"
+    },
+    {
+      "id": "sample2Detail",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "sample2Description",
+          "sample2Link"
+        ]
+      }
+    },
+    {
+      "id": "sample2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "sample2Head",
+          "sample2Detail"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "sample3Link",
+      "type": "link",
+      "config": {
+        "href": "https://clasesdemusica.zoolandingpage.com.mx/prueba/pentatonica-la-menor-primera-posicion/",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Probar el ejercicio de guitarra (se abre en una pestaña nueva)"
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample3Link",
+      "eventInstructions": "trackEvent:nav_click,navigation,gtr,location,demostraciones"
+    },
+    {
+      "id": "sample3Name",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zEyebrow",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample3Name"
+    },
+    {
+      "id": "sample3Problem",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample3Problem"
+    },
+    {
+      "id": "sample3Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "sample3Name",
+          "sample3Problem"
+        ]
+      }
+    },
+    {
+      "id": "sample3Description",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample3Description"
+    },
+    {
+      "id": "sample3Detail",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "sample3Description",
+          "sample3Link"
+        ]
+      }
+    },
+    {
+      "id": "sample3",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "sample3Head",
+          "sample3Detail"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "sample4Link",
+      "type": "link",
+      "config": {
+        "href": "https://despensalista.com/",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Conocer DespensaLista (se abre en una pestaña nueva)"
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample4Link",
+      "eventInstructions": "trackEvent:nav_click,navigation,despensa,location,demostraciones"
+    },
+    {
+      "id": "sample4Name",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zEyebrow",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample4Name"
+    },
+    {
+      "id": "sample4Problem",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample4Problem"
+    },
+    {
+      "id": "sample4Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "sample4Name",
+          "sample4Problem"
+        ]
+      }
+    },
+    {
+      "id": "sample4Description",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.sample4Description"
+    },
+    {
+      "id": "sample4Detail",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "sample4Description",
+          "sample4Link"
+        ]
+      }
+    },
+    {
+      "id": "sample4",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "sample4Head",
+          "sample4Detail"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "demoItems",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zList",
+        "components": [
+          "sample0",
+          "sample1",
+          "sample2",
+          "sample3",
+          "sample4"
+        ],
+        "role": "list"
+      }
+    },
+    {
+      "id": "demoBack",
+      "type": "link",
+      "config": {
+        "href": "/servicios/consultoria-b2b",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.demoBack",
+      "eventInstructions": "trackEvent:nav_click,navigation,hub,location,demostraciones"
+    },
+    {
+      "id": "demoListInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zProse ank-gap-24px",
+        "components": [
+          "demoHeading",
+          "demoItems",
+          "demoBack"
+        ]
+      }
+    },
+    {
+      "id": "demoList",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection zBand",
+        "components": [
+          "demoListInner"
+        ],
+        "id": "aplicaciones"
+      }
+    },
+    {
+      "id": "endTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.endTitle"
+    },
+    {
+      "id": "endLead",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.endLead"
+    },
+    {
+      "id": "evaluateFlow",
+      "type": "link",
+      "config": {
+        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20evaluar%20el%20flujo%20de%20cotizaci%C3%B3n%20a%20pedido%20con%20Operaciones%20y%20TI.%20%C2%BFPodemos%20revisar%20un%20ejemplo%20ficticio%3F",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "text": "",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Evaluar el flujo con Operaciones y TI por WhatsApp (se abre en una pestaña nueva)"
+      },
+      "valueInstructions": "set:config.text,i18n,page.evaluateFlow",
+      "eventInstructions": "trackEvent:whatsapp_click,cta,evaluar_flujo,location,demostraciones"
+    },
+    {
+      "id": "flowCloseInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zProse ank-gap-24px",
+        "components": [
+          "endTitle",
+          "endLead",
+          "evaluateFlow"
+        ]
+      }
+    },
+    {
+      "id": "flowClose",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection",
+        "components": [
+          "flowCloseInner"
+        ],
+        "id": "evaluacion"
+      }
+    },
+    {
+      "id": "flowMain",
+      "type": "container",
+      "config": {
+        "tag": "main",
+        "classes": "zMain",
+        "components": [
+          "demoHero",
+          "quickCases",
+          "demoList",
+          "flowClose"
+        ],
+        "id": "main-content",
+        "tabindex": -1
+      }
+    }
+  ]
+}

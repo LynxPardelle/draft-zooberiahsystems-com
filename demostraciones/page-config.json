@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "demostraciones",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Demostraciones de aplicaciones para operaciones B2B | ZooBeriah Systems",
+    "description": "Prueba una simulación de cotización y pedido con reenvío, cambio autorizado y entrega parcial. Explora aplicaciones propias por problema operativo.",
+    "canonical": "https://zooberiahsystems.com/demostraciones",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Demostraciones de aplicaciones para operaciones B2B | ZooBeriah Systems",
+      "description": "Prueba una simulación de cotización y pedido con reenvío, cambio autorizado y entrega parcial. Explora aplicaciones propias por problema operativo.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Demostraciones de aplicaciones para operaciones B2B | ZooBeriah Systems",
+      "description": "Prueba una simulación de cotización y pedido con reenvío, cambio autorizado y entrega parcial. Explora aplicaciones propias por problema operativo.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://zooberiahsystems.com/demostraciones#catalogo",
+        "name": "Demostraciones de aplicaciones para operaciones B2B",
+        "description": "Prueba una simulación de cotización y pedido con reenvío, cambio autorizado y entrega parcial. Explora aplicaciones propias por problema operativo.",
+        "url": "https://zooberiahsystems.com/demostraciones",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "pedido",
+      "ejercicios",
+      "aplicaciones",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

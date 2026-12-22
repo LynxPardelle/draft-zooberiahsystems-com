@@ -6,10 +6,8 @@
   "dictionary": {
     "page": {
       "storeEyebrow": "Comercio electrónico",
-      "storeTitle": "Tiendas en línea a medida",
-      "storeLead": "Diseñamos y desarrollamos tu tienda según lo que vendes y cómo operas. Escríbenos directamente por WhatsApp para definir qué necesita tu negocio y cotizar el proyecto.",
-      "storeHeroContact": "Cotizar por WhatsApp",
-      "storeHeroContactLabel": "Cotizar por WhatsApp (se abre en una pestaña nueva)",
+      "storeTitle": "Tiendas en línea y portales B2B",
+      "storeLead": "Diseñamos tu tienda según lo que vendes, cómo cobras y cómo entregas. Para compras recurrentes por cuenta, revisamos también las reglas de autorización y el inventario.",
       "storeScopeTitle": "Qué podemos definir para tu tienda",
       "storeScopeLead": "Revisamos cómo compran tus clientes y cómo atiende los pedidos tu equipo. Con esa información acordamos qué entra en la primera versión.",
       "storeCatalogTitle": "Catálogo y fichas de producto",
@@ -28,7 +26,15 @@
       "storeStartTitle": "Cuéntanos qué quieres vender",
       "storeStartBody": "En tu mensaje, dinos qué productos vendes, cómo recibes pedidos hoy y cómo haces las entregas. Si ya tienes un catálogo o una tienda, comparte el enlace.",
       "storeStartContact": "Hablar con ZooBeriah Systems por WhatsApp",
-      "storeStartContactLabel": "Hablar con ZooBeriah Systems por WhatsApp (se abre en una pestaña nueva)"
+      "storeStartContactLabel": "Hablar con ZooBeriah Systems por WhatsApp (se abre en una pestaña nueva)",
+      "portalKicker": "Distribución mayorista",
+      "portalTitle": "¿Cuándo conviene un portal B2B?",
+      "portalLead": "Si tus compradores repiten pedidos, define primero qué catálogo y condiciones le corresponden a cada cuenta. El comprador arma la solicitud y la persona autorizada la confirma.",
+      "portalCheck": "Prueba dos cuentas con la misma referencia. Cada una debe ver solo sus condiciones. Antes de prometer la entrega, valida el saldo reservado por sucursal y confirma que el ERP asignó un solo folio.",
+      "portalDemo": "Simular un pedido mayorista",
+      "portalStock": "Existencias por sucursal",
+      "portalRoute": "Integración de pedidos con ERP",
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
     }
   }
 }

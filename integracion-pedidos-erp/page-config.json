@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "integracion-pedidos-erp",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Integración de pedidos con ERP para distribuidoras | ZooBeriah Systems",
+    "description": "Conecta ventas, ERP y almacén. Define cómo reconocer reenvíos, conciliar respuestas perdidas y revisar cambios antes de preparar un pedido.",
+    "canonical": "https://zooberiahsystems.com/servicios/integracion-pedidos-erp",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Integración de pedidos con ERP para distribuidoras | ZooBeriah Systems",
+      "description": "Conecta ventas, ERP y almacén. Define cómo reconocer reenvíos, conciliar respuestas perdidas y revisar cambios antes de preparar un pedido.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Integración de pedidos con ERP para distribuidoras | ZooBeriah Systems",
+      "description": "Conecta ventas, ERP y almacén. Define cómo reconocer reenvíos, conciliar respuestas perdidas y revisar cambios antes de preparar un pedido.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://zooberiahsystems.com/servicios/integracion-pedidos-erp#servicio",
+        "name": "Integración de pedidos con ERP para distribuidoras",
+        "description": "Conecta ventas, ERP y almacén. Define cómo reconocer reenvíos, conciliar respuestas perdidas y revisar cambios antes de preparar un pedido.",
+        "url": "https://zooberiahsystems.com/servicios/integracion-pedidos-erp",
+        "serviceType": "Integración de pedidos con ERP",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://zooberiahsystems.com/#organization",
+          "name": "ZooBeriah Systems",
+          "url": "https://zooberiahsystems.com/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "https://zooberiahsystems.com/servicios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Consultoría B2B",
+            "item": "https://zooberiahsystems.com/servicios/consultoria-b2b"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Integración de pedidos con ERP",
+            "item": "https://zooberiahsystems.com/servicios/integracion-pedidos-erp"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "situacion",
+      "proceso",
+      "relacionados",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

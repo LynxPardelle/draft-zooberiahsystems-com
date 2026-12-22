@@ -37,10 +37,15 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.offerContact",
       "config": {
-        "href": "/contacto",
-        "classes": "zPrimaryAction ank-color-bgColor",
-        "text": ""
-      }
+        "href": "/demostraciones",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,demo,location,soluciones-seguimiento"
     },
     {
       "id": "offerCatalog",
@@ -171,12 +176,13 @@
       "id": "offerScopeItem1",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "offerScopeItem1Title",
           "offerScopeItem1Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -203,12 +209,13 @@
       "id": "offerScopeItem2",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "offerScopeItem2Title",
           "offerScopeItem2Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -235,25 +242,27 @@
       "id": "offerScopeItem3",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "offerScopeItem3Title",
           "offerScopeItem3Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "offerScopeItemItems",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "zList",
         "components": [
           "offerScopeItem1",
           "offerScopeItem2",
           "offerScopeItem3"
-        ]
+        ],
+        "role": "list"
       }
     },
     {
@@ -264,7 +273,8 @@
         "classes": "zShell zProse",
         "components": [
           "offerScopeTitle",
-          "offerScopeItemItems"
+          "offerScopeItemItems",
+          "nextStage"
         ]
       }
     },
@@ -314,12 +324,13 @@
       "id": "offerFaqQuestion1",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "offerFaqQuestion1Title",
           "offerFaqQuestion1Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -346,12 +357,13 @@
       "id": "offerFaqQuestion2",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "offerFaqQuestion2Title",
           "offerFaqQuestion2Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -378,25 +390,27 @@
       "id": "offerFaqQuestion3",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "offerFaqQuestion3Title",
           "offerFaqQuestion3Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "offerFaqQuestionItems",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "zList",
         "components": [
           "offerFaqQuestion1",
           "offerFaqQuestion2",
           "offerFaqQuestion3"
-        ]
+        ],
+        "role": "list"
       }
     },
     {
@@ -448,20 +462,29 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.offerEndContact",
       "config": {
-        "href": "/contacto",
+        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20evaluar%20el%20flujo%20de%20cotizaci%C3%B3n%20a%20pedido%20con%20Operaciones%20y%20TI.%20%C2%BFPodemos%20revisar%20un%20ejemplo%20ficticio%3F",
         "classes": "zPrimaryAction ank-color-bgColor",
-        "text": ""
-      }
+        "text": "",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Evaluar el flujo con Operaciones y TI por WhatsApp (se abre en una pestaña nueva)"
+      },
+      "eventInstructions": "trackEvent:whatsapp_click,cta,evaluar_flujo,location,soluciones-seguimiento"
     },
     {
       "id": "offerRelated1",
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.offerRelated1",
       "config": {
-        "href": "/servicios",
+        "href": "/servicios/integracion-pedidos-erp",
+        "text": "",
         "classes": "zTextLink ank-color-linkColor",
-        "text": ""
-      }
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,erp,location,soluciones-seguimiento"
     },
     {
       "id": "offerEndActions",
@@ -525,6 +548,21 @@
         "href": "/blog/web/seguimiento-cotizaciones-negocio",
         "classes": "zTextLink ank-color-linkColor"
       }
+    },
+    {
+      "id": "nextStage",
+      "type": "link",
+      "config": {
+        "href": "/servicios/automatizacion-de-procesos",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.nextStage",
+      "eventInstructions": "trackEvent:nav_click,navigation,auto,location,soluciones-seguimiento"
     }
   ]
 }

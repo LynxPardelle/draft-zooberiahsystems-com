@@ -7,10 +7,10 @@
     "page": {
       "offerTitle": "Sistema para dar seguimiento a solicitudes y cotizaciones",
       "offerLead": "Si una solicitud pasa por varias personas antes de resolverse, diseñamos un flujo para que el equipo vea quién la atiende, en qué estado está y cuándo debe retomarla.",
-      "offerContact": "Consultar por mi flujo de trabajo",
+      "offerContact": "Probar el pedido de 12 cajas",
       "offerCatalog": "Ver todas las soluciones",
-      "offerExampleTitle": "Si tienes un equipo de atención y otro de operación",
-      "offerExampleText": "Atención registra la solicitud y le asigna un responsable. Cuando el cliente aprueba la cotización, operación consulta la fecha acordada y registra el cierre de la orden de trabajo.",
+      "offerExampleTitle": "Una propuesta, dos avisos",
+      "offerExampleText": "Ventas autoriza la cotización C-104 por 12 cajas. Cuando llega el mismo aviso, el responsable revisa si ya existe una orden. Si cambia la cantidad, solicita una nueva autorización.",
       "offerScopeTitle": "Qué puede incluir el proyecto",
       "offerScopeItem1Title": "Registro con los datos necesarios",
       "offerScopeItem1Text": "Definimos qué campos necesita la persona que recibe la solicitud y qué información debe conservarse durante el seguimiento.",
@@ -25,10 +25,11 @@
       "offerFaqQuestion2Text": "Dibujamos el flujo con tu equipo para identificar qué rol recibe, revisa, cotiza o entrega. A partir de eso se acuerdan los permisos del proyecto y los datos que verá cada persona.",
       "offerFaqQuestion3Title": "¿Puede empezar por un solo tipo de solicitud?",
       "offerFaqQuestion3Text": "Sí. Podemos delimitar la primera versión a un flujo frecuente, por ejemplo las cotizaciones de instalación, y acordar cómo evaluar si te resulta útil.",
-      "offerEndTitle": "Qué necesitamos para cotizar",
-      "offerEndLead": "Comparte de dónde llegan las solicitudes, qué áreas participan y qué información necesitan para pasar al siguiente paso.",
-      "offerEndContact": "Consultar por mi flujo de trabajo",
-      "offerRelated1": "Ver consultoría tecnológica"
+      "offerEndTitle": "De la cotización aceptada al pedido",
+      "offerEndLead": "Con un ejemplo inventado, revisemos qué folio pasa al ERP, quién confirma la orden y cómo se registra una corrección.",
+      "offerEndContact": "Evaluar el flujo con Operaciones y TI",
+      "offerRelated1": "Cómo integrar pedidos con el ERP",
+      "nextStage": "Automatización de procesos"
     }
   }
 }

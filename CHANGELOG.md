@@ -2,6 +2,9 @@
 
 ## 2026-12-21
 
+- Integrated a local beta of the B2B consulting hub, six decision guides and the problem-based demonstration catalogue. Added routes from the existing service and product pages, with a buyer-specific evaluation prompt.
+- Covered both simulated order outcomes, partial deliveries, rejected excess quantities, eight independent exercises, focus recovery and consented first-party events. Fixed list semantics in affected pages and added in-page controls for the portal and exercises.
+
 - Added the audiovisual production service to the services directory and its structured listing. The new service page pairs two ceramic workshop examples with an optional six-second comparison and three editable WhatsApp quote prompts.
 - Extended route, contact, media and first-party analytics tests for this service.
 

@@ -36,6 +36,8 @@ Read only the task-specific route in `AGENTS.md`; do not duplicate shared hub pr
 - Dedicated web services: `/servicios/zoolandingpage`, `/servicios/zoositioweb`, and `/servicios/zooblog`, with scope, process, questions, contextual guides, and WhatsApp contact.
 - Audiovisual production at `/servicios/produccion-audiovisual` includes a static comparison, user-initiated playback and a WhatsApp quote selector for services, products and campaigns.
 - Custom operations consultations: `/soluciones-para-negocios/restaurantes`, `/soluciones-para-negocios/inventario`, and `/soluciones-para-negocios/seguimiento-de-solicitudes`
+- B2B consulting starts at `/servicios/consultoria-b2b`. Its decision guides live under `/servicios/` at `integracion-pedidos-erp`, `automatizacion-de-procesos`, `aplicaciones-empresariales`, `ia-documental`, `analitica-operativa` and `arquitectura-aws`. The existing store, inventory and quotation pages cover related steps.
+- `/demostraciones` uses local interaction scopes. The quote and fulfillment walkthrough simulates two independent products. No external orders, account access or ERP operations occur. Keep external examples separate from simulations and private pilots.
 - Language: Spanish (`es`)
 - Environments: protected `test` and `production` promotion
 - Shared preview: `https://test.zoolandingpage.com.mx/?draftDomain=zooberiahsystems.com`

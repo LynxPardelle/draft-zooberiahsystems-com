@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "ia-documental",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "IA documental con revisión humana para pedidos | ZooBeriah Systems",
+    "description": "Evalúa la lectura de órdenes de compra en PDF con IA. Compara reglas y extracción asistida, detecta unidades ambiguas y exige revisión humana.",
+    "canonical": "https://zooberiahsystems.com/servicios/ia-documental",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "IA documental con revisión humana para pedidos | ZooBeriah Systems",
+      "description": "Evalúa la lectura de órdenes de compra en PDF con IA. Compara reglas y extracción asistida, detecta unidades ambiguas y exige revisión humana.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "IA documental con revisión humana para pedidos | ZooBeriah Systems",
+      "description": "Evalúa la lectura de órdenes de compra en PDF con IA. Compara reglas y extracción asistida, detecta unidades ambiguas y exige revisión humana.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://zooberiahsystems.com/servicios/ia-documental#servicio",
+        "name": "IA documental con revisión humana para pedidos",
+        "description": "Evalúa la lectura de órdenes de compra en PDF con IA. Compara reglas y extracción asistida, detecta unidades ambiguas y exige revisión humana.",
+        "url": "https://zooberiahsystems.com/servicios/ia-documental",
+        "serviceType": "IA documental con revisión humana",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://zooberiahsystems.com/#organization",
+          "name": "ZooBeriah Systems",
+          "url": "https://zooberiahsystems.com/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "https://zooberiahsystems.com/servicios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Consultoría B2B",
+            "item": "https://zooberiahsystems.com/servicios/consultoria-b2b"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "IA documental con revisión humana",
+            "item": "https://zooberiahsystems.com/servicios/ia-documental"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "situacion",
+      "proceso",
+      "relacionados",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

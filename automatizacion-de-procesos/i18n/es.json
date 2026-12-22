@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "automatizacion-de-procesos",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "flowLabel": "Automatización de procesos",
+      "flowTitle": "¿Quién autoriza un cambio de pedido?",
+      "flowLead": "Convertimos los acuerdos entre Ventas y almacén en reglas de trabajo. Las excepciones llegan a una persona con autoridad para decidir.",
+      "flowBack": "Consultoría para distribuidoras",
+      "flowDemo": "Probar la simulación",
+      "orderSlipKey2": "Orden vigente",
+      "orderSlipValue2": "12 cajas",
+      "orderSlipKey4": "Solicitadas",
+      "orderSlipValue4": "15 cajas",
+      "orderSlipKey6": "Decide",
+      "orderSlipValue6": "Jefatura",
+      "orderSlipLabel": "Solicitud de cambio",
+      "orderSlipNumber": "+3 cajas",
+      "orderSlipNote": "Ejemplo ficticio",
+      "flowHeading": "Qué ocurre mientras llega la respuesta",
+      "flowStepsItem0Index": "01",
+      "flowStepsItem0Title": "Separar avisos y cambios",
+      "flowStepsItem0Text": "Repetir el mismo folio y la misma versión solo deja constancia. Una cantidad diferente abre una revisión con el valor anterior, el solicitado y el motivo.",
+      "flowStepsItem1Index": "02",
+      "flowStepsItem1Title": "Asignar la excepción",
+      "flowStepsItem1Text": "Definimos titular, suplente y plazo. Si vence el plazo, se avisa al suplente y se mantiene la pausa. El silencio nunca aprueba el cambio.",
+      "flowStepsItem2Index": "03",
+      "flowStepsItem2Title": "Notificar al área correcta",
+      "flowStepsItem2Text": "La decisión registra quién resolvió y qué versión se puede surtir. Si la notificación falla, Operaciones ve la tarea pendiente y puede retomarla sin aprobar dos veces.",
+      "moreTitle": "En el mismo proceso",
+      "nexterp": "Integración de pedidos con ERP",
+      "nextapps": "Aplicaciones empresariales a medida",
+      "nextia": "IA documental con revisión humana",
+      "endTitle": "Probar la regla con el equipo ausente",
+      "endLead": "Entregamos una matriz de decisiones y un flujo piloto. Probamos una aprobación, un rechazo y la ausencia del responsable. Si las reglas ya caben en el ERP, proponemos configurarlas ahí.",
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
+    }
+  }
+}

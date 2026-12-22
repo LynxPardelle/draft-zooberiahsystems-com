@@ -113,19 +113,29 @@
       "id": "heroPrimaryAction",
       "type": "link",
       "config": {
-        "text": "Explorar servicios",
-        "href": "/servicios",
-        "classes": "zHeroPrimary ank-color-HASH000000"
-      }
+        "href": "/servicios/consultoria-b2b",
+        "text": "Explorar consultoría B2B",
+        "classes": "zHeroPrimary ank-color-HASH000000",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,hub,location,default"
     },
     {
       "id": "heroSecondaryAction",
       "type": "link",
       "config": {
-        "text": "Hablemos de tu proyecto",
-        "href": "/contacto",
-        "classes": "zHeroSecondary ank-color-white"
-      }
+        "href": "/demostraciones",
+        "text": "Probar un pedido",
+        "classes": "zHeroSecondary ank-color-white",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,demo,location,default"
     },
     {
       "id": "consultingSection",
@@ -534,10 +544,15 @@
       "id": "technologyLink",
       "type": "link",
       "config": {
-        "text": "Ver consultoría tecnológica",
-        "href": "/servicios#consultoria-tecnologica",
-        "classes": "zTextLink"
-      }
+        "href": "/servicios/integracion-pedidos-erp",
+        "text": "Ver integración con ERP",
+        "classes": "zTextLink",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,erp,location,default"
     },
     {
       "id": "technologyTitle",
@@ -545,7 +560,7 @@
       "valueInstructions": "set:config.text,i18n,page.technologyTitle",
       "config": {
         "tag": "h3",
-        "text": "Consultoría tecnológica",
+        "text": "Integración de pedidos",
         "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_25rem ank-lineHeight-1_2 ank-fontWeight-750"
       }
     },
@@ -555,7 +570,7 @@
       "valueInstructions": "set:config.text,i18n,page.technologyDetail",
       "config": {
         "tag": "p",
-        "text": "Revisamos tus herramientas y procesos para definir qué mantener, qué integrar y qué conviene desarrollar.",
+        "text": "Revisa qué hacer si una cotización llega dos veces o el ERP deja de responder.",
         "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-68ch"
       }
     },
@@ -586,10 +601,15 @@
       "id": "dataLink",
       "type": "link",
       "config": {
-        "text": "Ver datos y analítica",
-        "href": "/servicios#consultoria-de-datos",
-        "classes": "zTextLink"
-      }
+        "href": "/servicios/analitica-operativa",
+        "text": "Ver analítica operativa",
+        "classes": "zTextLink",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,datos,location,default"
     },
     {
       "id": "dataTitle",
@@ -597,7 +617,7 @@
       "valueInstructions": "set:config.text,i18n,page.dataTitle",
       "config": {
         "tag": "h3",
-        "text": "Datos y analítica",
+        "text": "Analítica de operación",
         "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_25rem ank-lineHeight-1_2 ank-fontWeight-750"
       }
     },
@@ -607,7 +627,7 @@
       "valueInstructions": "set:config.text,i18n,page.dataDetail",
       "config": {
         "tag": "p",
-        "text": "Organizamos tus fuentes de información y definimos indicadores para que tu equipo pueda tomar decisiones con datos.",
+        "text": "Reconstruye cuánto tarda un pedido desde que se autoriza hasta que sale de almacén.",
         "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-68ch"
       }
     },
@@ -638,10 +658,15 @@
       "id": "aiLink",
       "type": "link",
       "config": {
-        "text": "Ver inteligencia artificial",
-        "href": "/servicios#consultoria-de-inteligencia-artificial",
-        "classes": "zTextLink"
-      }
+        "href": "/servicios/ia-documental",
+        "text": "Ver revisión de documentos",
+        "classes": "zTextLink",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,ia,location,default"
     },
     {
       "id": "aiTitle",
@@ -649,7 +674,7 @@
       "valueInstructions": "set:config.text,i18n,page.aiTitle",
       "config": {
         "tag": "h3",
-        "text": "Inteligencia artificial",
+        "text": "IA documental",
         "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_25rem ank-lineHeight-1_2 ank-fontWeight-750"
       }
     },
@@ -659,7 +684,7 @@
       "valueInstructions": "set:config.text,i18n,page.aiDetail",
       "config": {
         "tag": "p",
-        "text": "Identificamos tareas donde la IA puede ayudar y validamos un primer caso de uso con criterios claros.",
+        "text": "Prepara un borrador a partir de un PDF y deja las cantidades dudosas en manos de un revisor.",
         "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-68ch"
       }
     },
@@ -669,7 +694,7 @@
       "valueInstructions": "set:config.text,i18n,page.heroDescriptor",
       "config": {
         "tag": "p",
-        "text": "ZooBeriah Systems · Ciudad de México",
+        "text": "ZooBeriah Systems · Consultoría B2B en México",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_86rem ank-letterSpacing-0_10em ank-textTransform-uppercase"
       }
     },
@@ -679,7 +704,7 @@
       "valueInstructions": "set:config.text,i18n,page.heroTitle",
       "config": {
         "tag": "h1",
-        "text": "Consultoría tecnológica y desarrollo digital",
+        "text": "De la cotización al almacén",
         "classes": "zHeroTitle ank-outline-none ank-outlineFocus-none"
       }
     },
@@ -689,7 +714,7 @@
       "valueInstructions": "set:config.text,i18n,page.heroLead",
       "config": {
         "tag": "p",
-        "text": "Creamos sitios web, tiendas en línea y sistemas a medida. También ayudamos a negocios a ordenar sus datos y automatizar procesos.",
+        "text": "Ayudamos a distribuidoras a conectar Ventas, ERP y almacén para que cada pedido llegue con el folio y la cantidad correctos.",
         "classes": "ank-m-0 ank-color-white ank-fontSize-1_08rem ank-fontSize-md-1_22rem ank-lineHeight-1_65 ank-maxWidth-46ch"
       }
     },
