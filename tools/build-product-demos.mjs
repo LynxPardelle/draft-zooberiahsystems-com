@@ -2,6 +2,7 @@
 // The shared renderer consumes JSON only. This file is never shipped to a browser.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { buildPanel } from './lib/exercise-panels.mjs';
 import { exercises } from './lib/exercise-demos.mjs';
 
 const read = key => JSON.parse(readFileSync(key + '.json', 'utf8'));
@@ -96,7 +97,8 @@ function build(pageId, brand, title, description, initial, scenario, exercise) {
       text('brandTitle', brand, { fontSize: 'clamp(1.9rem, 4vw, 3.1rem)', lineHeight: '1.04' }, undefined, 'h1'),
     ], { gap: '6px' }, undefined, 'zProse'),
     button('restart', 'Reiniciar', 'reset', 'paso-' + initial.paso, 'secondary'),
-  ], { gap: '8px' }, undefined, row);
+  ], { gap: '8px', ...(exercise && focusBox) }, undefined, row,
+  exercise ? { ...target('decision'), ariaLabel: brand + ' · Decisión actual' } : {});
   const intro = text('notice', exercise ? 'Simulación con datos ficticios. ' + exercise.limit : 'Simulación con datos ficticios y puntos sin valor monetario. Sin envíos ni conexión al ERP.', { color: muted, fontSize: '0.96rem' });
   const content = scenario({ add, text, box, button, pair, cartons, step });
   page.back = exercise ? 'Ver todas las demostraciones' : 'Ver el recorrido de las 12 cajas';
@@ -116,7 +118,14 @@ function build(pageId, brand, title, description, initial, scenario, exercise) {
   for (const id of ['endTitle', 'endLead', 'evaluateFlow', 'flowCloseInner', 'flowClose']) {
     const node = template(id);
     if (node.valueInstructions) page[id] = copy[id];
-    if (id === 'evaluateFlow') node.eventInstructions = node.eventInstructions.replace('location,demostraciones', 'location,' + pageId);
+    if (id === 'evaluateFlow') {
+      node.eventInstructions = node.eventInstructions.replace('location,demostraciones', 'location,' + pageId);
+      if (exercise) {
+        const message = 'Hola, ZooBeriah Systems. Quiero evaluar el flujo de ' + brand +
+          ' con Operaciones y TI. ¿Podemos revisar un ejemplo ficticio?';
+        node.config.href = node.config.href.split('?')[0] + '?text=' + encodeURIComponent(message);
+      }
+    }
     add(node);
   }
   page.endLead = exercise ? exercise.question : pageId === 'cotitrama'
@@ -378,32 +387,54 @@ build('surtironda', 'SurtiRonda', 'SurtiRonda | Demo de pedidos y entregas parci
   'Elige una cuenta y prueba en SurtiRonda el reenvío de un pedido, un cambio a 15 cajas, entregas parciales y una recompra.',
   { paso: 'cuenta', cuenta: 'Centro', repetido: 'no', exceso: 'no' }, orderDemo);
 
-// Keep the decision and the read-only record in the same scope. Reuse identical
-// records so changing a view does not duplicate the corresponding payload.
+// Keep a single instance of each field variant in the scope. Each view shows
+// its fields in order, even when two views share just part of a record.
 for (const exercise of exercises) {
   const { slug, brand, title, description, views, phases } = exercise;
-  function scenario({ text, box, button, pair, step }) {
-    const records = new Map();
+  function scenario({ add, text, box, button, step }) {
+    function jump(id, label, destination) {
+      const node = template('quickNav');
+      node.id = id;
+      node.config.label = label;
+      node.config.styles = { minHeight: '44px' };
+      node.eventInstructions = 'trackEvent:nav_click,navigation,' + id + ',location,' + slug + ';skipToMain:' + destination;
+      return box(id + 'Wrapper', [add(node)], {}, undefined, 'ank-display-lg-none');
+    }
+    const fields = new Map();
     const cards = views.map(({ id, phase, title, help, record, actions }) => {
-      const key = JSON.stringify(record);
-      if (!records.has(key)) records.set(key, { record, states: [] });
-      records.get(key).states.push(id);
+      record.forEach(([label, value], index) => {
+        const last = index === record.length - 1;
+        const key = JSON.stringify([index, label, value, last]);
+        if (!fields.has(key)) fields.set(key, { index, label, value, last, states: [] });
+        fields.get(key).states.push(id);
+      });
       const controls = actions.map(([label, next], index) => button(id + 'Action' + index, label,
         { paso: next }, 'paso-' + next, index ? 'secondary' : 'primary'));
       return step(id, phase, phases.length, phases[phase - 1], title, help, [
         box(id + 'Actions', controls, { gap: '12px', justifyContent: 'flex-start' }, undefined, row),
       ]);
     });
+    const evidence = buildPanel(exercise, { text, box, steps });
+    const cells = [...fields.values()].sort((a, b) => a.index - b.index).map(({ label, value, last, states }, i) => {
+      const id = 'field' + i;
+      return box(id, [
+        text(id + 'Label', label, { color: muted, fontSize: '0.95rem' }),
+        text(id + 'Value', value, { ...bold, color: last ? accent : solid, fontSize: '1.12rem' }),
+      ], { gap: '4px', minWidth: '0', paddingLeft: '12px', borderLeft: '2px solid #40777b' }, steps(...states));
+    });
     const ledger = box('ledger', [
       text('sheetTitle', exercise.sheet, { ...mono, color: mint }, undefined, 'h2'),
-      ...[...records.values()].map(({ record, states }, i) =>
-        box('record' + i, record.map(([label, value], j) =>
-          pair('entry' + i + 'r' + j, label, value, j === record.length - 1 ? accent : solid)),
-        band, steps(...states))),
-    ], { ...sheet, background: '#06252b', border: line });
-    const layout = box('mainSplit', [box('decisions', cards), ledger],
+      box('recordFields', cells, { width: '100%', display: 'grid', gap: '14px',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 145px), 1fr))' }, undefined, ''),
+    ], { ...sheet, padding: 'clamp(14px, 1.8vw, 22px)', background: '#06252b', border: line });
+    const decisions = box('decisions', [
+      jump('inspectCase', 'Ver el detalle ↓', 'detalle'), ...cards,
+    ], { gap: '6px' });
+    const details = box('details', [evidence], { ...focusBox, scrollMarginTop: '130px', minWidth: '0' }, undefined, stack,
+      { ...target('detalle'), ariaLabel: exercise.sheet });
+    const layout = box('mainSplit', [decisions, details],
       { ...band, columnGap: 'clamp(24px,5vw,70px)' }, undefined, 'zSplit ank-width-100per');
-    return [layout];
+    return [layout, ledger, jump('resumeCase', 'Volver a la decisión ↑', 'decision')];
   }
   build(slug, brand, brand + ' | ' + title + ' | ZooBeriah Systems', description,
     { paso: views[0].id }, scenario, exercise);
