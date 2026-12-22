@@ -6,7 +6,8 @@ const load = (name) => JSON.parse(readFileSync(new URL('../' + name + '.json', i
 const site = load('site-config');
 const allRoutes = new Map(site.routes.map(({ path, pageId }) => [path, pageId]));
 const pages = ['consultoria-b2b', 'integracion-pedidos-erp', 'automatizacion-de-procesos',
-  'aplicaciones-empresariales', 'ia-documental', 'analitica-operativa', 'arquitectura-aws', 'demostraciones', 'cotitrama', 'surtironda'];
+  'aplicaciones-empresariales', 'ia-documental', 'analitica-operativa', 'arquitectura-aws', 'demostraciones',
+  ...site.routes.filter(r => r.path.startsWith('/demostraciones/')).map(r => r.pageId)];
 const pageComponents = (page) => load(page + '/components').components;
 const labels = (page) => load(page + '/i18n/es').dictionary.page;
 const index = (page) => new Map(pageComponents(page).map(entry => [entry.id, entry]));

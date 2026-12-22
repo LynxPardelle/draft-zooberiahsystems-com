@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "citatrama",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "CitaTrama | Consulta de manuales con citas | ZooBeriah Systems",
+    "description": "Consulta dos manuales ficticios con CitaTrama. Compara respuestas, revisa la ficha de origen y decide cuándo escalar una pregunta sin evidencia.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/citatrama",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "CitaTrama | Consulta de manuales con citas | ZooBeriah Systems",
+      "description": "Consulta dos manuales ficticios con CitaTrama. Compara respuestas, revisa la ficha de origen y decide cuándo escalar una pregunta sin evidencia.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "CitaTrama | Consulta de manuales con citas | ZooBeriah Systems",
+      "description": "Consulta dos manuales ficticios con CitaTrama. Compara respuestas, revisa la ficha de origen y decide cuándo escalar una pregunta sin evidencia.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/citatrama#demo",
+        "name": "CitaTrama | Consulta de manuales con citas | ZooBeriah Systems",
+        "description": "Consulta dos manuales ficticios con CitaTrama. Compara respuestas, revisa la ficha de origen y decide cuándo escalar una pregunta sin evidencia.",
+        "url": "https://zooberiahsystems.com/demostraciones/citatrama",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CitaTrama",
+            "item": "https://zooberiahsystems.com/demostraciones/citatrama"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

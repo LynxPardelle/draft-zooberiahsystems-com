@@ -2,6 +2,8 @@
 
 ## 2026-12-22
 
+- Added full simulations for the eight practice problems, each in an isolated tab. Covered state transitions, restart, safe navigation, and the preservation of the selected exercise.
+
 - Added independent CotiTrama and SurtiRonda walkthroughs with separate tabs from the combined order scenario and the catalogue. The simulations use nonmonetary points and local state. Added reproducible page generation and regression tests for navigation, revisions, account terms, fulfillment and reorders.
 
 ## 2026-12-21

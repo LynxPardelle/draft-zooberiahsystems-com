@@ -1,7 +1,8 @@
-// Generate the two runtime payloads from their scenarios. Run from the draft root.
+// Generate the runtime payloads from their scenarios. Run from the draft root.
 // The shared renderer consumes JSON only. This file is never shipped to a browser.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { exercises } from './lib/exercise-demos.mjs';
 
 const read = key => JSON.parse(readFileSync(key + '.json', 'utf8'));
 const save = (key, value) => {
@@ -34,7 +35,7 @@ const focusBox = { scrollMarginTop: '155px', scrollMarginBottom: '22px' };
 const target = id => ({ id, tabindex: -1 });
 const point = n => n.toLocaleString('es-MX', { maximumFractionDigits: 2 }) + ' pts';
 
-function build(pageId, brand, title, description, initial, scenario) {
+function build(pageId, brand, title, description, initial, scenario, exercise) {
   const components = [];
   const page = {};
   function add(node) {
@@ -91,20 +92,23 @@ function build(pageId, brand, title, description, initial, scenario) {
   }
   const header = box('demoHead', [
     box('brandInfo', [
-      text('brandCaption', 'Distribuidora Norte', { ...mono, color: accent, fontSize: '0.76rem' }),
+      text('brandCaption', exercise?.caption ?? 'Distribuidora Norte', { ...mono, color: accent, fontSize: '0.76rem' }),
       text('brandTitle', brand, { fontSize: 'clamp(1.9rem, 4vw, 3.1rem)', lineHeight: '1.04' }, undefined, 'h1'),
     ], { gap: '6px' }, undefined, 'zProse'),
     button('restart', 'Reiniciar', 'reset', 'paso-' + initial.paso, 'secondary'),
   ], { gap: '8px' }, undefined, row);
-  const intro = text('notice', 'Simulación con datos ficticios y puntos sin valor monetario. Sin envíos ni conexión al ERP.', { color: muted, fontSize: '0.96rem' });
+  const intro = text('notice', exercise ? 'Simulación con datos ficticios. ' + exercise.limit : 'Simulación con datos ficticios y puntos sin valor monetario. Sin envíos ni conexión al ERP.', { color: muted, fontSize: '0.96rem' });
   const content = scenario({ add, text, box, button, pair, cartons, step });
-  page.back = 'Ver el recorrido de las 12 cajas';
+  page.back = exercise ? 'Ver todas las demostraciones' : 'Ver el recorrido de las 12 cajas';
   const back = add({ id: 'back', type: 'link', config: { href: '/demostraciones', classes: 'zTextLink ank-color-linkColor', text: '',
     scrollRestoration: { mode: 'top', behavior: 'auto' } }, valueInstructions: 'set:config.text,i18n,page.back',
     eventInstructions: 'trackEvent:nav_click,navigation,recorrido,location,' + pageId });
+  const resume = exercise ? [text('resumeExercise',
+    'Para retomar tu respuesta, vuelve a la pestaña del ejercicio. Al recargar esta demo se reinicia solo esta simulación.',
+    { ...band, color: muted, fontSize: '0.96rem' })] : [];
   const scope = add({ id: 'simulator', type: 'interaction-scope', config: {
     tag: 'div', scopeId: pageId, initialValues: initial, classes: 'zShell zProse',
-    components: [header, intro, ...content, back] } });
+    components: [header, intro, ...content, ...resume, back] } });
   const playground = box('playground', [scope], {
     padding: 'clamp(22px, 3.3vw, 48px) clamp(18px, 4vw, 52px)',
     background: 'radial-gradient(ellipse at 75% 32%, #0a3037, transparent 56%), #02161c',
@@ -115,7 +119,7 @@ function build(pageId, brand, title, description, initial, scenario) {
     if (id === 'evaluateFlow') node.eventInstructions = node.eventInstructions.replace('location,demostraciones', 'location,' + pageId);
     add(node);
   }
-  page.endLead = pageId === 'cotitrama'
+  page.endLead = exercise ? exercise.question : pageId === 'cotitrama'
     ? '¿Qué lista recibe cada cliente y quién autoriza una excepción? Podemos revisar una cotización ficticia con las reglas de tu distribuidora.'
     : '¿Cómo identifica tu ERP un reenvío y cómo registra almacén cada entrega? Podemos revisar el caso con un pedido ficticio.';
   const main = template('flowMain');
@@ -373,3 +377,34 @@ function orderDemo({ add, text, box, button, pair, cartons, step }) {
 build('surtironda', 'SurtiRonda', 'SurtiRonda | Demo de pedidos y entregas parciales | ZooBeriah Systems',
   'Elige una cuenta y prueba en SurtiRonda el reenvío de un pedido, un cambio a 15 cajas, entregas parciales y una recompra.',
   { paso: 'cuenta', cuenta: 'Centro', repetido: 'no', exceso: 'no' }, orderDemo);
+
+// Keep the decision and the read-only record in the same scope. Reuse identical
+// records so changing a view does not duplicate the corresponding payload.
+for (const exercise of exercises) {
+  const { slug, brand, title, description, views, phases } = exercise;
+  function scenario({ text, box, button, pair, step }) {
+    const records = new Map();
+    const cards = views.map(({ id, phase, title, help, record, actions }) => {
+      const key = JSON.stringify(record);
+      if (!records.has(key)) records.set(key, { record, states: [] });
+      records.get(key).states.push(id);
+      const controls = actions.map(([label, next], index) => button(id + 'Action' + index, label,
+        { paso: next }, 'paso-' + next, index ? 'secondary' : 'primary'));
+      return step(id, phase, phases.length, phases[phase - 1], title, help, [
+        box(id + 'Actions', controls, { gap: '12px', justifyContent: 'flex-start' }, undefined, row),
+      ]);
+    });
+    const ledger = box('ledger', [
+      text('sheetTitle', exercise.sheet, { ...mono, color: mint }, undefined, 'h2'),
+      ...[...records.values()].map(({ record, states }, i) =>
+        box('record' + i, record.map(([label, value], j) =>
+          pair('entry' + i + 'r' + j, label, value, j === record.length - 1 ? accent : solid)),
+        band, steps(...states))),
+    ], { ...sheet, background: '#06252b', border: line });
+    const layout = box('mainSplit', [box('decisions', cards), ledger],
+      { ...band, columnGap: 'clamp(24px,5vw,70px)' }, undefined, 'zSplit ank-width-100per');
+    return [layout];
+  }
+  build(slug, brand, brand + ' | ' + title + ' | ZooBeriah Systems', description,
+    { paso: views[0].id }, scenario, exercise);
+}

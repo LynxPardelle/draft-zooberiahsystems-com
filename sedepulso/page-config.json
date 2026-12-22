@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "sedepulso",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "SedePulso | Inspecciones por sucursal | ZooBeriah Systems",
+    "description": "Compara las inspecciones de dos cámaras frías en SedePulso. Registra una corrección o un problema pendiente y verifica qué conserva el historial.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/sedepulso",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "SedePulso | Inspecciones por sucursal | ZooBeriah Systems",
+      "description": "Compara las inspecciones de dos cámaras frías en SedePulso. Registra una corrección o un problema pendiente y verifica qué conserva el historial.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "SedePulso | Inspecciones por sucursal | ZooBeriah Systems",
+      "description": "Compara las inspecciones de dos cámaras frías en SedePulso. Registra una corrección o un problema pendiente y verifica qué conserva el historial.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/sedepulso#demo",
+        "name": "SedePulso | Inspecciones por sucursal | ZooBeriah Systems",
+        "description": "Compara las inspecciones de dos cámaras frías en SedePulso. Registra una corrección o un problema pendiente y verifica qué conserva el historial.",
+        "url": "https://zooberiahsystems.com/demostraciones/sedepulso",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SedePulso",
+            "item": "https://zooberiahsystems.com/demostraciones/sedepulso"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

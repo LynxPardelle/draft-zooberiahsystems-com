@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "despensalista",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "DespensaLista | Consumo por lote y reposición | ZooBeriah Systems",
+    "description": "Prueba dos formas de consumir por lote en DespensaLista. Comprueba el saldo, la caducidad y la fecha sugerida para reponer yogures.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/despensalista",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "DespensaLista | Consumo por lote y reposición | ZooBeriah Systems",
+      "description": "Prueba dos formas de consumir por lote en DespensaLista. Comprueba el saldo, la caducidad y la fecha sugerida para reponer yogures.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "DespensaLista | Consumo por lote y reposición | ZooBeriah Systems",
+      "description": "Prueba dos formas de consumir por lote en DespensaLista. Comprueba el saldo, la caducidad y la fecha sugerida para reponer yogures.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/despensalista#demo",
+        "name": "DespensaLista | Consumo por lote y reposición | ZooBeriah Systems",
+        "description": "Prueba dos formas de consumir por lote en DespensaLista. Comprueba el saldo, la caducidad y la fecha sugerida para reponer yogures.",
+        "url": "https://zooberiahsystems.com/demostraciones/despensalista",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "DespensaLista",
+            "item": "https://zooberiahsystems.com/demostraciones/despensalista"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}
