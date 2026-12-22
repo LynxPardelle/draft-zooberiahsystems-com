@@ -875,6 +875,47 @@
       }
     },
     {
+      "id": "webService3Title",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "text": "Producción audiovisual",
+        "classes": "ank-m-0 ank-fontSize-1_3rem ank-fontWeight-700 ank-color-titleColor"
+      }
+    },
+    {
+      "id": "webService3Description",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "Convertimos tu oferta en dos Reels verticales. Compara una apertura ilustrada con otra que muestra el producto en contexto.",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_65"
+      }
+    },
+    {
+      "id": "webService3Link",
+      "type": "link",
+      "config": {
+        "text": "Ver ejemplos de Reels",
+        "href": "/servicios/produccion-audiovisual",
+        "classes": "zTextLink ank-color-linkColor"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,reels,location,servicios"
+    },
+    {
+      "id": "webService3",
+      "type": "container",
+      "config": {
+        "tag": "li",
+        "classes": "zRow",
+        "components": [
+          "webService3Title",
+          "webService3Description",
+          "webService3Link"
+        ]
+      }
+    },
+    {
       "id": "webServiceList",
       "type": "container",
       "config": {
@@ -883,7 +924,8 @@
         "components": [
           "webService0",
           "webService1",
-          "webService2"
+          "webService2",
+          "webService3"
         ]
       }
     }
