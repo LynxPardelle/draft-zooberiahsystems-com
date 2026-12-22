@@ -11,6 +11,7 @@ const ROUTES = [
   { path: '/servicios/zoolandingpage', pageId: 'servicios-zoolandingpage' },
   { path: '/servicios/zoositioweb', pageId: 'servicios-zoositioweb' },
   { path: '/servicios/zooblog', pageId: 'servicios-zooblog' },
+  { path: '/servicios/produccion-audiovisual', pageId: 'servicios-produccion-audiovisual' },
   { path: '/sitios-web', pageId: 'sitios-web' },
   { path: '/tiendas-en-linea', pageId: 'tiendas-en-linea' },
   { path: '/soluciones-para-negocios', pageId: 'soluciones-para-negocios' },
@@ -60,6 +61,8 @@ const WHATSAPP_MESSAGES = new Set([
   GENERAL_MESSAGE,
   'Hola, ZooBeriah Systems. Quiero cotizar una tienda en línea a medida para mi negocio.',
   'Hola, ZooBeriah Systems. Me interesa conversar sobre Zooblog para mi negocio.',
+  ...['un servicio', 'un producto', 'la campaña de mi agencia'].map((project) =>
+    `Hola, ZooBeriah. Me interesa cotizar dos Reels para ${project}. ¿Qué material necesitan para empezar?`),
 ]);
 
 const fixtureUrl = (relativePath) => new URL(`../${relativePath}`, import.meta.url);
@@ -454,7 +457,8 @@ test('QA-011 shares available routes across desktop, mobile, footer and first-pa
   assert.ok(brandAsset.pathname.startsWith('/zooberiahsystems.com/shared/logos/'));
   assert.equal(readJson('site-config.json').site.icons.favicon, readJson('variables.json').variables.assets.faviconUrl);
   for (const { path, pageId } of [...MARKETING_ROUTES, { path: '/blog', pageId: 'blog' }, { path: '/blog', pageId: 'blog-article' }]) {
-    assert.equal(readJson(pageId + '/variables.json').variables.activeNav, pageId.startsWith('servicios-') ? 'sitios-web' : path.split('/')[1]);
+    const webService = pageId.startsWith('servicios-') && pageId !== 'servicios-produccion-audiovisual';
+    assert.equal(readJson(pageId + '/variables.json').variables.activeNav, webService ? 'sitios-web' : path.split('/')[1]);
   }
 
   const routes = new Map(ROUTES.map(({ path, pageId }) => [path, pageId]));
@@ -467,6 +471,36 @@ test('QA-011 shares available routes across desktop, mobile, footer and first-pa
       assert.ok(targetComponents.some(({ config }) => config.id === fragment), component.id + ' has an unknown fragment');
     }
   }
+});
+
+test('The audiovisual service keeps its examples opt-in and its three quotes distinct', () => {
+  const page = 'servicios-produccion-audiovisual';
+  const path = '/servicios/produccion-audiovisual';
+  const catalog = readJson('servicios/components.json').components;
+  assert.equal(catalog.filter(({ config }) => config?.href === path).length, 1);
+  const config = readJson(page + '/page-config.json');
+  assert.ok(collectStrings(readJson('servicios/page-config.json').structuredData).includes(config.seo.canonical));
+  const blocks = readJson(page + '/components.json').components;
+  const byId = (key) => blocks.find(({ id }) => key === id);
+  for (const id of config.analytics.sectionIds) assert.ok(blocks.some(({ config }) => config.id === id), id);
+  assert.notEqual(byId('avView').config.value, 'animada');
+  assert.equal(byId('avLoop').condition, 'all:scopeEq,values.avView,animada');
+  for (const [id, w, h] of [['avPhoto', 1024, 1032], ['avLoop', 768, 774]]) {
+    const { width, height, src, alt } = byId(id).config;
+    assert.deepEqual([width, height], [w, h]);
+    assert.match(src, /^https:\/\/assets\.zoolandingpage\.com\.mx\/zooberiahsystems\.com\/shared\/images\/audiovisual-[\w-]+\.webp$/);
+    assert.ok(alt.trim());
+  }
+  const options = byId('avProject').config.options.map(({ value }) => value);
+  assert.deepEqual(options, ['servicio', 'producto', 'campana']);
+  const dictionary = readJson(page + '/i18n/es.json').dictionary.page;
+  for (const key of options) {
+    const link = byId('avWhats' + key);
+    assert.ok(link.valueInstructions.includes('set:config.href,i18n,page.avUrl' + key));
+    assert.equal(new URL(dictionary['avUrl' + key]).pathname, '/' + PHONE);
+    assert.equal(link.eventInstructions, 'trackEvent:whatsapp_click,cta,reel_' + key + ',location,audiovisual');
+  }
+  assert.doesNotMatch(JSON.stringify(blocks), /<script|javascript:|onclick=/i);
 });
 
 test('QA-012 presents the three applications separately from the landing page catalogue', () => {

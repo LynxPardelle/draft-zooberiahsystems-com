@@ -124,6 +124,12 @@
             "position": 5,
             "name": "Software a medida para negocios",
             "url": "https://zooberiahsystems.com/soluciones-para-negocios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Producción audiovisual",
+            "url": "https://zooberiahsystems.com/servicios/produccion-audiovisual"
           }
         ]
       }

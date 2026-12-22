@@ -34,6 +34,7 @@ Read only the task-specific route in `AGENTS.md`; do not duplicate shared hub pr
 - Routes: `/`, `/servicios`, `/sitios-web`, `/tiendas-en-linea`, `/soluciones-para-negocios`, `/proyectos`, `/productos`, `/contacto`, `/blog`, `/blog/web`, `/blog/:categorySlug/:articleSlug`, and `/404`; `/landingpages` permanently redirects to `/sitios-web`.
 - Primary navigation: Servicios, Sitios web, Tiendas en línea, Software a medida, Productos, Proyectos, Blog, and Contacto. The website menu links to ZooLandingPage, ZooSitioWeb, ZooBlog, and the published-site catalogue; the software menu links to its overview, restaurants, inventory, and request tracking. Mobile navigation and the footer expose the same 14 destinations.
 - Dedicated web services: `/servicios/zoolandingpage`, `/servicios/zoositioweb`, and `/servicios/zooblog`, with scope, process, questions, contextual guides, and WhatsApp contact.
+- Audiovisual production at `/servicios/produccion-audiovisual` includes a static comparison, user-initiated playback and a WhatsApp quote selector for services, products and campaigns.
 - Custom operations consultations: `/soluciones-para-negocios/restaurantes`, `/soluciones-para-negocios/inventario`, and `/soluciones-para-negocios/seguimiento-de-solicitudes`
 - Language: Spanish (`es`)
 - Environments: protected `test` and `production` promotion
