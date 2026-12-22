@@ -44,6 +44,12 @@ test('Generated pages are current and all buttons target existing views inside t
     assert(!components.some(c => c.type === 'input' && c.config.controlType !== 'button-group'));
     for (const c of components.filter(x => x.type === 'button')) {
       const instructions = c.eventInstructions.split(';');
+      if (['inspectCase', 'resumeCase'].includes(c.id)) {
+        assert.equal(instructions[0], 'trackEvent:nav_click,navigation,' + c.id + ',location,' + slug);
+        assert.deepEqual(instructions.slice(1), ['skipToMain:' + (c.id === 'inspectCase' ? 'detalle' : 'decision')]);
+        assert(ids.includes(instructions[1].split(':')[1]));
+        continue;
+      }
       assert.equal(instructions[0], 'trackEvent:cta_click,cta,' + c.id + ',location,' + slug);
       assert(ids.includes(instructions.at(-1).split(':')[1]));
       for (const action of instructions.slice(1, -1)) {

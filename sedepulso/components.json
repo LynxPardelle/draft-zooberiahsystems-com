@@ -79,8 +79,13 @@
           "restart"
         ],
         "styles": {
-          "gap": "8px"
-        }
+          "gap": "8px",
+          "scrollMarginTop": "155px",
+          "scrollMarginBottom": "22px"
+        },
+        "id": "decision",
+        "tabindex": -1,
+        "ariaLabel": "SedePulso · Decisión actual"
       }
     },
     {
@@ -689,6 +694,21 @@
       "eventInstructions": "trackEvent:cta_click,cta,cerrada1Action2,location,sedepulso;setScopeValue:paso,otra1;focusElementById:paso-otra1"
     },
     {
+      "id": "cerrada1Action3",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver acta de Puebla",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,cerrada1Action3,location,sedepulso;setScopeValue:paso,acta1;focusElementById:paso-acta1"
+    },
+    {
       "id": "cerrada1Actions",
       "type": "container",
       "config": {
@@ -697,7 +717,8 @@
         "components": [
           "cerrada1Action0",
           "cerrada1Action1",
-          "cerrada1Action2"
+          "cerrada1Action2",
+          "cerrada1Action3"
         ],
         "styles": {
           "gap": "12px",
@@ -826,6 +847,21 @@
       "eventInstructions": "trackEvent:cta_click,cta,repetir1Action1,location,sedepulso;setScopeValue:paso,otra1;focusElementById:paso-otra1"
     },
     {
+      "id": "repetir1Action2",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver acta de Puebla",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,repetir1Action2,location,sedepulso;setScopeValue:paso,acta1;focusElementById:paso-acta1"
+    },
+    {
       "id": "repetir1Actions",
       "type": "container",
       "config": {
@@ -833,7 +869,8 @@
         "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
         "components": [
           "repetir1Action0",
-          "repetir1Action1"
+          "repetir1Action1",
+          "repetir1Action2"
         ],
         "styles": {
           "gap": "12px",
@@ -962,6 +999,21 @@
       "eventInstructions": "trackEvent:cta_click,cta,conflicto1Action1,location,sedepulso;setScopeValue:paso,repetir1;focusElementById:paso-repetir1"
     },
     {
+      "id": "conflicto1Action2",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver acta de Puebla",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,conflicto1Action2,location,sedepulso;setScopeValue:paso,acta1;focusElementById:paso-acta1"
+    },
+    {
       "id": "conflicto1Actions",
       "type": "container",
       "config": {
@@ -969,7 +1021,8 @@
         "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
         "components": [
           "conflicto1Action0",
-          "conflicto1Action1"
+          "conflicto1Action1",
+          "conflicto1Action2"
         ],
         "styles": {
           "gap": "12px",
@@ -1066,6 +1119,142 @@
         "ariaLabel": "Cambio rechazado"
       },
       "condition": "all:scopeEq,values.paso,conflicto1"
+    },
+    {
+      "id": "acta1Action0",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver al cierre",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,acta1Action0,location,sedepulso;setScopeValue:paso,cerrada1;focusElementById:paso-cerrada1"
+    },
+    {
+      "id": "acta1Action1",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Revisar Querétaro",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,acta1Action1,location,sedepulso;setScopeValue:paso,otra1;focusElementById:paso-otra1"
+    },
+    {
+      "id": "acta1Actions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
+        "components": [
+          "acta1Action0",
+          "acta1Action1"
+        ],
+        "styles": {
+          "gap": "12px",
+          "justifyContent": "flex-start"
+        }
+      }
+    },
+    {
+      "id": "acta1Progress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "width": "100%",
+          "height": "4px",
+          "background": "linear-gradient(to right,#b3f71f 100%, #28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "acta1Role",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#8ef3df",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.82rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.07em",
+          "textTransform": "uppercase"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.acta1Role"
+    },
+    {
+      "id": "acta1Title",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.12",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.45rem, 2.6vw, 2.15rem)",
+          "textWrap": "balance"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.acta1Title"
+    },
+    {
+      "id": "acta1Help",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "maxWidth": "52ch"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.acta1Help"
+    },
+    {
+      "id": "acta1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "acta1Progress",
+          "acta1Role",
+          "acta1Title",
+          "acta1Help",
+          "acta1Actions"
+        ],
+        "styles": {
+          "scrollMarginTop": "155px",
+          "scrollMarginBottom": "22px",
+          "gap": "13px"
+        },
+        "id": "paso-acta1",
+        "tabindex": -1,
+        "ariaLabel": "Acta IN-041 · Puebla"
+      },
+      "condition": "all:scopeEq,values.paso,acta1"
     },
     {
       "id": "otra1Action0",
@@ -1369,6 +1558,21 @@
       "eventInstructions": "trackEvent:cta_click,cta,cerrada0Action2,location,sedepulso;setScopeValue:paso,otra0;focusElementById:paso-otra0"
     },
     {
+      "id": "cerrada0Action3",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver acta de Puebla",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,cerrada0Action3,location,sedepulso;setScopeValue:paso,acta0;focusElementById:paso-acta0"
+    },
+    {
       "id": "cerrada0Actions",
       "type": "container",
       "config": {
@@ -1377,7 +1581,8 @@
         "components": [
           "cerrada0Action0",
           "cerrada0Action1",
-          "cerrada0Action2"
+          "cerrada0Action2",
+          "cerrada0Action3"
         ],
         "styles": {
           "gap": "12px",
@@ -1506,6 +1711,21 @@
       "eventInstructions": "trackEvent:cta_click,cta,repetir0Action1,location,sedepulso;setScopeValue:paso,otra0;focusElementById:paso-otra0"
     },
     {
+      "id": "repetir0Action2",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver acta de Puebla",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,repetir0Action2,location,sedepulso;setScopeValue:paso,acta0;focusElementById:paso-acta0"
+    },
+    {
       "id": "repetir0Actions",
       "type": "container",
       "config": {
@@ -1513,7 +1733,8 @@
         "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
         "components": [
           "repetir0Action0",
-          "repetir0Action1"
+          "repetir0Action1",
+          "repetir0Action2"
         ],
         "styles": {
           "gap": "12px",
@@ -1642,6 +1863,21 @@
       "eventInstructions": "trackEvent:cta_click,cta,conflicto0Action1,location,sedepulso;setScopeValue:paso,repetir0;focusElementById:paso-repetir0"
     },
     {
+      "id": "conflicto0Action2",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver acta de Puebla",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,conflicto0Action2,location,sedepulso;setScopeValue:paso,acta0;focusElementById:paso-acta0"
+    },
+    {
       "id": "conflicto0Actions",
       "type": "container",
       "config": {
@@ -1649,7 +1885,8 @@
         "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
         "components": [
           "conflicto0Action0",
-          "conflicto0Action1"
+          "conflicto0Action1",
+          "conflicto0Action2"
         ],
         "styles": {
           "gap": "12px",
@@ -1746,6 +1983,142 @@
         "ariaLabel": "Cambio rechazado"
       },
       "condition": "all:scopeEq,values.paso,conflicto0"
+    },
+    {
+      "id": "acta0Action0",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver al cierre",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,acta0Action0,location,sedepulso;setScopeValue:paso,cerrada0;focusElementById:paso-cerrada0"
+    },
+    {
+      "id": "acta0Action1",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Revisar Querétaro",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "maxWidth": "100%",
+          "minHeight": "44px",
+          "paddingInline": "clamp(10px, 3vw, 15px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,acta0Action1,location,sedepulso;setScopeValue:paso,otra0;focusElementById:paso-otra0"
+    },
+    {
+      "id": "acta0Actions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
+        "components": [
+          "acta0Action0",
+          "acta0Action1"
+        ],
+        "styles": {
+          "gap": "12px",
+          "justifyContent": "flex-start"
+        }
+      }
+    },
+    {
+      "id": "acta0Progress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "width": "100%",
+          "height": "4px",
+          "background": "linear-gradient(to right,#b3f71f 100%, #28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "acta0Role",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#8ef3df",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.82rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.07em",
+          "textTransform": "uppercase"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.acta0Role"
+    },
+    {
+      "id": "acta0Title",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.12",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.45rem, 2.6vw, 2.15rem)",
+          "textWrap": "balance"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.acta0Title"
+    },
+    {
+      "id": "acta0Help",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "maxWidth": "52ch"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.acta0Help"
+    },
+    {
+      "id": "acta0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "acta0Progress",
+          "acta0Role",
+          "acta0Title",
+          "acta0Help",
+          "acta0Actions"
+        ],
+        "styles": {
+          "scrollMarginTop": "155px",
+          "scrollMarginBottom": "22px",
+          "gap": "13px"
+        },
+        "id": "paso-acta0",
+        "tabindex": -1,
+        "ariaLabel": "Acta IN-041 · Puebla"
+      },
+      "condition": "all:scopeEq,values.paso,acta0"
     },
     {
       "id": "otra0Action0",
@@ -1868,6 +2241,2678 @@
       "condition": "all:scopeEq,values.paso,otra0"
     },
     {
+      "id": "artifact0",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact0"
+    },
+    {
+      "id": "artifact1",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact1"
+    },
+    {
+      "id": "artifact2",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact2"
+    },
+    {
+      "id": "artifact3",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact1",
+          "artifact2"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#ffdda2"
+        }
+      }
+    },
+    {
+      "id": "artifact4",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact4"
+    },
+    {
+      "id": "artifact5",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact5"
+    },
+    {
+      "id": "artifact6",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact4",
+          "artifact5"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact7",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact0",
+          "artifact3",
+          "artifact6"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact8",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact7"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,sedes"
+    },
+    {
+      "id": "artifact9",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact9"
+    },
+    {
+      "id": "artifact10",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact10"
+    },
+    {
+      "id": "artifact11",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact11"
+    },
+    {
+      "id": "artifact12",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact10",
+          "artifact11"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#ffdda2"
+        }
+      }
+    },
+    {
+      "id": "artifact13",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact13"
+    },
+    {
+      "id": "artifact14",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact14"
+    },
+    {
+      "id": "artifact15",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact13",
+          "artifact14"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact16",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact16"
+    },
+    {
+      "id": "artifact17",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact9",
+          "artifact12",
+          "artifact15",
+          "artifact16"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact18",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact17"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,queretaro"
+    },
+    {
+      "id": "artifact19",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact19"
+    },
+    {
+      "id": "artifact20",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact20"
+    },
+    {
+      "id": "artifact21",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact21"
+    },
+    {
+      "id": "artifact22",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact20",
+          "artifact21"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#ffdda2"
+        }
+      }
+    },
+    {
+      "id": "artifact23",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact23"
+    },
+    {
+      "id": "artifact24",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact24"
+    },
+    {
+      "id": "artifact25",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact23",
+          "artifact24"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact26",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact26"
+    },
+    {
+      "id": "artifact27",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact19",
+          "artifact22",
+          "artifact25",
+          "artifact26"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact28",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact27"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,puebla"
+    },
+    {
+      "id": "artifact29",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact29"
+    },
+    {
+      "id": "artifact30",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact30"
+    },
+    {
+      "id": "artifact31",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact31"
+    },
+    {
+      "id": "artifact32",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact30",
+          "artifact31"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#ffdda2"
+        }
+      }
+    },
+    {
+      "id": "artifact33",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact33"
+    },
+    {
+      "id": "artifact34",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact34"
+    },
+    {
+      "id": "artifact35",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact33",
+          "artifact34"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact36",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact36"
+    },
+    {
+      "id": "artifact37",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em",
+          "background": "#ffdda2",
+          "borderRadius": "3px",
+          "padding": "7px",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact37"
+    },
+    {
+      "id": "artifact38",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact29",
+          "artifact32",
+          "artifact35",
+          "artifact36",
+          "artifact37"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact39",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact38"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nota1"
+    },
+    {
+      "id": "artifact40",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact40"
+    },
+    {
+      "id": "artifact41",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact41"
+    },
+    {
+      "id": "artifact42",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact42"
+    },
+    {
+      "id": "artifact43",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact41",
+          "artifact42"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#d5f98a"
+        }
+      }
+    },
+    {
+      "id": "artifact44",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact44"
+    },
+    {
+      "id": "artifact45",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact45"
+    },
+    {
+      "id": "artifact46",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact44",
+          "artifact45"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact47",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact47"
+    },
+    {
+      "id": "artifact48",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact48"
+    },
+    {
+      "id": "artifact49",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact49"
+    },
+    {
+      "id": "artifact50",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact40",
+          "artifact43",
+          "artifact46",
+          "artifact47",
+          "artifact48",
+          "artifact49"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact51",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact50"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cerrada1;any:scopeEq,values.paso,repetir1;any:scopeEq,values.paso,conflicto1;any:scopeEq,values.paso,acta1"
+    },
+    {
+      "id": "artifact52",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact52"
+    },
+    {
+      "id": "artifact53",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact53"
+    },
+    {
+      "id": "artifact54",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact54"
+    },
+    {
+      "id": "artifact55",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact53",
+          "artifact54"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#d5f98a"
+        }
+      }
+    },
+    {
+      "id": "artifact56",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact56"
+    },
+    {
+      "id": "artifact57",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact57"
+    },
+    {
+      "id": "artifact58",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact56",
+          "artifact57"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact59",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact59"
+    },
+    {
+      "id": "artifact60",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact52",
+          "artifact55",
+          "artifact58",
+          "artifact59"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact61",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact60"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,otra1"
+    },
+    {
+      "id": "artifact62",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact62"
+    },
+    {
+      "id": "artifact63",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact63"
+    },
+    {
+      "id": "artifact64",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact64"
+    },
+    {
+      "id": "artifact65",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact63",
+          "artifact64"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#ffdda2"
+        }
+      }
+    },
+    {
+      "id": "artifact66",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact66"
+    },
+    {
+      "id": "artifact67",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact67"
+    },
+    {
+      "id": "artifact68",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact66",
+          "artifact67"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact69",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact69"
+    },
+    {
+      "id": "artifact70",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em",
+          "background": "#ffdda2",
+          "borderRadius": "3px",
+          "padding": "7px",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact70"
+    },
+    {
+      "id": "artifact71",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact62",
+          "artifact65",
+          "artifact68",
+          "artifact69",
+          "artifact70"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact72",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact71"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nota0"
+    },
+    {
+      "id": "artifact73",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact73"
+    },
+    {
+      "id": "artifact74",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact74"
+    },
+    {
+      "id": "artifact75",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact75"
+    },
+    {
+      "id": "artifact76",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact74",
+          "artifact75"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#ffdda2"
+        }
+      }
+    },
+    {
+      "id": "artifact77",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact77"
+    },
+    {
+      "id": "artifact78",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact78"
+    },
+    {
+      "id": "artifact79",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact77",
+          "artifact78"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact80",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact80"
+    },
+    {
+      "id": "artifact81",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact81"
+    },
+    {
+      "id": "artifact82",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact82"
+    },
+    {
+      "id": "artifact83",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact73",
+          "artifact76",
+          "artifact79",
+          "artifact80",
+          "artifact81",
+          "artifact82"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact84",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact83"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cerrada0;any:scopeEq,values.paso,repetir0;any:scopeEq,values.paso,conflicto0;any:scopeEq,values.paso,acta0"
+    },
+    {
+      "id": "artifact85",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.16",
+          "overflowWrap": "anywhere",
+          "fontSize": "clamp(1.25rem, 2.4vw, 1.7rem)",
+          "fontWeight": "750"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact85"
+    },
+    {
+      "id": "artifact86",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact86"
+    },
+    {
+      "id": "artifact87",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact87"
+    },
+    {
+      "id": "artifact88",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact86",
+          "artifact87"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#ffdda2"
+        }
+      }
+    },
+    {
+      "id": "artifact89",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact89"
+    },
+    {
+      "id": "artifact90",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact90"
+    },
+    {
+      "id": "artifact91",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact89",
+          "artifact90"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "3px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "9px 12px",
+          "borderLeft": "4px solid #0b3337",
+          "background": "#9ce9e1"
+        }
+      }
+    },
+    {
+      "id": "artifact92",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#0b3337",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.83rem",
+          "fontWeight": "700",
+          "letterSpacing": "0.035em"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.artifact92"
+    },
+    {
+      "id": "artifact93",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact85",
+          "artifact88",
+          "artifact91",
+          "artifact92"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "11px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "padding": "clamp(12px, 1.6vw, 20px)",
+          "background": "#f2f6ee",
+          "borderRadius": "5px"
+        }
+      }
+    },
+    {
+      "id": "artifact94",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "artifact93"
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "7px",
+          "boxSizing": "border-box",
+          "minWidth": "0",
+          "width": "100%"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,otra0"
+    },
+    {
+      "id": "caseEvidence",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "artifact8",
+          "artifact18",
+          "artifact28",
+          "artifact39",
+          "artifact51",
+          "artifact61",
+          "artifact72",
+          "artifact84",
+          "artifact94"
+        ],
+        "styles": {
+          "gap": "10px",
+          "minWidth": "0",
+          "alignItems": "stretch"
+        }
+      }
+    },
+    {
+      "id": "field0Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field0Label"
+    },
+    {
+      "id": "field0Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field0Value"
+    },
+    {
+      "id": "field0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field0Label",
+          "field0Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,sedes"
+    },
+    {
+      "id": "field1Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field1Label"
+    },
+    {
+      "id": "field1Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field1Value"
+    },
+    {
+      "id": "field1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field1Label",
+          "field1Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,queretaro;any:scopeEq,values.paso,otra1;any:scopeEq,values.paso,otra0"
+    },
+    {
+      "id": "field2Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field2Label"
+    },
+    {
+      "id": "field2Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field2Value"
+    },
+    {
+      "id": "field2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field2Label",
+          "field2Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,puebla;any:scopeEq,values.paso,nota1;any:scopeEq,values.paso,cerrada1;any:scopeEq,values.paso,repetir1;any:scopeEq,values.paso,conflicto1;any:scopeEq,values.paso,acta1;any:scopeEq,values.paso,nota0;any:scopeEq,values.paso,cerrada0;any:scopeEq,values.paso,repetir0;any:scopeEq,values.paso,conflicto0;any:scopeEq,values.paso,acta0"
+    },
+    {
+      "id": "field3Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field3Label"
+    },
+    {
+      "id": "field3Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field3Value"
+    },
+    {
+      "id": "field3",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field3Label",
+          "field3Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,sedes"
+    },
+    {
+      "id": "field4Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field4Label"
+    },
+    {
+      "id": "field4Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field4Value"
+    },
+    {
+      "id": "field4",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field4Label",
+          "field4Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,queretaro;any:scopeEq,values.paso,otra1;any:scopeEq,values.paso,otra0"
+    },
+    {
+      "id": "field5Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field5Label"
+    },
+    {
+      "id": "field5Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field5Value"
+    },
+    {
+      "id": "field5",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field5Label",
+          "field5Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,puebla;any:scopeEq,values.paso,nota1;any:scopeEq,values.paso,cerrada1;any:scopeEq,values.paso,repetir1;any:scopeEq,values.paso,conflicto1;any:scopeEq,values.paso,acta1;any:scopeEq,values.paso,nota0;any:scopeEq,values.paso,cerrada0;any:scopeEq,values.paso,repetir0;any:scopeEq,values.paso,conflicto0;any:scopeEq,values.paso,acta0"
+    },
+    {
+      "id": "field6Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field6Label"
+    },
+    {
+      "id": "field6Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#b3f71f",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field6Value"
+    },
+    {
+      "id": "field6",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field6Label",
+          "field6Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,sedes"
+    },
+    {
+      "id": "field7Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field7Label"
+    },
+    {
+      "id": "field7Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#b3f71f",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field7Value"
+    },
+    {
+      "id": "field7",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field7Label",
+          "field7Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,queretaro;any:scopeEq,values.paso,otra1;any:scopeEq,values.paso,otra0"
+    },
+    {
+      "id": "field8Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field8Label"
+    },
+    {
+      "id": "field8Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#b3f71f",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field8Value"
+    },
+    {
+      "id": "field8",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field8Label",
+          "field8Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,puebla"
+    },
+    {
+      "id": "field9Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field9Label"
+    },
+    {
+      "id": "field9Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field9Value"
+    },
+    {
+      "id": "field9",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field9Label",
+          "field9Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nota1;any:scopeEq,values.paso,nota0"
+    },
+    {
+      "id": "field10Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field10Label"
+    },
+    {
+      "id": "field10Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field10Value"
+    },
+    {
+      "id": "field10",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field10Label",
+          "field10Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cerrada1;any:scopeEq,values.paso,repetir1;any:scopeEq,values.paso,conflicto1;any:scopeEq,values.paso,acta1;any:scopeEq,values.paso,cerrada0;any:scopeEq,values.paso,repetir0;any:scopeEq,values.paso,conflicto0;any:scopeEq,values.paso,acta0"
+    },
+    {
+      "id": "field11Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field11Label"
+    },
+    {
+      "id": "field11Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#b3f71f",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field11Value"
+    },
+    {
+      "id": "field11",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field11Label",
+          "field11Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nota1"
+    },
+    {
+      "id": "field12Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field12Label"
+    },
+    {
+      "id": "field12Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field12Value"
+    },
+    {
+      "id": "field12",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field12Label",
+          "field12Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cerrada1;any:scopeEq,values.paso,repetir1;any:scopeEq,values.paso,conflicto1;any:scopeEq,values.paso,acta1"
+    },
+    {
+      "id": "field13Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field13Label"
+    },
+    {
+      "id": "field13Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#b3f71f",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field13Value"
+    },
+    {
+      "id": "field13",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field13Label",
+          "field13Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nota0"
+    },
+    {
+      "id": "field14Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field14Label"
+    },
+    {
+      "id": "field14Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#effdff",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field14Value"
+    },
+    {
+      "id": "field14",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field14Label",
+          "field14Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cerrada0;any:scopeEq,values.paso,repetir0;any:scopeEq,values.paso,conflicto0;any:scopeEq,values.paso,acta0"
+    },
+    {
+      "id": "field15Label",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#bfd7db",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontSize": "0.95rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field15Label"
+    },
+    {
+      "id": "field15Value",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0",
+        "text": "",
+        "styles": {
+          "color": "#b3f71f",
+          "lineHeight": "1.45",
+          "overflowWrap": "anywhere",
+          "fontWeight": "700",
+          "fontSize": "1.12rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.field15Value"
+    },
+    {
+      "id": "field15",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "field15Label",
+          "field15Value"
+        ],
+        "styles": {
+          "gap": "4px",
+          "minWidth": "0",
+          "paddingLeft": "12px",
+          "borderLeft": "2px solid #40777b"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cerrada1;any:scopeEq,values.paso,repetir1;any:scopeEq,values.paso,conflicto1;any:scopeEq,values.paso,acta1;any:scopeEq,values.paso,cerrada0;any:scopeEq,values.paso,repetir0;any:scopeEq,values.paso,conflicto0;any:scopeEq,values.paso,acta0"
+    },
+    {
       "id": "sheetTitle",
       "type": "text",
       "config": {
@@ -1887,1439 +4932,36 @@
       "valueInstructions": "set:config.text,i18n,page.sheetTitle"
     },
     {
-      "id": "entry0r0Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry0r0Label"
-    },
-    {
-      "id": "entry0r0Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry0r0Value"
-    },
-    {
-      "id": "entry0r0",
+      "id": "recordFields",
       "type": "container",
       "config": {
         "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
+        "classes": "",
         "components": [
-          "entry0r0Label",
-          "entry0r0Value"
+          "field0",
+          "field1",
+          "field2",
+          "field3",
+          "field4",
+          "field5",
+          "field6",
+          "field7",
+          "field8",
+          "field9",
+          "field10",
+          "field11",
+          "field12",
+          "field13",
+          "field14",
+          "field15"
         ],
         "styles": {
-          "gap": "4px 12px"
+          "width": "100%",
+          "display": "grid",
+          "gap": "14px",
+          "gridTemplateColumns": "repeat(auto-fit, minmax(min(100%, 145px), 1fr))"
         }
       }
-    },
-    {
-      "id": "entry0r1Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry0r1Label"
-    },
-    {
-      "id": "entry0r1Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry0r1Value"
-    },
-    {
-      "id": "entry0r1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry0r1Label",
-          "entry0r1Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry0r2Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry0r2Label"
-    },
-    {
-      "id": "entry0r2Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry0r2Value"
-    },
-    {
-      "id": "entry0r2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry0r2Label",
-          "entry0r2Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "record0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-width-100per",
-        "components": [
-          "entry0r0",
-          "entry0r1",
-          "entry0r2"
-        ],
-        "styles": {
-          "borderTop": "1px solid #28505a",
-          "paddingTop": "16px",
-          "gap": "12px"
-        }
-      },
-      "condition": "any:scopeEq,values.paso,sedes"
-    },
-    {
-      "id": "entry1r0Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry1r0Label"
-    },
-    {
-      "id": "entry1r0Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry1r0Value"
-    },
-    {
-      "id": "entry1r0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry1r0Label",
-          "entry1r0Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry1r1Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry1r1Label"
-    },
-    {
-      "id": "entry1r1Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry1r1Value"
-    },
-    {
-      "id": "entry1r1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry1r1Label",
-          "entry1r1Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry1r2Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry1r2Label"
-    },
-    {
-      "id": "entry1r2Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry1r2Value"
-    },
-    {
-      "id": "entry1r2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry1r2Label",
-          "entry1r2Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "record1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-width-100per",
-        "components": [
-          "entry1r0",
-          "entry1r1",
-          "entry1r2"
-        ],
-        "styles": {
-          "borderTop": "1px solid #28505a",
-          "paddingTop": "16px",
-          "gap": "12px"
-        }
-      },
-      "condition": "any:scopeEq,values.paso,queretaro;any:scopeEq,values.paso,otra1;any:scopeEq,values.paso,otra0"
-    },
-    {
-      "id": "entry2r0Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry2r0Label"
-    },
-    {
-      "id": "entry2r0Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry2r0Value"
-    },
-    {
-      "id": "entry2r0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry2r0Label",
-          "entry2r0Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry2r1Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry2r1Label"
-    },
-    {
-      "id": "entry2r1Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry2r1Value"
-    },
-    {
-      "id": "entry2r1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry2r1Label",
-          "entry2r1Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry2r2Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry2r2Label"
-    },
-    {
-      "id": "entry2r2Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry2r2Value"
-    },
-    {
-      "id": "entry2r2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry2r2Label",
-          "entry2r2Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "record2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-width-100per",
-        "components": [
-          "entry2r0",
-          "entry2r1",
-          "entry2r2"
-        ],
-        "styles": {
-          "borderTop": "1px solid #28505a",
-          "paddingTop": "16px",
-          "gap": "12px"
-        }
-      },
-      "condition": "any:scopeEq,values.paso,puebla"
-    },
-    {
-      "id": "entry3r0Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r0Label"
-    },
-    {
-      "id": "entry3r0Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r0Value"
-    },
-    {
-      "id": "entry3r0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry3r0Label",
-          "entry3r0Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry3r1Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r1Label"
-    },
-    {
-      "id": "entry3r1Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r1Value"
-    },
-    {
-      "id": "entry3r1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry3r1Label",
-          "entry3r1Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry3r2Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r2Label"
-    },
-    {
-      "id": "entry3r2Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r2Value"
-    },
-    {
-      "id": "entry3r2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry3r2Label",
-          "entry3r2Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry3r3Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r3Label"
-    },
-    {
-      "id": "entry3r3Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry3r3Value"
-    },
-    {
-      "id": "entry3r3",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry3r3Label",
-          "entry3r3Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "record3",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-width-100per",
-        "components": [
-          "entry3r0",
-          "entry3r1",
-          "entry3r2",
-          "entry3r3"
-        ],
-        "styles": {
-          "borderTop": "1px solid #28505a",
-          "paddingTop": "16px",
-          "gap": "12px"
-        }
-      },
-      "condition": "any:scopeEq,values.paso,nota1"
-    },
-    {
-      "id": "entry4r0Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r0Label"
-    },
-    {
-      "id": "entry4r0Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r0Value"
-    },
-    {
-      "id": "entry4r0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry4r0Label",
-          "entry4r0Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry4r1Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r1Label"
-    },
-    {
-      "id": "entry4r1Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r1Value"
-    },
-    {
-      "id": "entry4r1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry4r1Label",
-          "entry4r1Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry4r2Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r2Label"
-    },
-    {
-      "id": "entry4r2Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r2Value"
-    },
-    {
-      "id": "entry4r2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry4r2Label",
-          "entry4r2Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry4r3Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r3Label"
-    },
-    {
-      "id": "entry4r3Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r3Value"
-    },
-    {
-      "id": "entry4r3",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry4r3Label",
-          "entry4r3Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry4r4Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r4Label"
-    },
-    {
-      "id": "entry4r4Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry4r4Value"
-    },
-    {
-      "id": "entry4r4",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry4r4Label",
-          "entry4r4Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "record4",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-width-100per",
-        "components": [
-          "entry4r0",
-          "entry4r1",
-          "entry4r2",
-          "entry4r3",
-          "entry4r4"
-        ],
-        "styles": {
-          "borderTop": "1px solid #28505a",
-          "paddingTop": "16px",
-          "gap": "12px"
-        }
-      },
-      "condition": "any:scopeEq,values.paso,cerrada1;any:scopeEq,values.paso,repetir1;any:scopeEq,values.paso,conflicto1"
-    },
-    {
-      "id": "entry5r0Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r0Label"
-    },
-    {
-      "id": "entry5r0Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r0Value"
-    },
-    {
-      "id": "entry5r0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry5r0Label",
-          "entry5r0Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry5r1Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r1Label"
-    },
-    {
-      "id": "entry5r1Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r1Value"
-    },
-    {
-      "id": "entry5r1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry5r1Label",
-          "entry5r1Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry5r2Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r2Label"
-    },
-    {
-      "id": "entry5r2Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r2Value"
-    },
-    {
-      "id": "entry5r2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry5r2Label",
-          "entry5r2Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry5r3Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r3Label"
-    },
-    {
-      "id": "entry5r3Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry5r3Value"
-    },
-    {
-      "id": "entry5r3",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry5r3Label",
-          "entry5r3Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "record5",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-width-100per",
-        "components": [
-          "entry5r0",
-          "entry5r1",
-          "entry5r2",
-          "entry5r3"
-        ],
-        "styles": {
-          "borderTop": "1px solid #28505a",
-          "paddingTop": "16px",
-          "gap": "12px"
-        }
-      },
-      "condition": "any:scopeEq,values.paso,nota0"
-    },
-    {
-      "id": "entry6r0Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r0Label"
-    },
-    {
-      "id": "entry6r0Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r0Value"
-    },
-    {
-      "id": "entry6r0",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry6r0Label",
-          "entry6r0Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry6r1Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r1Label"
-    },
-    {
-      "id": "entry6r1Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r1Value"
-    },
-    {
-      "id": "entry6r1",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry6r1Label",
-          "entry6r1Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry6r2Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r2Label"
-    },
-    {
-      "id": "entry6r2Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r2Value"
-    },
-    {
-      "id": "entry6r2",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry6r2Label",
-          "entry6r2Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry6r3Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r3Label"
-    },
-    {
-      "id": "entry6r3Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#effdff",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r3Value"
-    },
-    {
-      "id": "entry6r3",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry6r3Label",
-          "entry6r3Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "entry6r4Label",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontSize": "0.98rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r4Label"
-    },
-    {
-      "id": "entry6r4Value",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0",
-        "text": "",
-        "styles": {
-          "color": "#b3f71f",
-          "lineHeight": "1.45",
-          "overflowWrap": "anywhere",
-          "fontWeight": "700",
-          "fontSize": "1.02rem"
-        }
-      },
-      "valueInstructions": "set:config.text,i18n,page.entry6r4Value"
-    },
-    {
-      "id": "entry6r4",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-width-100per",
-        "components": [
-          "entry6r4Label",
-          "entry6r4Value"
-        ],
-        "styles": {
-          "gap": "4px 12px"
-        }
-      }
-    },
-    {
-      "id": "record6",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-width-100per",
-        "components": [
-          "entry6r0",
-          "entry6r1",
-          "entry6r2",
-          "entry6r3",
-          "entry6r4"
-        ],
-        "styles": {
-          "borderTop": "1px solid #28505a",
-          "paddingTop": "16px",
-          "gap": "12px"
-        }
-      },
-      "condition": "any:scopeEq,values.paso,cerrada0;any:scopeEq,values.paso,repetir0;any:scopeEq,values.paso,conflicto0"
     },
     {
       "id": "ledger",
@@ -3329,22 +4971,41 @@
         "classes": "zProse ank-width-100per",
         "components": [
           "sheetTitle",
-          "record0",
-          "record1",
-          "record2",
-          "record3",
-          "record4",
-          "record5",
-          "record6"
+          "recordFields"
         ],
         "styles": {
           "boxSizing": "border-box",
-          "padding": "clamp(16px, 2.2vw, 30px)",
+          "padding": "clamp(14px, 1.8vw, 22px)",
           "gap": "15px",
           "borderRadius": "6px",
           "background": "#06252b",
           "border": "1px solid #28505a"
         }
+      }
+    },
+    {
+      "id": "inspectCase",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver el detalle ↓",
+        "classes": "zTextLink ank-color-linkColor ank-fontSize-1rem ank-cursor-pointer ank-bg-transparent ank-border-none ank-p-0",
+        "styles": {
+          "minHeight": "44px"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,inspectCase,location,sedepulso;skipToMain:detalle"
+    },
+    {
+      "id": "inspectCaseWrapper",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-lg-none",
+        "components": [
+          "inspectCase"
+        ],
+        "styles": {}
       }
     },
     {
@@ -3354,6 +5015,7 @@
         "tag": "div",
         "classes": "zProse ank-width-100per",
         "components": [
+          "inspectCaseWrapper",
           "sedes",
           "queretaro",
           "puebla",
@@ -3361,14 +5023,37 @@
           "cerrada1",
           "repetir1",
           "conflicto1",
+          "acta1",
           "otra1",
           "nota0",
           "cerrada0",
           "repetir0",
           "conflicto0",
+          "acta0",
           "otra0"
         ],
-        "styles": {}
+        "styles": {
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "details",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "caseEvidence"
+        ],
+        "styles": {
+          "scrollMarginTop": "130px",
+          "scrollMarginBottom": "22px",
+          "minWidth": "0"
+        },
+        "id": "detalle",
+        "tabindex": -1,
+        "ariaLabel": "Control de inspecciones"
       }
     },
     {
@@ -3379,7 +5064,7 @@
         "classes": "zSplit ank-width-100per",
         "components": [
           "decisions",
-          "ledger"
+          "details"
         ],
         "styles": {
           "borderTop": "1px solid #28505a",
@@ -3387,6 +5072,31 @@
           "gap": "12px",
           "columnGap": "clamp(24px,5vw,70px)"
         }
+      }
+    },
+    {
+      "id": "resumeCase",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a la decisión ↑",
+        "classes": "zTextLink ank-color-linkColor ank-fontSize-1rem ank-cursor-pointer ank-bg-transparent ank-border-none ank-p-0",
+        "styles": {
+          "minHeight": "44px"
+        }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,resumeCase,location,sedepulso;skipToMain:decision"
+    },
+    {
+      "id": "resumeCaseWrapper",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-lg-none",
+        "components": [
+          "resumeCase"
+        ],
+        "styles": {}
       }
     },
     {
@@ -3437,6 +5147,8 @@
           "demoHead",
           "notice",
           "mainSplit",
+          "ledger",
+          "resumeCaseWrapper",
           "resumeExercise",
           "back"
         ]
@@ -3482,7 +5194,7 @@
       "id": "evaluateFlow",
       "type": "link",
       "config": {
-        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20evaluar%20el%20flujo%20de%20cotizaci%C3%B3n%20a%20pedido%20con%20Operaciones%20y%20TI.%20%C2%BFPodemos%20revisar%20un%20ejemplo%20ficticio%3F",
+        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20evaluar%20el%20flujo%20de%20SedePulso%20con%20Operaciones%20y%20TI.%20%C2%BFPodemos%20revisar%20un%20ejemplo%20ficticio%3F",
         "classes": "zPrimaryAction ank-color-bgColor",
         "text": "",
         "target": "_blank",
