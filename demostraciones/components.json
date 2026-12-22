@@ -4,6 +4,914 @@
   "pageId": "demostraciones",
   "components": [
     {
+      "id": "cratebase0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "29.0%",
+          "top": "2.0%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "1",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "29.0%",
+          "top": "2.0%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "1",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "17.4%",
+          "top": "13.2%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "2",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "17.4%",
+          "top": "13.2%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "2",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "5.8%",
+          "top": "24.4%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "3",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "5.8%",
+          "top": "24.4%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "3",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase3",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "40.6%",
+          "top": "13.2%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "2",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent3",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "40.6%",
+          "top": "13.2%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "2",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase4",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "29.0%",
+          "top": "24.4%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "3",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent4",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "29.0%",
+          "top": "24.4%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "3",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase5",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "17.4%",
+          "top": "35.6%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "4",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent5",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "17.4%",
+          "top": "35.6%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "4",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase6",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "52.2%",
+          "top": "24.4%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "3",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent6",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "52.2%",
+          "top": "24.4%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "3",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase7",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "40.6%",
+          "top": "35.6%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "4",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent7",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "40.6%",
+          "top": "35.6%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "4",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase8",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "29.0%",
+          "top": "46.8%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "5",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent8",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "29.0%",
+          "top": "46.8%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "5",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase9",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "63.8%",
+          "top": "35.6%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "4",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent9",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "63.8%",
+          "top": "35.6%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "4",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase10",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "52.2%",
+          "top": "46.8%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "5",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent10",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "52.2%",
+          "top": "46.8%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "5",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase11",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "40.6%",
+          "top": "58.0%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "6",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "cratesent11",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "40.6%",
+          "top": "58.0%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "6",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "cratebase12",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "75.4%",
+          "top": "46.8%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "5",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,recompraQuince"
+    },
+    {
+      "id": "cratesent12",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "75.4%",
+          "top": "46.8%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "5",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,finQuince"
+    },
+    {
+      "id": "cratepending12",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "75.4%",
+          "top": "46.8%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "5",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#ffdb88 0deg 64deg,#96602c 64deg 180deg,#cc8c3c 180deg 296deg,#ffdb88 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,aceptada"
+    },
+    {
+      "id": "cratebase13",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "63.8%",
+          "top": "58.0%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "6",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,recompraQuince"
+    },
+    {
+      "id": "cratesent13",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "63.8%",
+          "top": "58.0%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "6",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,finQuince"
+    },
+    {
+      "id": "cratepending13",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "63.8%",
+          "top": "58.0%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "6",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#ffdb88 0deg 64deg,#96602c 64deg 180deg,#cc8c3c 180deg 296deg,#ffdb88 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,aceptada"
+    },
+    {
+      "id": "cratebase14",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "52.2%",
+          "top": "69.2%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "7",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#8ef3df 0deg 64deg,#17606a 64deg 180deg,#389d9a 180deg 296deg,#8ef3df 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,recompraQuince"
+    },
+    {
+      "id": "cratesent14",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "52.2%",
+          "top": "69.2%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "7",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#d0fa60 0deg 64deg,#618725 64deg 180deg,#93be36 180deg 296deg,#d0fa60 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,finQuince"
+    },
+    {
+      "id": "cratepending14",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [],
+        "styles": {
+          "position": "absolute",
+          "left": "52.2%",
+          "top": "69.2%",
+          "width": "22%",
+          "height": "44%",
+          "zIndex": "7",
+          "clipPath": "polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%)",
+          "background": "linear-gradient(26deg,transparent 46%,#edffff99 46% 54%,transparent 54%) 0 0 / 100% 48% no-repeat,linear-gradient(26deg,transparent 40%,#f5ffedbc 40% 65%,transparent 65%) 11% 69% / 24% 32% no-repeat,conic-gradient(from 0deg at 50% 48%,#ffdb88 0deg 64deg,#96602c 64deg 180deg,#cc8c3c 180deg 296deg,#ffdb88 296deg 360deg)"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,aceptada"
+    },
+    {
+      "id": "orderCrates",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "cratebase0",
+          "cratesent0",
+          "cratebase1",
+          "cratesent1",
+          "cratebase2",
+          "cratesent2",
+          "cratebase3",
+          "cratesent3",
+          "cratebase4",
+          "cratesent4",
+          "cratebase5",
+          "cratesent5",
+          "cratebase6",
+          "cratesent6",
+          "cratebase7",
+          "cratesent7",
+          "cratebase8",
+          "cratesent8",
+          "cratebase9",
+          "cratesent9",
+          "cratebase10",
+          "cratesent10",
+          "cratebase11",
+          "cratesent11",
+          "cratebase12",
+          "cratesent12",
+          "cratepending12",
+          "cratebase13",
+          "cratesent13",
+          "cratepending13",
+          "cratebase14",
+          "cratesent14",
+          "cratepending14"
+        ],
+        "styles": {
+          "width": "100%",
+          "maxWidth": "clamp(166px,47vw,252px)",
+          "aspectRatio": "2.05",
+          "position": "relative",
+          "margin": "0 auto",
+          "isolation": "isolate"
+        }
+      }
+    },
+    {
+      "id": "crateLabel0",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel0",
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso"
+    },
+    {
+      "id": "crateLabel1",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel1",
+      "condition": "any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,original;any:scopeEq,values.paso,doce"
+    },
+    {
+      "id": "crateLabel2",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel2",
+      "condition": "any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,aceptada"
+    },
+    {
+      "id": "crateLabel3",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel3",
+      "condition": "any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,quince"
+    },
+    {
+      "id": "crateLabel4",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel4",
+      "condition": "any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince"
+    },
+    {
+      "id": "crateLabel5",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel5",
+      "condition": "any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce"
+    },
+    {
+      "id": "crateLabel6",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel6",
+      "condition": "any:scopeEq,values.paso,finQuince"
+    },
+    {
+      "id": "crateLabel7",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel7",
+      "condition": "any:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "crateLabel8",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel8",
+      "condition": "any:scopeEq,values.paso,recompraQuince"
+    },
+    {
+      "id": "crateLabel9",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.88rem",
+          "textAlign": "center",
+          "lineHeight": "1.4",
+          "margin": "10px 0 0"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.crateLabel9",
+      "condition": "any:scopeEq,values.paso,recompraDoce"
+    },
+    {
+      "id": "orderDisplay",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "",
+        "components": [
+          "orderCrates",
+          "crateLabel0",
+          "crateLabel1",
+          "crateLabel2",
+          "crateLabel3",
+          "crateLabel4",
+          "crateLabel5",
+          "crateLabel6",
+          "crateLabel7",
+          "crateLabel8",
+          "crateLabel9"
+        ],
+        "styles": {
+          "width": "100%",
+          "padding": "4px 0 10px",
+          "background": "linear-gradient(32deg, transparent 48%,#285a6130 49% 51%,transparent 52%) 0 0 / 32px 20px,linear-gradient(-32deg, transparent 48%,#285a6130 49% 51%,transparent 52%) 0 0 / 32px 20px"
+        }
+      },
+      "condition": "any:scopeEq,values.paso,cotizacion;any:scopeEq,values.paso,emitida;any:scopeEq,values.paso,repetida;any:scopeEq,values.paso,lista;any:scopeEq,values.paso,version;any:scopeEq,values.paso,traspaso;any:scopeEq,values.paso,orden;any:scopeEq,values.paso,reenvio;any:scopeEq,values.paso,otroAviso;any:scopeEq,values.paso,revision;any:scopeEq,values.paso,aprobado;any:scopeEq,values.paso,sinAceptacion;any:scopeEq,values.paso,aceptada;any:scopeEq,values.paso,nueva;any:scopeEq,values.paso,original;any:scopeEq,values.paso,quince;any:scopeEq,values.paso,siete;any:scopeEq,values.paso,limiteQuince;any:scopeEq,values.paso,finQuince;any:scopeEq,values.paso,recompraQuince;any:scopeEq,values.paso,doce;any:scopeEq,values.paso,cuatro;any:scopeEq,values.paso,limiteDoce;any:scopeEq,values.paso,finDoce;any:scopeEq,values.paso,recompraDoce"
+    },
+    {
       "id": "ordercotizacionProgress",
       "type": "container",
       "config": {
@@ -11,7 +919,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 6%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 20%,#28505a 0)"
         }
       }
     },
@@ -41,7 +949,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.ordercotizacionCount"
     },
@@ -61,7 +972,11 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
-        "text": ""
+        "text": "",
+        "styles": {
+          "lineHeight": "1.45",
+          "paddingTop": "8px"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.ordercotizacionText"
     },
@@ -70,10 +985,26 @@
       "type": "button",
       "config": {
         "type": "button",
-        "label": "Reabrir C-104",
-        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+        "label": "Emitir C-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "paddingInline": "clamp(12px,2vw,20px)"
+        }
       },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_version,location,demostraciones;setScopeValue:paso,version;focusElementById:paso-version"
+      "eventInstructions": "trackEvent:cta_click,cta,sim_emitida,location,demostraciones;setScopeValue:paso,emitida;focusElementById:paso-emitida"
+    },
+    {
+      "id": "ordercotizacionOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Probar sin tarifa",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem",
+        "styles": {
+          "paddingInline": "clamp(12px,2vw,20px)"
+        }
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_sinTarifa,location,demostraciones;setScopeValue:paso,sinTarifa;focusElementById:paso-sinTarifa"
     },
     {
       "id": "ordercotizacionActions",
@@ -82,7 +1013,8 @@
         "tag": "div",
         "classes": "zActions",
         "components": [
-          "ordercotizacionGo"
+          "ordercotizacionGo",
+          "ordercotizacionOther"
         ]
       }
     },
@@ -104,10 +1036,501 @@
         "id": "paso-cotizacion",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px",
+          "gap": "clamp(8px,1vw,12px)"
+        },
+        "ariaLabel": "CotiTrama · Ventas · Cotización C-104 · 12 cajas"
       },
       "condition": "all:scopeEq,values.paso,cotizacion"
+    },
+    {
+      "id": "ordersinTarifaProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 20%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordersinTarifaStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinTarifaStep"
+    },
+    {
+      "id": "ordersinTarifaHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinTarifaHeading"
+    },
+    {
+      "id": "ordersinTarifaCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinTarifaCount"
+    },
+    {
+      "id": "ordersinTarifaRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinTarifaRef"
+    },
+    {
+      "id": "ordersinTarifaText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinTarifaText"
+    },
+    {
+      "id": "ordersinTarifaGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a los tornillos",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordersinTarifaReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordersinTarifaActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordersinTarifaGo",
+          "ordersinTarifaReset"
+        ]
+      }
+    },
+    {
+      "id": "ordersinTarifa",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordersinTarifaProgress",
+          "ordersinTarifaStep",
+          "ordersinTarifaHeading",
+          "ordersinTarifaCount",
+          "ordersinTarifaRef",
+          "ordersinTarifaText",
+          "ordersinTarifaActions"
+        ],
+        "id": "paso-sinTarifa",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "CotiTrama · Catálogo · Emisión bloqueada · Sin tarifa"
+      },
+      "condition": "all:scopeEq,values.paso,sinTarifa"
+    },
+    {
+      "id": "orderemitidaProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 20%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderemitidaStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderemitidaStep"
+    },
+    {
+      "id": "orderemitidaHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderemitidaHeading"
+    },
+    {
+      "id": "orderemitidaCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderemitidaCount"
+    },
+    {
+      "id": "orderemitidaRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderemitidaRef"
+    },
+    {
+      "id": "orderemitidaText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderemitidaText"
+    },
+    {
+      "id": "orderemitidaGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reenviar C-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_repetida,location,demostraciones;setScopeValue:paso,repetida;focusElementById:paso-repetida"
+    },
+    {
+      "id": "orderemitidaReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderemitidaActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderemitidaGo",
+          "orderemitidaReset"
+        ]
+      }
+    },
+    {
+      "id": "orderemitida",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderemitidaProgress",
+          "orderemitidaStep",
+          "orderemitidaHeading",
+          "orderemitidaCount",
+          "orderemitidaRef",
+          "orderemitidaText",
+          "orderemitidaActions"
+        ],
+        "id": "paso-emitida",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "CotiTrama · Ventas · Propuesta emitida · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,emitida"
+    },
+    {
+      "id": "orderrepetidaProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 20%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderrepetidaStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrepetidaStep"
+    },
+    {
+      "id": "orderrepetidaHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrepetidaHeading"
+    },
+    {
+      "id": "orderrepetidaCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrepetidaCount"
+    },
+    {
+      "id": "orderrepetidaRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrepetidaRef"
+    },
+    {
+      "id": "orderrepetidaText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrepetidaText"
+    },
+    {
+      "id": "orderrepetidaGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Publicar lista V2",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_lista,location,demostraciones;setScopeValue:paso,lista;focusElementById:paso-lista"
+    },
+    {
+      "id": "orderrepetidaReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderrepetidaActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderrepetidaGo",
+          "orderrepetidaReset"
+        ]
+      }
+    },
+    {
+      "id": "orderrepetida",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderrepetidaProgress",
+          "orderrepetidaStep",
+          "orderrepetidaHeading",
+          "orderrepetidaCount",
+          "orderrepetidaRef",
+          "orderrepetidaText",
+          "orderrepetidaActions"
+        ],
+        "id": "paso-repetida",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "CotiTrama · Historial · Una sola propuesta · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,repetida"
+    },
+    {
+      "id": "orderlistaProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 20%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderlistaStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlistaStep"
+    },
+    {
+      "id": "orderlistaHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlistaHeading"
+    },
+    {
+      "id": "orderlistaCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlistaCount"
+    },
+    {
+      "id": "orderlistaRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlistaRef"
+    },
+    {
+      "id": "orderlistaText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderlistaText"
+    },
+    {
+      "id": "orderlistaGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reabrir C-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_version,location,demostraciones;setScopeValue:paso,version;focusElementById:paso-version"
+    },
+    {
+      "id": "orderlistaReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderlistaActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderlistaGo",
+          "orderlistaReset"
+        ]
+      }
+    },
+    {
+      "id": "orderlista",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderlistaProgress",
+          "orderlistaStep",
+          "orderlistaHeading",
+          "orderlistaCount",
+          "orderlistaRef",
+          "orderlistaText",
+          "orderlistaActions"
+        ],
+        "id": "paso-lista",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "CotiTrama · Catálogo · Cambió la lista · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,lista"
     },
     {
       "id": "orderversionProgress",
@@ -117,7 +1540,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 12%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 20%,#28505a 0)"
         }
       }
     },
@@ -147,7 +1570,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderversionCount"
     },
@@ -176,10 +1602,10 @@
       "type": "button",
       "config": {
         "type": "button",
-        "label": "Confirmar 12 cajas",
+        "label": "Revisar datos del pedido",
         "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
       },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_orden,location,demostraciones;setScopeValue:paso,orden;focusElementById:paso-orden"
+      "eventInstructions": "trackEvent:cta_click,cta,sim_traspaso,location,demostraciones;setScopeValue:paso,traspaso;focusElementById:paso-traspaso"
     },
     {
       "id": "orderversionReset",
@@ -221,10 +1647,134 @@
         "id": "paso-version",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "CotiTrama · Historial · Se conserva la lista V1 · 12 cajas"
       },
       "condition": "all:scopeEq,values.paso,version"
+    },
+    {
+      "id": "ordertraspasoProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 40%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordertraspasoStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordertraspasoStep"
+    },
+    {
+      "id": "ordertraspasoHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordertraspasoHeading"
+    },
+    {
+      "id": "ordertraspasoCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordertraspasoCount"
+    },
+    {
+      "id": "ordertraspasoRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordertraspasoRef"
+    },
+    {
+      "id": "ordertraspasoText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordertraspasoText"
+    },
+    {
+      "id": "ordertraspasoGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Confirmar 12 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_orden,location,demostraciones;setScopeValue:paso,orden;focusElementById:paso-orden"
+    },
+    {
+      "id": "ordertraspasoReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordertraspasoActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordertraspasoGo",
+          "ordertraspasoReset"
+        ]
+      }
+    },
+    {
+      "id": "ordertraspaso",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordertraspasoProgress",
+          "ordertraspasoStep",
+          "ordertraspasoHeading",
+          "ordertraspasoCount",
+          "ordertraspasoRef",
+          "ordertraspasoText",
+          "ordertraspasoActions"
+        ],
+        "id": "paso-traspaso",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "Paso simulado · Compras · Antes de confirmar · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,traspaso"
     },
     {
       "id": "orderordenProgress",
@@ -234,7 +1784,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 18%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 40%,#28505a 0)"
         }
       }
     },
@@ -264,7 +1814,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderordenCount"
     },
@@ -338,8 +1891,10 @@
         "id": "paso-orden",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Compras · Se perdió el acuse · 12 cajas"
       },
       "condition": "all:scopeEq,values.paso,orden"
     },
@@ -351,7 +1906,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 24%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 40%,#28505a 0)"
         }
       }
     },
@@ -381,7 +1936,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderreenvioCount"
     },
@@ -416,6 +1974,16 @@
       "eventInstructions": "trackEvent:cta_click,cta,sim_revision,location,demostraciones;setScopeValue:paso,revision;focusElementById:paso-revision"
     },
     {
+      "id": "orderreenvioOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Repetir el reenvío",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_otroAviso,location,demostraciones;setScopeValue:paso,otroAviso;focusElementById:paso-otroAviso"
+    },
+    {
       "id": "orderreenvioReset",
       "type": "button",
       "config": {
@@ -433,6 +2001,7 @@
         "classes": "zActions",
         "components": [
           "orderreenvioGo",
+          "orderreenvioOther",
           "orderreenvioReset"
         ]
       }
@@ -455,10 +2024,134 @@
         "id": "paso-reenvio",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Pedidos · Una sola orden · 12 cajas"
       },
       "condition": "all:scopeEq,values.paso,reenvio"
+    },
+    {
+      "id": "orderotroAvisoProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 40%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderotroAvisoStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderotroAvisoStep"
+    },
+    {
+      "id": "orderotroAvisoHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderotroAvisoHeading"
+    },
+    {
+      "id": "orderotroAvisoCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderotroAvisoCount"
+    },
+    {
+      "id": "orderotroAvisoRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderotroAvisoRef"
+    },
+    {
+      "id": "orderotroAvisoText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderotroAvisoText"
+    },
+    {
+      "id": "orderotroAvisoGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Solicitar 15 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_revision,location,demostraciones;setScopeValue:paso,revision;focusElementById:paso-revision"
+    },
+    {
+      "id": "orderotroAvisoReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderotroAvisoActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderotroAvisoGo",
+          "orderotroAvisoReset"
+        ]
+      }
+    },
+    {
+      "id": "orderotroAviso",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderotroAvisoProgress",
+          "orderotroAvisoStep",
+          "orderotroAvisoHeading",
+          "orderotroAvisoCount",
+          "orderotroAvisoRef",
+          "orderotroAvisoText",
+          "orderotroAvisoActions"
+        ],
+        "id": "paso-otroAviso",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Pedidos · Sigue la misma orden · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,otroAviso"
     },
     {
       "id": "orderrevisionProgress",
@@ -468,7 +2161,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 30%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
         }
       }
     },
@@ -498,7 +2191,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderrevisionCount"
     },
@@ -583,8 +2279,10 @@
         "id": "paso-revision",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "Revisión humana simulada · Cambio detenido · 12 cajas"
       },
       "condition": "all:scopeEq,values.paso,revision"
     },
@@ -596,7 +2294,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 36%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
         }
       }
     },
@@ -626,7 +2324,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderaprobadoCount"
     },
@@ -655,10 +2356,20 @@
       "type": "button",
       "config": {
         "type": "button",
-        "label": "Cancelar O-104",
+        "label": "Sí, acepta 15",
         "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
       },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_cancelada,location,demostraciones;setScopeValue:paso,cancelada;focusElementById:paso-cancelada"
+      "eventInstructions": "trackEvent:cta_click,cta,sim_aceptada,location,demostraciones;setScopeValue:paso,aceptada;focusElementById:paso-aceptada"
+    },
+    {
+      "id": "orderaprobadoOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "No, conserva 12",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_sinAceptacion,location,demostraciones;setScopeValue:paso,sinAceptacion;focusElementById:paso-sinAceptacion"
     },
     {
       "id": "orderaprobadoReset",
@@ -678,6 +2389,7 @@
         "classes": "zActions",
         "components": [
           "orderaprobadoGo",
+          "orderaprobadoOther",
           "orderaprobadoReset"
         ]
       }
@@ -700,10 +2412,256 @@
         "id": "paso-aprobado",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "CotiTrama · Decisión simulada · Falta la aceptación · 12 cajas"
       },
       "condition": "all:scopeEq,values.paso,aprobado"
+    },
+    {
+      "id": "ordersinAceptacionProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordersinAceptacionStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinAceptacionStep"
+    },
+    {
+      "id": "ordersinAceptacionHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinAceptacionHeading"
+    },
+    {
+      "id": "ordersinAceptacionCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinAceptacionCount"
+    },
+    {
+      "id": "ordersinAceptacionRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinAceptacionRef"
+    },
+    {
+      "id": "ordersinAceptacionText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordersinAceptacionText"
+    },
+    {
+      "id": "ordersinAceptacionGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Aceptar O-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_doce,location,demostraciones;setScopeValue:paso,doce;focusElementById:paso-doce"
+    },
+    {
+      "id": "ordersinAceptacionReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordersinAceptacionActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordersinAceptacionGo",
+          "ordersinAceptacionReset"
+        ]
+      }
+    },
+    {
+      "id": "ordersinAceptacion",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordersinAceptacionProgress",
+          "ordersinAceptacionStep",
+          "ordersinAceptacionHeading",
+          "ordersinAceptacionCount",
+          "ordersinAceptacionRef",
+          "ordersinAceptacionText",
+          "ordersinAceptacionActions"
+        ],
+        "id": "paso-sinAceptacion",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "Comprador · Decisión simulada · Revisión no aceptada · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,sinAceptacion"
+    },
+    {
+      "id": "orderaceptadaProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderaceptadaStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaceptadaStep"
+    },
+    {
+      "id": "orderaceptadaHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaceptadaHeading"
+    },
+    {
+      "id": "orderaceptadaCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaceptadaCount"
+    },
+    {
+      "id": "orderaceptadaRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaceptadaRef"
+    },
+    {
+      "id": "orderaceptadaText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderaceptadaText"
+    },
+    {
+      "id": "orderaceptadaGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Cancelar O-104",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cancelada,location,demostraciones;setScopeValue:paso,cancelada;focusElementById:paso-cancelada"
+    },
+    {
+      "id": "orderaceptadaReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderaceptadaActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderaceptadaGo",
+          "orderaceptadaReset"
+        ]
+      }
+    },
+    {
+      "id": "orderaceptada",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderaceptadaProgress",
+          "orderaceptadaStep",
+          "orderaceptadaHeading",
+          "orderaceptadaCount",
+          "orderaceptadaRef",
+          "orderaceptadaText",
+          "orderaceptadaActions"
+        ],
+        "id": "paso-aceptada",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Ventas · Cambio aceptado · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,aceptada"
     },
     {
       "id": "ordercanceladaProgress",
@@ -713,7 +2671,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 42%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
         }
       }
     },
@@ -743,7 +2701,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(1.8rem,4vw,2.65rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.ordercanceladaCount"
     },
@@ -778,6 +2739,16 @@
       "eventInstructions": "trackEvent:cta_click,cta,sim_nueva,location,demostraciones;setScopeValue:paso,nueva;focusElementById:paso-nueva"
     },
     {
+      "id": "ordercanceladaOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Simular un fallo",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_fallo,location,demostraciones;setScopeValue:paso,fallo;focusElementById:paso-fallo"
+    },
+    {
       "id": "ordercanceladaReset",
       "type": "button",
       "config": {
@@ -795,6 +2766,7 @@
         "classes": "zActions",
         "components": [
           "ordercanceladaGo",
+          "ordercanceladaOther",
           "ordercanceladaReset"
         ]
       }
@@ -817,10 +2789,134 @@
         "id": "paso-cancelada",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Ventas · O-104 cancelada · Sin orden activa"
       },
       "condition": "all:scopeEq,values.paso,cancelada"
+    },
+    {
+      "id": "orderfalloProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderfalloStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfalloStep"
+    },
+    {
+      "id": "orderfalloHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfalloHeading"
+    },
+    {
+      "id": "orderfalloCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(1.8rem,4vw,2.65rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfalloCount"
+    },
+    {
+      "id": "orderfalloRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfalloRef"
+    },
+    {
+      "id": "orderfalloText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfalloText"
+    },
+    {
+      "id": "orderfalloGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reintentar 15 cajas",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_nueva,location,demostraciones;setScopeValue:paso,nueva;focusElementById:paso-nueva"
+    },
+    {
+      "id": "orderfalloReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderfalloActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderfalloGo",
+          "orderfalloReset"
+        ]
+      }
+    },
+    {
+      "id": "orderfallo",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderfalloProgress",
+          "orderfalloStep",
+          "orderfalloHeading",
+          "orderfalloCount",
+          "orderfalloRef",
+          "orderfalloText",
+          "orderfalloActions"
+        ],
+        "id": "paso-fallo",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "Conciliación simulada · Falló la confirmación · Sin orden activa"
+      },
+      "condition": "all:scopeEq,values.paso,fallo"
     },
     {
       "id": "ordernuevaProgress",
@@ -830,7 +2926,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 48%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
         }
       }
     },
@@ -860,7 +2956,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.ordernuevaCount"
     },
@@ -934,8 +3033,10 @@
         "id": "paso-nueva",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Compras · Nueva orden O-105 · 15 cajas"
       },
       "condition": "all:scopeEq,values.paso,nueva"
     },
@@ -947,7 +3048,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 54%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
         }
       }
     },
@@ -977,7 +3078,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderoriginalCount"
     },
@@ -1051,8 +3155,10 @@
         "id": "paso-original",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Ventas · Cambio rechazado · 12 cajas"
       },
       "condition": "all:scopeEq,values.paso,original"
     },
@@ -1064,7 +3170,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 60%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 80%,#28505a 0)"
         }
       }
     },
@@ -1094,7 +3200,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderquinceCount"
     },
@@ -1168,127 +3277,12 @@
         "id": "paso-quince",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Almacén · O-105 aceptada · 15 cajas"
       },
       "condition": "all:scopeEq,values.paso,quince"
-    },
-    {
-      "id": "orderdoceProgress",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-width-100per ank-height-4px",
-        "components": [],
-        "styles": {
-          "background": "linear-gradient(to right,#b3f71f 66%,#28505a 0)"
-        }
-      }
-    },
-    {
-      "id": "orderdoceStep",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderdoceStep"
-    },
-    {
-      "id": "orderdoceHeading",
-      "type": "text",
-      "config": {
-        "tag": "h2",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderdoceHeading"
-    },
-    {
-      "id": "orderdoceCount",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderdoceCount"
-    },
-    {
-      "id": "orderdoceRef",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderdoceRef"
-    },
-    {
-      "id": "orderdoceText",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderdoceText"
-    },
-    {
-      "id": "orderdoceGo",
-      "type": "button",
-      "config": {
-        "type": "button",
-        "label": "Registrar 8 de 12",
-        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
-      },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_cuatro,location,demostraciones;setScopeValue:paso,cuatro;focusElementById:paso-cuatro"
-    },
-    {
-      "id": "orderdoceReset",
-      "type": "button",
-      "config": {
-        "type": "button",
-        "label": "Reiniciar",
-        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
-      },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
-    },
-    {
-      "id": "orderdoceActions",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zActions",
-        "components": [
-          "orderdoceGo",
-          "orderdoceReset"
-        ]
-      }
-    },
-    {
-      "id": "orderdoce",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-gap-12px ank-width-100per",
-        "components": [
-          "orderdoceProgress",
-          "orderdoceStep",
-          "orderdoceHeading",
-          "orderdoceCount",
-          "orderdoceRef",
-          "orderdoceText",
-          "orderdoceActions"
-        ],
-        "id": "paso-doce",
-        "tabindex": -1,
-        "styles": {
-          "scrollMarginTop": "144px"
-        }
-      },
-      "condition": "all:scopeEq,values.paso,doce"
     },
     {
       "id": "ordersieteProgress",
@@ -1298,7 +3292,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 72%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 80%,#28505a 0)"
         }
       }
     },
@@ -1328,7 +3322,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.ordersieteCount"
     },
@@ -1357,8 +3354,18 @@
       "type": "button",
       "config": {
         "type": "button",
-        "label": "Probar un total de 16",
+        "label": "Completar 15 de 15",
         "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_finQuince,location,demostraciones;setScopeValue:paso,finQuince;focusElementById:paso-finQuince"
+    },
+    {
+      "id": "ordersieteOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Probar un total de 16",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
       },
       "eventInstructions": "trackEvent:cta_click,cta,sim_limiteQuince,location,demostraciones;setScopeValue:paso,limiteQuince;focusElementById:paso-limiteQuince"
     },
@@ -1380,6 +3387,7 @@
         "classes": "zActions",
         "components": [
           "ordersieteGo",
+          "ordersieteOther",
           "ordersieteReset"
         ]
       }
@@ -1402,127 +3410,12 @@
         "id": "paso-siete",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Entrega parcial · Quedan por surtir · 7 cajas"
       },
       "condition": "all:scopeEq,values.paso,siete"
-    },
-    {
-      "id": "ordercuatroProgress",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-width-100per ank-height-4px",
-        "components": [],
-        "styles": {
-          "background": "linear-gradient(to right,#b3f71f 78%,#28505a 0)"
-        }
-      }
-    },
-    {
-      "id": "ordercuatroStep",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.ordercuatroStep"
-    },
-    {
-      "id": "ordercuatroHeading",
-      "type": "text",
-      "config": {
-        "tag": "h2",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.ordercuatroHeading"
-    },
-    {
-      "id": "ordercuatroCount",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.ordercuatroCount"
-    },
-    {
-      "id": "ordercuatroRef",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.ordercuatroRef"
-    },
-    {
-      "id": "ordercuatroText",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.ordercuatroText"
-    },
-    {
-      "id": "ordercuatroGo",
-      "type": "button",
-      "config": {
-        "type": "button",
-        "label": "Probar un total de 13",
-        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
-      },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_limiteDoce,location,demostraciones;setScopeValue:paso,limiteDoce;focusElementById:paso-limiteDoce"
-    },
-    {
-      "id": "ordercuatroReset",
-      "type": "button",
-      "config": {
-        "type": "button",
-        "label": "Reiniciar",
-        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
-      },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
-    },
-    {
-      "id": "ordercuatroActions",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zActions",
-        "components": [
-          "ordercuatroGo",
-          "ordercuatroReset"
-        ]
-      }
-    },
-    {
-      "id": "ordercuatro",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-gap-12px ank-width-100per",
-        "components": [
-          "ordercuatroProgress",
-          "ordercuatroStep",
-          "ordercuatroHeading",
-          "ordercuatroCount",
-          "ordercuatroRef",
-          "ordercuatroText",
-          "ordercuatroActions"
-        ],
-        "id": "paso-cuatro",
-        "tabindex": -1,
-        "styles": {
-          "scrollMarginTop": "144px"
-        }
-      },
-      "condition": "all:scopeEq,values.paso,cuatro"
     },
     {
       "id": "orderlimiteQuinceProgress",
@@ -1532,7 +3425,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 84%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 80%,#28505a 0)"
         }
       }
     },
@@ -1562,7 +3455,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderlimiteQuinceCount"
     },
@@ -1636,10 +3532,522 @@
         "id": "paso-limiteQuince",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Límite de surtido · Exceso rechazado · 7 pendientes"
       },
       "condition": "all:scopeEq,values.paso,limiteQuince"
+    },
+    {
+      "id": "orderfinQuinceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 100%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderfinQuinceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceStep"
+    },
+    {
+      "id": "orderfinQuinceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceHeading"
+    },
+    {
+      "id": "orderfinQuinceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceCount"
+    },
+    {
+      "id": "orderfinQuinceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceRef"
+    },
+    {
+      "id": "orderfinQuinceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceText"
+    },
+    {
+      "id": "orderfinQuinceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Preparar recompra",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_recompraQuince,location,demostraciones;setScopeValue:paso,recompraQuince;focusElementById:paso-recompraQuince"
+    },
+    {
+      "id": "orderfinQuinceOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a la decisión",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_revision,location,demostraciones;setScopeValue:paso,revision;focusElementById:paso-revision"
+    },
+    {
+      "id": "orderfinQuinceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderfinQuinceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderfinQuinceGo",
+          "orderfinQuinceOther",
+          "orderfinQuinceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderfinQuince",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderfinQuinceProgress",
+          "orderfinQuinceStep",
+          "orderfinQuinceHeading",
+          "orderfinQuinceCount",
+          "orderfinQuinceRef",
+          "orderfinQuinceText",
+          "orderfinQuinceActions"
+        ],
+        "id": "paso-finQuince",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Cierre · Entrega completa · 15 de 15"
+      },
+      "condition": "all:scopeEq,values.paso,finQuince"
+    },
+    {
+      "id": "orderrecompraQuinceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 100%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderrecompraQuinceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraQuinceStep"
+    },
+    {
+      "id": "orderrecompraQuinceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraQuinceHeading"
+    },
+    {
+      "id": "orderrecompraQuinceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraQuinceCount"
+    },
+    {
+      "id": "orderrecompraQuinceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraQuinceRef"
+    },
+    {
+      "id": "orderrecompraQuinceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraQuinceText"
+    },
+    {
+      "id": "orderrecompraQuinceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a la decisión",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_revision,location,demostraciones;setScopeValue:paso,revision;focusElementById:paso-revision"
+    },
+    {
+      "id": "orderrecompraQuinceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderrecompraQuinceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderrecompraQuinceGo",
+          "orderrecompraQuinceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderrecompraQuince",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderrecompraQuinceProgress",
+          "orderrecompraQuinceStep",
+          "orderrecompraQuinceHeading",
+          "orderrecompraQuinceCount",
+          "orderrecompraQuinceRef",
+          "orderrecompraQuinceText",
+          "orderrecompraQuinceActions"
+        ],
+        "id": "paso-recompraQuince",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Recompra · Borrador sin enviar · 15 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,recompraQuince"
+    },
+    {
+      "id": "orderdoceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 80%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderdoceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceStep"
+    },
+    {
+      "id": "orderdoceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceHeading"
+    },
+    {
+      "id": "orderdoceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceCount"
+    },
+    {
+      "id": "orderdoceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceRef"
+    },
+    {
+      "id": "orderdoceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderdoceText"
+    },
+    {
+      "id": "orderdoceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Registrar 8 de 12",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cuatro,location,demostraciones;setScopeValue:paso,cuatro;focusElementById:paso-cuatro"
+    },
+    {
+      "id": "orderdoceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderdoceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderdoceGo",
+          "orderdoceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderdoce",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderdoceProgress",
+          "orderdoceStep",
+          "orderdoceHeading",
+          "orderdoceCount",
+          "orderdoceRef",
+          "orderdoceText",
+          "orderdoceActions"
+        ],
+        "id": "paso-doce",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Almacén · O-104 aceptada · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,doce"
+    },
+    {
+      "id": "ordercuatroProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 80%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "ordercuatroStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroStep"
+    },
+    {
+      "id": "ordercuatroHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroHeading"
+    },
+    {
+      "id": "ordercuatroCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroCount"
+    },
+    {
+      "id": "ordercuatroRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroRef"
+    },
+    {
+      "id": "ordercuatroText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.ordercuatroText"
+    },
+    {
+      "id": "ordercuatroGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Completar 12 de 12",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_finDoce,location,demostraciones;setScopeValue:paso,finDoce;focusElementById:paso-finDoce"
+    },
+    {
+      "id": "ordercuatroOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Probar un total de 13",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_limiteDoce,location,demostraciones;setScopeValue:paso,limiteDoce;focusElementById:paso-limiteDoce"
+    },
+    {
+      "id": "ordercuatroReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "ordercuatroActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "ordercuatroGo",
+          "ordercuatroOther",
+          "ordercuatroReset"
+        ]
+      }
+    },
+    {
+      "id": "ordercuatro",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "ordercuatroProgress",
+          "ordercuatroStep",
+          "ordercuatroHeading",
+          "ordercuatroCount",
+          "ordercuatroRef",
+          "ordercuatroText",
+          "ordercuatroActions"
+        ],
+        "id": "paso-cuatro",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Entrega parcial · Quedan por surtir · 4 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,cuatro"
     },
     {
       "id": "orderlimiteDoceProgress",
@@ -1649,7 +4057,7 @@
         "classes": "ank-width-100per ank-height-4px",
         "components": [],
         "styles": {
-          "background": "linear-gradient(to right,#b3f71f 90%,#28505a 0)"
+          "background": "linear-gradient(to right,#b3f71f 80%,#28505a 0)"
         }
       }
     },
@@ -1679,7 +4087,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderlimiteDoceCount"
     },
@@ -1753,116 +4164,12 @@
         "id": "paso-limiteDoce",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Límite de surtido · Exceso rechazado · 4 pendientes"
       },
       "condition": "all:scopeEq,values.paso,limiteDoce"
-    },
-    {
-      "id": "orderfinQuinceProgress",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "ank-width-100per ank-height-4px",
-        "components": [],
-        "styles": {
-          "background": "linear-gradient(to right,#b3f71f 100%,#28505a 0)"
-        }
-      }
-    },
-    {
-      "id": "orderfinQuinceStep",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceStep"
-    },
-    {
-      "id": "orderfinQuinceHeading",
-      "type": "text",
-      "config": {
-        "tag": "h2",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceHeading"
-    },
-    {
-      "id": "orderfinQuinceCount",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceCount"
-    },
-    {
-      "id": "orderfinQuinceRef",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceRef"
-    },
-    {
-      "id": "orderfinQuinceText",
-      "type": "text",
-      "config": {
-        "tag": "p",
-        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
-        "text": ""
-      },
-      "valueInstructions": "set:config.text,i18n,page.orderfinQuinceText"
-    },
-    {
-      "id": "orderfinQuinceReset",
-      "type": "button",
-      "config": {
-        "type": "button",
-        "label": "Reiniciar",
-        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
-      },
-      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
-    },
-    {
-      "id": "orderfinQuinceActions",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zActions",
-        "components": [
-          "orderfinQuinceReset"
-        ]
-      }
-    },
-    {
-      "id": "orderfinQuince",
-      "type": "container",
-      "config": {
-        "tag": "div",
-        "classes": "zProse ank-gap-12px ank-width-100per",
-        "components": [
-          "orderfinQuinceProgress",
-          "orderfinQuinceStep",
-          "orderfinQuinceHeading",
-          "orderfinQuinceCount",
-          "orderfinQuinceRef",
-          "orderfinQuinceText",
-          "orderfinQuinceActions"
-        ],
-        "id": "paso-finQuince",
-        "tabindex": -1,
-        "styles": {
-          "scrollMarginTop": "144px"
-        }
-      },
-      "condition": "all:scopeEq,values.paso,finQuince"
     },
     {
       "id": "orderfinDoceProgress",
@@ -1902,7 +4209,10 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.orderfinDoceCount"
     },
@@ -1927,12 +4237,32 @@
       "valueInstructions": "set:config.text,i18n,page.orderfinDoceText"
     },
     {
+      "id": "orderfinDoceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Preparar recompra",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_recompraDoce,location,demostraciones;setScopeValue:paso,recompraDoce;focusElementById:paso-recompraDoce"
+    },
+    {
+      "id": "orderfinDoceOther",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a la decisión",
+        "classes": "zSecondaryAction ank-color-titleColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_revision,location,demostraciones;setScopeValue:paso,revision;focusElementById:paso-revision"
+    },
+    {
       "id": "orderfinDoceReset",
       "type": "button",
       "config": {
         "type": "button",
         "label": "Reiniciar",
-        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
       },
       "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
     },
@@ -1943,6 +4273,8 @@
         "tag": "div",
         "classes": "zActions",
         "components": [
+          "orderfinDoceGo",
+          "orderfinDoceOther",
           "orderfinDoceReset"
         ]
       }
@@ -1965,10 +4297,134 @@
         "id": "paso-finDoce",
         "tabindex": -1,
         "styles": {
-          "scrollMarginTop": "144px"
-        }
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Cierre · Entrega completa · 12 de 12"
       },
       "condition": "all:scopeEq,values.paso,finDoce"
+    },
+    {
+      "id": "orderrecompraDoceProgress",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-height-4px",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(to right,#b3f71f 100%,#28505a 0)"
+        }
+      }
+    },
+    {
+      "id": "orderrecompraDoceStep",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraDoceStep"
+    },
+    {
+      "id": "orderrecompraDoceHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontSize-1_3rem ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraDoceHeading"
+    },
+    {
+      "id": "orderrecompraDoceCount",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-3rem ank-fontSize-md-4rem ank-fontWeight-700 ank-lineHeight-1",
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(2.2rem,5vw,3.45rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraDoceCount"
+    },
+    {
+      "id": "orderrecompraDoceRef",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraDoceRef"
+    },
+    {
+      "id": "orderrecompraDoceText",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch ank-borderTop-1px__solid__HASH28505A ank-paddingTop-12px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderrecompraDoceText"
+    },
+    {
+      "id": "orderrecompraDoceGo",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Volver a la decisión",
+        "classes": "zPrimaryAction ank-color-bgColor ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_revision,location,demostraciones;setScopeValue:paso,revision;focusElementById:paso-revision"
+    },
+    {
+      "id": "orderrecompraDoceReset",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Reiniciar",
+        "classes": "zTextLink ank-color-linkColor ank-border-none ank-bg-transparent ank-cursor-pointer ank-fontSize-1rem"
+      },
+      "eventInstructions": "trackEvent:cta_click,cta,sim_cotizacion,location,demostraciones;setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion"
+    },
+    {
+      "id": "orderrecompraDoceActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "orderrecompraDoceGo",
+          "orderrecompraDoceReset"
+        ]
+      }
+    },
+    {
+      "id": "orderrecompraDoce",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-12px ank-width-100per",
+        "components": [
+          "orderrecompraDoceProgress",
+          "orderrecompraDoceStep",
+          "orderrecompraDoceHeading",
+          "orderrecompraDoceCount",
+          "orderrecompraDoceRef",
+          "orderrecompraDoceText",
+          "orderrecompraDoceActions"
+        ],
+        "id": "paso-recompraDoce",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "min(320px, 38vh)",
+          "scrollMarginBottom": "16px"
+        },
+        "ariaLabel": "SurtiRonda · Recompra · Borrador sin enviar · 12 cajas"
+      },
+      "condition": "all:scopeEq,values.paso,recompraDoce"
     },
     {
       "id": "orderSimulator",
@@ -1979,25 +4435,37 @@
         "initialValues": {
           "paso": "cotizacion"
         },
-        "classes": "ank-width-100per ank-boxSizing-borderMINbox ank-bg-HASH041c22 ank-padding-20px ank-padding-md-32px ank-borderTop-3px__solid__accentColor",
+        "classes": "ank-width-100per ank-boxSizing-borderMINbox ank-bg-HASH041c22 ank-padding-20px ank-padding-md-24px ank-borderTop-3px__solid__accentColor",
         "components": [
+          "orderDisplay",
           "ordercotizacion",
+          "ordersinTarifa",
+          "orderemitida",
+          "orderrepetida",
+          "orderlista",
           "orderversion",
+          "ordertraspaso",
           "orderorden",
           "orderreenvio",
+          "orderotroAviso",
           "orderrevision",
           "orderaprobado",
+          "ordersinAceptacion",
+          "orderaceptada",
           "ordercancelada",
+          "orderfallo",
           "ordernueva",
           "orderoriginal",
           "orderquince",
-          "orderdoce",
           "ordersiete",
-          "ordercuatro",
           "orderlimiteQuince",
-          "orderlimiteDoce",
           "orderfinQuince",
-          "orderfinDoce"
+          "orderrecompraQuince",
+          "orderdoce",
+          "ordercuatro",
+          "orderlimiteDoce",
+          "orderfinDoce",
+          "orderrecompraDoce"
         ]
       }
     },
@@ -2017,7 +4485,11 @@
       "config": {
         "tag": "h1",
         "classes": "zPageTitle",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(1.9rem,7.8vw,4.15rem)",
+          "textWrap": "balance"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.demoTitle"
     },
@@ -2027,7 +4499,12 @@
       "config": {
         "tag": "p",
         "classes": "zLead",
-        "text": ""
+        "text": "",
+        "styles": {
+          "fontSize": "clamp(1rem,1.4vw,1.2rem)",
+          "lineHeight": "1.45",
+          "textWrap": "balance"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.demoLead"
     },
@@ -2037,7 +4514,11 @@
       "config": {
         "tag": "p",
         "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
-        "text": ""
+        "text": "",
+        "styles": {
+          "lineHeight": "1.45",
+          "textWrap": "balance"
+        }
       },
       "valueInstructions": "set:config.text,i18n,page.demoLimit"
     },
@@ -2063,7 +4544,10 @@
           "demoLead",
           "demoLimit",
           "quickNav"
-        ]
+        ],
+        "styles": {
+          "gap": "clamp(8px,1.2vw,20px)"
+        }
       }
     },
     {
@@ -2075,7 +4559,10 @@
         "components": [
           "demoIntro",
           "orderSimulator"
-        ]
+        ],
+        "styles": {
+          "rowGap": "16px"
+        }
       }
     },
     {

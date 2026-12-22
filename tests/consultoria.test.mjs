@@ -61,7 +61,7 @@ test('Each consultation is reachable and has one explicit, consent-tracked evalu
 });
 
 test('The scenario retains O-104 after a replay and requires cancellation before O-105', () => {
-  const views = new Map(order.components.map(id => {
+  const views = new Map(order.components.filter(id => id !== 'orderDisplay').map(id => {
     const node = demo.get(id);
     assert.match(node.condition, /^all:scopeEq,values.paso,/);
     return [node.condition.split(',').at(-1), node];
@@ -85,7 +85,11 @@ test('The scenario retains O-104 after a replay and requires cancellation before
     }
   }
   const start = [
+    ['Emitir C-104', 'emitida', '12 cajas'],
+    ['Reenviar C-104', 'repetida', '12 cajas'],
+    ['Publicar lista V2', 'lista', '12 cajas'],
     ['Reabrir C-104', 'version', '12 cajas'],
+    ['Revisar datos del pedido', 'traspaso', '12 cajas'],
     ['Confirmar 12 cajas', 'orden', '12 cajas'],
     ['Reenviar las 12 cajas', 'reenvio', '12 cajas'],
     ['Solicitar 15 cajas', 'revision', '12 cajas'],
@@ -99,19 +103,68 @@ test('The scenario retains O-104 after a replay and requires cancellation before
     ['Completar 12 de 12', 'finDoce', '12 de 12'], reset]);
   walk([...start,
     ['Autorizar 15 cajas', 'aprobado', '12 cajas'],
+    ['Sí, acepta 15', 'aceptada', '12 cajas'],
     ['Cancelar O-104', 'cancelada', 'Sin orden activa'],
     ['Confirmar 15 cajas', 'nueva', '15 cajas'],
     ['Aceptar O-105', 'quince', '15 cajas'],
     ['Registrar 8 de 15', 'siete', '7 cajas'],
     ['Probar un total de 16', 'limiteQuince', '7 pendientes'],
     ['Completar 15 de 15', 'finQuince', '15 de 15'], reset]);
-  assert.equal(seen.size, order.components.length);
+  const back = ['Volver a la decisión', 'revision', '12 cajas'];
+  walk([['Probar sin tarifa', 'sinTarifa', 'Sin tarifa'],
+    ['Volver a los tornillos', 'cotizacion', '12 cajas']]);
+  walk([...start.slice(0, -1),
+    ['Repetir el reenvío', 'otroAviso', '12 cajas'], start.at(-1),
+    ['Autorizar 15 cajas', 'aprobado', '12 cajas'],
+    ['No, conserva 12', 'sinAceptacion', '12 cajas'],
+    ['Aceptar O-104', 'doce', '12 cajas'],
+    ['Registrar 8 de 12', 'cuatro', '4 cajas'],
+    ['Completar 12 de 12', 'finDoce', '12 de 12'],
+    ['Preparar recompra', 'recompraDoce', '12 cajas'], back,
+    ['Autorizar 15 cajas', 'aprobado', '12 cajas'],
+    ['Sí, acepta 15', 'aceptada', '12 cajas'],
+    ['Cancelar O-104', 'cancelada', 'Sin orden activa'],
+    ['Simular un fallo', 'fallo', 'Sin orden activa'],
+    ['Reintentar 15 cajas', 'nueva', '15 cajas'],
+    ['Aceptar O-105', 'quince', '15 cajas'],
+    ['Registrar 8 de 15', 'siete', '7 cajas'],
+    ['Completar 15 de 15', 'finQuince', '15 de 15'],
+    ['Preparar recompra', 'recompraQuince', '15 cajas'], back, reset]);
+  assert.equal(seen.size, views.size);
+  assert.equal(views.size, 28);
+  for (const [state, view] of views) {
+    const buttons = demo.get(view.config.components.at(-1)).config.components.map(id => demo.get(id));
+    for (const button of buttons) {
+      const target = button.eventInstructions.match(/setScopeValue:paso,([a-zA-Z]+);/)[1];
+      assert(views.has(target), 'Unknown target ' + target);
+      if (target === 'cancelada') assert.equal(state, 'aceptada');
+      if (target === 'nueva') assert(['cancelada', 'fallo'].includes(state));
+      if (target === 'aceptada') assert.equal(state, 'aprobado');
+    }
+  }
   for (const [state, view] of views) {
     if (state === order.initialValues.paso) continue;
     const actions = demo.get(view.config.components.at(-1)).config.components;
     assert(actions.some(id => demo.get(id).eventInstructions.endsWith(';setScopeValue:paso,cotizacion;focusElementById:paso-cotizacion')));
   }
   assert.match(simulation.demoLimit, /Simulación.*Sin conexión/);
+});
+
+test('The crate display matches the quantities in both fulfillment paths', () => {
+  const counts = key => {
+    const visible = id => demo.get(id).condition.split(';').includes('any:scopeEq,values.paso,' + key);
+    return ['base', 'pending', 'sent'].map(tone => demo.get('orderCrates').config.components
+      .filter(id => id.startsWith('crate' + tone) && visible(id)).length);
+  };
+  assert.deepEqual(counts('cotizacion'), [12, 0, 0]);
+  assert.deepEqual(counts('aprobado'), [12, 3, 0]);
+  assert.deepEqual(counts('cancelada'), [0, 0, 0]);
+  assert.deepEqual(counts('nueva'), [15, 0, 0]);
+  assert.deepEqual(counts('limiteDoce'), [4, 0, 8]);
+  assert.deepEqual(counts('limiteQuince'), [7, 0, 8]);
+  assert.deepEqual(counts('finDoce'), [0, 0, 12]);
+  assert.deepEqual(counts('finQuince'), [0, 0, 15]);
+  assert.deepEqual(counts('recompraQuince'), [15, 0, 0]);
 });
 
 test('Every practice problem has two distinct outcomes with a scoped restart and safe focus targets', () => {

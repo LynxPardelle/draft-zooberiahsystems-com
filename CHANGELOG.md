@@ -2,6 +2,7 @@
 
 ## 2026-12-21
 
+- Expanded the simulated quote and order journey with a live carton count, tariff and replay checks, separate buyer acceptance, a retry after cancellation, and a reorder draft. Added coverage for all 28 states and the two fulfillment balances.
 - Integrated a local beta of the B2B consulting hub, six decision guides and the problem-based demonstration catalogue. Added routes from the existing service and product pages, with a buyer-specific evaluation prompt.
 - Covered both simulated order outcomes, partial deliveries, rejected excess quantities, eight independent exercises, focus recovery and consented first-party events. Fixed list semantics in affected pages and added in-page controls for the portal and exercises.
 
