@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "suite-web",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Suite web ZooBeriah | Del catálogo al pedido por caja | ZooBeriah Systems",
+    "description": "Elige entre dos presentaciones de cinta en la Suite web ZooBeriah. Convierte rollos en cajas, prueba el reenvío y autoriza un cambio de cantidad.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/suite-web",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Suite web ZooBeriah | Del catálogo al pedido por caja | ZooBeriah Systems",
+      "description": "Elige entre dos presentaciones de cinta en la Suite web ZooBeriah. Convierte rollos en cajas, prueba el reenvío y autoriza un cambio de cantidad.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Suite web ZooBeriah | Del catálogo al pedido por caja | ZooBeriah Systems",
+      "description": "Elige entre dos presentaciones de cinta en la Suite web ZooBeriah. Convierte rollos en cajas, prueba el reenvío y autoriza un cambio de cantidad.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/suite-web#demo",
+        "name": "Suite web ZooBeriah | Del catálogo al pedido por caja | ZooBeriah Systems",
+        "description": "Elige entre dos presentaciones de cinta en la Suite web ZooBeriah. Convierte rollos en cajas, prueba el reenvío y autoriza un cambio de cantidad.",
+        "url": "https://zooberiahsystems.com/demostraciones/suite-web",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Suite web ZooBeriah",
+            "item": "https://zooberiahsystems.com/demostraciones/suite-web"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

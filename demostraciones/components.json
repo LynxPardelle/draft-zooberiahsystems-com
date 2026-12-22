@@ -4670,7 +4670,8 @@
         "components": [
           "caselotesBrand",
           "caselotesTitle",
-          "caselotesContext"
+          "caselotesContext",
+          "caselotesDemo"
         ]
       }
     },
@@ -4897,7 +4898,8 @@
         "components": [
           "casemanualBrand",
           "casemanualTitle",
-          "casemanualContext"
+          "casemanualContext",
+          "casemanualDemo"
         ]
       }
     },
@@ -5124,7 +5126,8 @@
         "components": [
           "casevisitasBrand",
           "casevisitasTitle",
-          "casevisitasContext"
+          "casevisitasContext",
+          "casevisitasDemo"
         ]
       }
     },
@@ -5351,7 +5354,8 @@
         "components": [
           "casesedesBrand",
           "casesedesTitle",
-          "casesedesContext"
+          "casesedesContext",
+          "casesedesDemo"
         ]
       }
     },
@@ -5578,7 +5582,8 @@
         "components": [
           "casecursoBrand",
           "casecursoTitle",
-          "casecursoContext"
+          "casecursoContext",
+          "casecursoDemo"
         ]
       }
     },
@@ -5805,7 +5810,8 @@
         "components": [
           "caseabonosBrand",
           "caseabonosTitle",
-          "caseabonosContext"
+          "caseabonosContext",
+          "caseabonosDemo"
         ]
       }
     },
@@ -6032,7 +6038,8 @@
         "components": [
           "caseentregaBrand",
           "caseentregaTitle",
-          "caseentregaContext"
+          "caseentregaContext",
+          "caseentregaDemo"
         ]
       }
     },
@@ -6259,7 +6266,8 @@
         "components": [
           "caseempaqueBrand",
           "caseempaqueTitle",
-          "caseempaqueContext"
+          "caseempaqueContext",
+          "caseempaqueDemo"
         ]
       }
     },
@@ -7189,6 +7197,182 @@
           "gap": "8px"
         }
       }
+    },
+    {
+      "id": "caselotesDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/despensalista",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.caselotesDemo"
+    },
+    {
+      "id": "casemanualDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/citatrama",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.casemanualDemo"
+    },
+    {
+      "id": "casevisitasDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/trazavisita",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.casevisitasDemo"
+    },
+    {
+      "id": "casesedesDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/sedepulso",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.casesedesDemo"
+    },
+    {
+      "id": "casecursoDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/aulatraza",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.casecursoDemo"
+    },
+    {
+      "id": "caseabonosDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/saldoevento",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.caseabonosDemo"
+    },
+    {
+      "id": "caseentregaDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/logs-cambios",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.caseentregaDemo"
+    },
+    {
+      "id": "caseempaqueDemo",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/suite-web",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)",
+          "maxWidth": "100%",
+          "boxSizing": "border-box",
+          "whiteSpace": "normal",
+          "lineHeight": "1.4",
+          "textAlign": "center"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.caseempaqueDemo"
     }
   ]
 }

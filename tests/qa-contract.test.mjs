@@ -18,6 +18,14 @@ const ROUTES = [
   { path: '/demostraciones', pageId: 'demostraciones' },
   { path: '/demostraciones/cotitrama', pageId: 'cotitrama' },
   { path: '/demostraciones/surtironda', pageId: 'surtironda' },
+  { path: '/demostraciones/despensalista', pageId: 'despensalista' },
+  { path: '/demostraciones/citatrama', pageId: 'citatrama' },
+  { path: '/demostraciones/trazavisita', pageId: 'trazavisita' },
+  { path: '/demostraciones/sedepulso', pageId: 'sedepulso' },
+  { path: '/demostraciones/aulatraza', pageId: 'aulatraza' },
+  { path: '/demostraciones/saldoevento', pageId: 'saldoevento' },
+  { path: '/demostraciones/logs-cambios', pageId: 'logs-cambios' },
+  { path: '/demostraciones/suite-web', pageId: 'suite-web' },
   { path: '/servicios/zoolandingpage', pageId: 'servicios-zoolandingpage' },
   { path: '/servicios/zoositioweb', pageId: 'servicios-zoositioweb' },
   { path: '/servicios/zooblog', pageId: 'servicios-zooblog' },
@@ -469,7 +477,7 @@ test('QA-011 shares available routes across desktop, mobile, footer and first-pa
   assert.equal(readJson('site-config.json').site.icons.favicon, readJson('variables.json').variables.assets.faviconUrl);
   for (const { path, pageId } of [...MARKETING_ROUTES, { path: '/blog', pageId: 'blog' }, { path: '/blog', pageId: 'blog-article' }]) {
     const webService = pageId.startsWith('servicios-') && pageId !== 'servicios-produccion-audiovisual';
-    assert.equal(readJson(pageId + '/variables.json').variables.activeNav, ['demostraciones', 'cotitrama', 'surtironda'].includes(pageId) ? 'productos' : webService ? 'sitios-web' : path.split('/')[1]);
+    assert.equal(readJson(pageId + '/variables.json').variables.activeNav, (path === '/demostraciones' || path.startsWith('/demostraciones/')) ? 'productos' : webService ? 'sitios-web' : path.split('/')[1]);
   }
 
   const routes = new Map(ROUTES.map(({ path, pageId }) => [path, pageId]));

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "aulatraza",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "AulaTraza | Revisión y vigencia de capacitación | ZooBeriah Systems",
+    "description": "Asigna una práctica en AulaTraza, compara las funciones del instructor y del revisor y comprueba la vigencia al cambiar de año y de versión.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/aulatraza",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "AulaTraza | Revisión y vigencia de capacitación | ZooBeriah Systems",
+      "description": "Asigna una práctica en AulaTraza, compara las funciones del instructor y del revisor y comprueba la vigencia al cambiar de año y de versión.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "AulaTraza | Revisión y vigencia de capacitación | ZooBeriah Systems",
+      "description": "Asigna una práctica en AulaTraza, compara las funciones del instructor y del revisor y comprueba la vigencia al cambiar de año y de versión.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/aulatraza#demo",
+        "name": "AulaTraza | Revisión y vigencia de capacitación | ZooBeriah Systems",
+        "description": "Asigna una práctica en AulaTraza, compara las funciones del instructor y del revisor y comprueba la vigencia al cambiar de año y de versión.",
+        "url": "https://zooberiahsystems.com/demostraciones/aulatraza",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AulaTraza",
+            "item": "https://zooberiahsystems.com/demostraciones/aulatraza"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

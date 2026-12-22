@@ -67,6 +67,46 @@
       "label": "SurtiRonda"
     },
     {
+      "path": "/demostraciones/despensalista",
+      "pageId": "despensalista",
+      "label": "DespensaLista"
+    },
+    {
+      "path": "/demostraciones/citatrama",
+      "pageId": "citatrama",
+      "label": "CitaTrama"
+    },
+    {
+      "path": "/demostraciones/trazavisita",
+      "pageId": "trazavisita",
+      "label": "TrazaVisita"
+    },
+    {
+      "path": "/demostraciones/sedepulso",
+      "pageId": "sedepulso",
+      "label": "SedePulso"
+    },
+    {
+      "path": "/demostraciones/aulatraza",
+      "pageId": "aulatraza",
+      "label": "AulaTraza"
+    },
+    {
+      "path": "/demostraciones/saldoevento",
+      "pageId": "saldoevento",
+      "label": "SaldoEvento"
+    },
+    {
+      "path": "/demostraciones/logs-cambios",
+      "pageId": "logs-cambios",
+      "label": "Logs of Change"
+    },
+    {
+      "path": "/demostraciones/suite-web",
+      "pageId": "suite-web",
+      "label": "Suite web ZooBeriah"
+    },
+    {
       "path": "/servicios/zoolandingpage",
       "pageId": "servicios-zoolandingpage",
       "label": "ZooLandingPage"

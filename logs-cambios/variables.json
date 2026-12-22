@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "logs-cambios",
+  "variables": {
+    "activeNav": "productos",
+    "activePageNav": "productos"
+  }
+}

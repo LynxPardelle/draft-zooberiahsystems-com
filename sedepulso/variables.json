@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "sedepulso",
+  "variables": {
+    "activeNav": "productos",
+    "activePageNav": "productos"
+  }
+}

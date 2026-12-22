@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "trazavisita",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "TrazaVisita | Agenda y cierre de visitas | ZooBeriah Systems",
+    "description": "Asigna dos órdenes de servicio a una unidad en TrazaVisita. Resuelve un cruce de horarios y confirma la prueba necesaria para cerrar la visita.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/trazavisita",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "TrazaVisita | Agenda y cierre de visitas | ZooBeriah Systems",
+      "description": "Asigna dos órdenes de servicio a una unidad en TrazaVisita. Resuelve un cruce de horarios y confirma la prueba necesaria para cerrar la visita.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "TrazaVisita | Agenda y cierre de visitas | ZooBeriah Systems",
+      "description": "Asigna dos órdenes de servicio a una unidad en TrazaVisita. Resuelve un cruce de horarios y confirma la prueba necesaria para cerrar la visita.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/trazavisita#demo",
+        "name": "TrazaVisita | Agenda y cierre de visitas | ZooBeriah Systems",
+        "description": "Asigna dos órdenes de servicio a una unidad en TrazaVisita. Resuelve un cruce de horarios y confirma la prueba necesaria para cerrar la visita.",
+        "url": "https://zooberiahsystems.com/demostraciones/trazavisita",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "TrazaVisita",
+            "item": "https://zooberiahsystems.com/demostraciones/trazavisita"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}
