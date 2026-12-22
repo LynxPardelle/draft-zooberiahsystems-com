@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "saldoevento",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "SaldoEvento | Conciliación de abonos | ZooBeriah Systems",
+    "description": "Detecta una copia en SaldoEvento, decide entre dos sucursales con la misma referencia y compara los saldos después de reenviar un archivo.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/saldoevento",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "SaldoEvento | Conciliación de abonos | ZooBeriah Systems",
+      "description": "Detecta una copia en SaldoEvento, decide entre dos sucursales con la misma referencia y compara los saldos después de reenviar un archivo.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "SaldoEvento | Conciliación de abonos | ZooBeriah Systems",
+      "description": "Detecta una copia en SaldoEvento, decide entre dos sucursales con la misma referencia y compara los saldos después de reenviar un archivo.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/saldoevento#demo",
+        "name": "SaldoEvento | Conciliación de abonos | ZooBeriah Systems",
+        "description": "Detecta una copia en SaldoEvento, decide entre dos sucursales con la misma referencia y compara los saldos después de reenviar un archivo.",
+        "url": "https://zooberiahsystems.com/demostraciones/saldoevento",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "SaldoEvento",
+            "item": "https://zooberiahsystems.com/demostraciones/saldoevento"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

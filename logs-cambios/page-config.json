@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "logs-cambios",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Logs of Change | Aceptación de entregas de software | ZooBeriah Systems",
+    "description": "Pide una corrección en Logs of Change, acepta una segunda revisión y elige qué campos se mostrarían al compartir una entrega de software.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/logs-cambios",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Logs of Change | Aceptación de entregas de software | ZooBeriah Systems",
+      "description": "Pide una corrección en Logs of Change, acepta una segunda revisión y elige qué campos se mostrarían al compartir una entrega de software.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Logs of Change | Aceptación de entregas de software | ZooBeriah Systems",
+      "description": "Pide una corrección en Logs of Change, acepta una segunda revisión y elige qué campos se mostrarían al compartir una entrega de software.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/logs-cambios#demo",
+        "name": "Logs of Change | Aceptación de entregas de software | ZooBeriah Systems",
+        "description": "Pide una corrección en Logs of Change, acepta una segunda revisión y elige qué campos se mostrarían al compartir una entrega de software.",
+        "url": "https://zooberiahsystems.com/demostraciones/logs-cambios",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Logs of Change",
+            "item": "https://zooberiahsystems.com/demostraciones/logs-cambios"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

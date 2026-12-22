@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "suite-web",
+  "variables": {
+    "activeNav": "productos",
+    "activePageNav": "productos"
+  }
+}

@@ -36,7 +36,7 @@ test('Each simulator opens through a document link in the walkthrough and catalo
 
 test('Generated pages are current and all buttons target existing views inside their own scope', () => {
   execFileSync(process.execPath, ['tools/build-product-demos.mjs', '--check'], { cwd: new URL('../', import.meta.url) });
-  for (const slug of products) {
+  for (const { pageId: slug } of load('site-config').routes.filter(r => r.path.startsWith('/demostraciones/'))) {
     const components = nodes(slug);
     const ids = components.map(c => c.config.id).filter(Boolean);
     assert.equal(new Set(ids).size, ids.length);

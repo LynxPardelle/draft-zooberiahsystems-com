@@ -224,7 +224,7 @@
       "caseempaqueopcionBChoice": "Cajas de 12 rollos",
       "caseempaqueopcionBText": "Referencia NT-12. Con seis cajas se completan los 72 rollos. El comprador debe confirmar la unidad antes de enviar la solicitud.",
       "quickTitle": "Prueba otra decisión",
-      "quickDescription": "Cada ejercicio es independiente. Elige una opción y compara el resultado con la otra. Los ejemplos se reinician al recargar la página.",
+      "quickDescription": "Elige una respuesta y compárala con la otra. Puedes abrir la demo completa en otra pestaña sin perder tu avance aquí. Al recargar se reinicia el ejercicio.",
       "demoHeading": "Aplicaciones y recursos",
       "sample0Link": "Cómo conciliar el pedido",
       "sample0Name": "CotiTrama",
@@ -254,7 +254,15 @@
       "catalogCotiTrama": "Abrir CotiTrama en otra pestaña ↗",
       "launchSurtiRonda": "SurtiRonda ↗",
       "catalogSurtiRonda": "Abrir SurtiRonda en otra pestaña ↗",
-      "launchNote": "Demos completas · Nueva pestaña"
+      "launchNote": "Demos completas · Nueva pestaña",
+      "caselotesDemo": "Abrir demo completa de DespensaLista en otra pestaña ↗",
+      "casemanualDemo": "Abrir demo completa de CitaTrama en otra pestaña ↗",
+      "casevisitasDemo": "Abrir demo completa de TrazaVisita en otra pestaña ↗",
+      "casesedesDemo": "Abrir demo completa de SedePulso en otra pestaña ↗",
+      "casecursoDemo": "Abrir demo completa de AulaTraza en otra pestaña ↗",
+      "caseabonosDemo": "Abrir demo completa de SaldoEvento en otra pestaña ↗",
+      "caseentregaDemo": "Abrir demo completa de Logs of Change en otra pestaña ↗",
+      "caseempaqueDemo": "Abrir demo completa de Suite web ZooBeriah en otra pestaña ↗"
     }
   }
 }
