@@ -1,0 +1,812 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "servicios-produccion-audiovisual",
+  "components": [
+    {
+      "id": "avStill",
+      "type": "media",
+      "config": {
+        "tag": "image",
+        "src": "https://assets.zoolandingpage.com.mx/zooberiahsystems.com/shared/hero-images/audiovisual-cuenco-s02-v1.webp",
+        "alt": "Cuenco de cerámica con flores blancas y borde verde bajo la luz de un taller. Escena generada con IA.",
+        "width": 720,
+        "height": 1280,
+        "loading": "eager",
+        "fetchPriority": "high",
+        "decoding": "async",
+        "classes": "zHeroMedia ank-width-100per ank-width-lg-62per ank-height-100per",
+        "styles": {
+          "inset": "0 0 0 auto",
+          "objectPosition": "50% 68%",
+          "height": "100%",
+          "maxWidth": "none"
+        }
+      }
+    },
+    {
+      "id": "avShade",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zHeroOverlay",
+        "components": [],
+        "styles": {
+          "background": "linear-gradient(90deg,#020d11 0%,#020d11 max(0%,min(38%,100vw - 820px)),rgba(2,13,17,.73) 51%,rgba(2,13,17,.06) 84%),linear-gradient(0deg,rgba(2,13,17,.50),transparent 75%)",
+          "backgroundSize": "100% 100%"
+        }
+      }
+    },
+    {
+      "id": "avBack",
+      "type": "link",
+      "config": {
+        "text": "",
+        "href": "/servicios",
+        "classes": "zTextLink ank-color-linkColor"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avBack"
+    },
+    {
+      "id": "avKicker",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zEyebrow",
+        "styles": {
+          "color": "#b3f71f"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.avKicker"
+    },
+    {
+      "id": "avHeadline",
+      "type": "text",
+      "config": {
+        "tag": "h1",
+        "text": "",
+        "classes": "zHeroTitle",
+        "styles": {
+          "maxWidth": "16ch",
+          "textWrap": "balance",
+          "textShadow": "0 2px 14px rgba(0,0,0,.4)",
+          "fontSize": "clamp(2.3rem, 4.3vw, 4.1rem)"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.avHeadline"
+    },
+    {
+      "id": "avLead",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zLead",
+        "styles": {
+          "maxWidth": "43ch",
+          "color": "#f1f3ef",
+          "textShadow": "0 1px 4px #000,0 0 10px #000"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.avLead"
+    },
+    {
+      "id": "avDemoLink",
+      "type": "link",
+      "config": {
+        "text": "",
+        "href": "#muestra",
+        "classes": "zHeroPrimary ank-color-bgColor"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avDemoLink",
+      "eventInstructions": "trackEvent:cta_click,cta,ver_muestra,location,audiovisual"
+    },
+    {
+      "id": "avContactLink",
+      "type": "link",
+      "config": {
+        "text": "",
+        "href": "#cotizar",
+        "classes": "zHeroSecondary"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avContactLink",
+      "eventInstructions": "trackEvent:cta_click,cta,cotizar,location,audiovisual"
+    },
+    {
+      "id": "avHeroActions",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions ank-marginTop-5px",
+        "components": [
+          "avDemoLink",
+          "avContactLink"
+        ]
+      }
+    },
+    {
+      "id": "avIntro",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-20px",
+        "components": [
+          "avBack",
+          "avKicker",
+          "avHeadline",
+          "avLead",
+          "avHeroActions"
+        ]
+      }
+    },
+    {
+      "id": "avInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell",
+        "components": [
+          "avIntro"
+        ]
+      }
+    },
+    {
+      "id": "avHero",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zHeroSurface ank-boxSizing-borderMINbox",
+        "components": [
+          "avStill",
+          "avShade",
+          "avInner"
+        ],
+        "id": "produccion-audiovisual",
+        "styles": {
+          "minHeight": "min(560px, 76svh)",
+          "paddingBlock": "clamp(28px, 4vw, 52px)"
+        }
+      }
+    },
+    {
+      "id": "avDemoKicker",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zEyebrow"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avDemoKicker"
+    },
+    {
+      "id": "avDemoTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "zSectionTitle"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avDemoTitle"
+    },
+    {
+      "id": "avProblem",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zLead"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avProblem"
+    },
+    {
+      "id": "avContrast",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_65"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avContrast"
+    },
+    {
+      "id": "avView",
+      "type": "input",
+      "config": {
+        "fieldId": "avView",
+        "controlType": "button-group",
+        "label": "Compara las aperturas",
+        "value": "foto",
+        "options": [
+          {
+            "value": "foto",
+            "label": "Imagen fija"
+          },
+          {
+            "value": "animada",
+            "label": "Reproducir 6 s"
+          }
+        ],
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-12px",
+        "labelClasses": "ank-color-titleColor ank-fontWeight-700",
+        "optionContainerClasses": "zActions",
+        "optionClasses": "ank-cursor-pointer ank-bg-transparent ank-color-white ank-border-1px__solid__HASH668388 ank-borderRadius-3px ank-paddingInline-16px ank-paddingBlock-12px ank-minHeight-46px ank-fontSize-1rem ank-fontWeight-600 ank-bgHover-HASH14323A ank-outlineFocus-2px__solid__accentColor ank-outlineOffsetFocus-4px ank-transition-backgroundMINcolor__180ms__ease",
+        "activeOptionClasses": "ank-bg-HASH17434A ank-borderColor-accentColor ank-color-linkColor"
+      }
+    },
+    {
+      "id": "avHint",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_95rem ank-lineHeight-1_55"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avHint"
+    },
+    {
+      "id": "avDemoText",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "avDemoKicker",
+          "avDemoTitle",
+          "avProblem",
+          "avContrast",
+          "avView",
+          "avHint"
+        ]
+      }
+    },
+    {
+      "id": "avPhoto",
+      "type": "media",
+      "config": {
+        "tag": "image",
+        "src": "https://assets.zoolandingpage.com.mx/zooberiahsystems.com/shared/images/audiovisual-aperturas-s02-v1.webp",
+        "alt": "A la izquierda un cuenco ilustrado. A la derecha, el mismo ejemplo con una toma generada en Flow. Las dos versiones preguntan si tocar el botón reserva un lugar.",
+        "width": 1024,
+        "height": 1032,
+        "decoding": "async",
+        "loading": "eager",
+        "classes": "ank-display-block ank-width-100per ank-height-auto",
+        "styles": {
+          "maxWidth": "550px",
+          "borderRadius": "8px",
+          "height": "auto"
+        }
+      },
+      "condition": "all:scopeEq,values.avView,foto"
+    },
+    {
+      "id": "avLoop",
+      "type": "media",
+      "config": {
+        "tag": "image",
+        "src": "https://assets.zoolandingpage.com.mx/zooberiahsystems.com/shared/images/audiovisual-demo-s02-v1.webp",
+        "alt": "A la izquierda un cuenco ilustrado. A la derecha, el mismo ejemplo con una toma generada en Flow. Las dos versiones preguntan si tocar el botón reserva un lugar.",
+        "width": 768,
+        "height": 774,
+        "decoding": "async",
+        "loading": "eager",
+        "classes": "ank-display-block ank-width-100per ank-height-auto",
+        "styles": {
+          "maxWidth": "550px",
+          "borderRadius": "8px",
+          "height": "auto"
+        }
+      },
+      "condition": "all:scopeEq,values.avView,animada"
+    },
+    {
+      "id": "avDisplay",
+      "type": "container",
+      "config": {
+        "tag": "figure",
+        "classes": "ank-m-0 ank-minWidth-0 ank-width-100per",
+        "components": [
+          "avPhoto",
+          "avLoop"
+        ]
+      }
+    },
+    {
+      "id": "avCompareInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zSplit ank-width-100per",
+        "components": [
+          "avDemoText",
+          "avDisplay"
+        ]
+      }
+    },
+    {
+      "id": "avCompare",
+      "type": "interaction-scope",
+      "config": {
+        "tag": "div",
+        "scopeId": "avCompare",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "avCompareInner"
+        ],
+        "initialValues": {
+          "avView": "foto"
+        }
+      }
+    },
+    {
+      "id": "avDemo",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection zBand",
+        "components": [
+          "avCompare"
+        ],
+        "id": "muestra",
+        "styles": {
+          "scrollMarginTop": "130px"
+        }
+      }
+    },
+    {
+      "id": "avDetailsKicker",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zEyebrow"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avDetailsKicker"
+    },
+    {
+      "id": "avDetailsTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "zSectionTitle"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avDetailsTitle"
+    },
+    {
+      "id": "avDetailLead",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zLead"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avDetailLead"
+    },
+    {
+      "id": "avDetailsHeading",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "avDetailsKicker",
+          "avDetailsTitle",
+          "avDetailLead"
+        ]
+      }
+    },
+    {
+      "id": "avStepTitle0",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_24rem"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avStepTitle0"
+    },
+    {
+      "id": "avStepCopy0",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_65"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avStepCopy0"
+    },
+    {
+      "id": "avStep0",
+      "type": "container",
+      "config": {
+        "tag": "li",
+        "classes": "zRow",
+        "components": [
+          "avStepTitle0",
+          "avStepCopy0"
+        ]
+      }
+    },
+    {
+      "id": "avStepTitle1",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_24rem"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avStepTitle1"
+    },
+    {
+      "id": "avStepCopy1",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_65"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avStepCopy1"
+    },
+    {
+      "id": "avStep1",
+      "type": "container",
+      "config": {
+        "tag": "li",
+        "classes": "zRow",
+        "components": [
+          "avStepTitle1",
+          "avStepCopy1"
+        ]
+      }
+    },
+    {
+      "id": "avStepTitle2",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "text": "",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_24rem"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avStepTitle2"
+    },
+    {
+      "id": "avStepCopy2",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_65"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avStepCopy2"
+    },
+    {
+      "id": "avStep2",
+      "type": "container",
+      "config": {
+        "tag": "li",
+        "classes": "zRow",
+        "components": [
+          "avStepTitle2",
+          "avStepCopy2"
+        ]
+      }
+    },
+    {
+      "id": "avList",
+      "type": "container",
+      "config": {
+        "tag": "ol",
+        "classes": "zList",
+        "components": [
+          "avStep0",
+          "avStep1",
+          "avStep2"
+        ]
+      }
+    },
+    {
+      "id": "avDeliverInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zSplit",
+        "components": [
+          "avDetailsHeading",
+          "avList"
+        ]
+      }
+    },
+    {
+      "id": "avDetails",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection",
+        "components": [
+          "avDeliverInner"
+        ],
+        "id": "entrega"
+      }
+    },
+    {
+      "id": "avQuoteKicker",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zEyebrow"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avQuoteKicker"
+    },
+    {
+      "id": "avQuoteTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "text": "",
+        "classes": "zSectionTitle"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avQuoteTitle"
+    },
+    {
+      "id": "avOffer",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "zLead"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avOffer"
+    },
+    {
+      "id": "avPauta",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_95rem ank-lineHeight-1_55"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avPauta"
+    },
+    {
+      "id": "avQuoteCopy",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "avQuoteKicker",
+          "avQuoteTitle",
+          "avOffer",
+          "avPauta"
+        ]
+      }
+    },
+    {
+      "id": "avProject",
+      "type": "input",
+      "config": {
+        "fieldId": "avProject",
+        "controlType": "button-group",
+        "label": "Elige tu proyecto",
+        "value": "servicio",
+        "options": [
+          {
+            "value": "servicio",
+            "label": "Un servicio"
+          },
+          {
+            "value": "producto",
+            "label": "Un producto"
+          },
+          {
+            "value": "campana",
+            "label": "Una campaña"
+          }
+        ],
+        "classes": "ank-display-flex ank-flexDirection-column ank-gap-12px",
+        "labelClasses": "ank-color-titleColor ank-fontWeight-700",
+        "optionContainerClasses": "zActions",
+        "optionClasses": "ank-cursor-pointer ank-bg-transparent ank-color-white ank-border-1px__solid__HASH668388 ank-borderRadius-3px ank-paddingInline-16px ank-paddingBlock-12px ank-minHeight-46px ank-fontSize-1rem ank-fontWeight-600 ank-bgHover-HASH14323A ank-outlineFocus-2px__solid__accentColor ank-outlineOffsetFocus-4px ank-transition-backgroundMINcolor__180ms__ease",
+        "activeOptionClasses": "ank-bg-HASH17434A ank-borderColor-accentColor ank-color-linkColor"
+      }
+    },
+    {
+      "id": "avMessageservicio",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_6",
+        "styles": {
+          "borderLeft": "2px solid #00d9c9",
+          "paddingLeft": "16px"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.avMessageservicio"
+    },
+    {
+      "id": "avWhatsservicio",
+      "type": "link",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Continuar en WhatsApp para cotizar Reels. Se abre en una pestaña nueva."
+      },
+      "valueInstructions": "set:config.text,i18n,page.avWhatsservicio;set:config.href,i18n,page.avUrlservicio",
+      "eventInstructions": "trackEvent:whatsapp_click,cta,reel_servicio,location,audiovisual"
+    },
+    {
+      "id": "avChoiceservicio",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "avMessageservicio",
+          "avWhatsservicio"
+        ]
+      },
+      "condition": "all:scopeEq,values.avProject,servicio"
+    },
+    {
+      "id": "avMessageproducto",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_6",
+        "styles": {
+          "borderLeft": "2px solid #00d9c9",
+          "paddingLeft": "16px"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.avMessageproducto"
+    },
+    {
+      "id": "avWhatsproducto",
+      "type": "link",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Continuar en WhatsApp para cotizar Reels. Se abre en una pestaña nueva."
+      },
+      "valueInstructions": "set:config.text,i18n,page.avWhatsproducto;set:config.href,i18n,page.avUrlproducto",
+      "eventInstructions": "trackEvent:whatsapp_click,cta,reel_producto,location,audiovisual"
+    },
+    {
+      "id": "avChoiceproducto",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "avMessageproducto",
+          "avWhatsproducto"
+        ]
+      },
+      "condition": "all:scopeEq,values.avProject,producto"
+    },
+    {
+      "id": "avMessagecampana",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-textColor ank-lineHeight-1_6",
+        "styles": {
+          "borderLeft": "2px solid #00d9c9",
+          "paddingLeft": "16px"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.avMessagecampana"
+    },
+    {
+      "id": "avWhatscampana",
+      "type": "link",
+      "config": {
+        "text": "",
+        "href": "#",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Continuar en WhatsApp para cotizar Reels. Se abre en una pestaña nueva."
+      },
+      "valueInstructions": "set:config.text,i18n,page.avWhatscampana;set:config.href,i18n,page.avUrlcampana",
+      "eventInstructions": "trackEvent:whatsapp_click,cta,reel_campana,location,audiovisual"
+    },
+    {
+      "id": "avChoicecampana",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "avMessagecampana",
+          "avWhatscampana"
+        ]
+      },
+      "condition": "all:scopeEq,values.avProject,campana"
+    },
+    {
+      "id": "avPrivacy",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "text": "",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-fontSize-0_95rem ank-lineHeight-1_55"
+      },
+      "valueInstructions": "set:config.text,i18n,page.avPrivacy"
+    },
+    {
+      "id": "avRequest",
+      "type": "interaction-scope",
+      "config": {
+        "tag": "form",
+        "scopeId": "avRequest",
+        "classes": "zProse ank-width-100per",
+        "components": [
+          "avProject",
+          "avChoiceservicio",
+          "avChoiceproducto",
+          "avChoicecampana",
+          "avPrivacy"
+        ],
+        "initialValues": {
+          "avProject": "servicio"
+        }
+      }
+    },
+    {
+      "id": "avQuoteInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zSplit",
+        "components": [
+          "avQuoteCopy",
+          "avRequest"
+        ]
+      }
+    },
+    {
+      "id": "avQuote",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection zBand",
+        "components": [
+          "avQuoteInner"
+        ],
+        "id": "cotizar",
+        "styles": {
+          "scrollMarginTop": "130px"
+        }
+      }
+    },
+    {
+      "id": "avMain",
+      "type": "container",
+      "config": {
+        "tag": "main",
+        "classes": "zMain",
+        "components": [
+          "avHero",
+          "avDemo",
+          "avDetails",
+          "avQuote"
+        ],
+        "id": "main-content",
+        "tabindex": -1
+      }
+    }
+  ]
+}

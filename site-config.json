@@ -32,6 +32,11 @@
       "label": "ZooBlog"
     },
     {
+      "path": "/servicios/produccion-audiovisual",
+      "pageId": "servicios-produccion-audiovisual",
+      "label": "Producción audiovisual"
+    },
+    {
       "path": "/sitios-web",
       "pageId": "sitios-web",
       "label": "Sitios web"

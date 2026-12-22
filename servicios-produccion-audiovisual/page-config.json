@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "servicios-produccion-audiovisual",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "avMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Producción de Reels para empresas en México | ZooBeriah Systems",
+    "description": "Convertimos tu oferta en dos Reels de 24 segundos con aperturas distintas. Compara una animación con una toma generada por IA y cotiza tu proyecto.",
+    "canonical": "https://zooberiahsystems.com/servicios/produccion-audiovisual",
+    "robots": "index,follow,max-image-preview:large",
+    "openGraph": {
+      "title": "Producción de Reels para empresas en México | ZooBeriah Systems",
+      "description": "Convertimos tu oferta en dos Reels de 24 segundos con aperturas distintas. Compara una animación con una toma generada por IA y cotiza tu proyecto.",
+      "type": "website",
+      "locale": "es_MX",
+      "image": "https://assets.zoolandingpage.com.mx/zooberiahsystems.com/shared/hero-images/audiovisual-cuenco-s02-v1.webp",
+      "image:alt": "Cuenco de cerámica con flores blancas y borde verde bajo la luz de un taller. Escena generada con IA."
+    },
+    "twitter": {
+      "title": "Producción de Reels para empresas en México | ZooBeriah Systems",
+      "description": "Convertimos tu oferta en dos Reels de 24 segundos con aperturas distintas. Compara una animación con una toma generada por IA y cotiza tu proyecto.",
+      "card": "summary_large_image",
+      "image": "https://assets.zoolandingpage.com.mx/zooberiahsystems.com/shared/hero-images/audiovisual-cuenco-s02-v1.webp",
+      "image:alt": "Cuenco de cerámica con flores blancas y borde verde bajo la luz de un taller. Escena generada con IA."
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://zooberiahsystems.com/servicios/produccion-audiovisual#servicio",
+        "name": "Producción audiovisual para empresas",
+        "serviceType": "Producción de Reels para redes sociales",
+        "description": "Convertimos tu oferta en dos Reels de 24 segundos con aperturas distintas. Compara una animación con una toma generada por IA y cotiza tu proyecto.",
+        "url": "https://zooberiahsystems.com/servicios/produccion-audiovisual",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://zooberiahsystems.com/#organization",
+          "name": "ZooBeriah Systems",
+          "url": "https://zooberiahsystems.com/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "https://zooberiahsystems.com/servicios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Producción audiovisual",
+            "item": "https://zooberiahsystems.com/servicios/produccion-audiovisual"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "produccion-audiovisual",
+      "muestra",
+      "entrega",
+      "cotizar"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}
