@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22
+
+- Added independent CotiTrama and SurtiRonda walkthroughs with separate tabs from the combined order scenario and the catalogue. The simulations use nonmonetary points and local state. Added reproducible page generation and regression tests for navigation, revisions, account terms, fulfillment and reorders.
+
 ## 2026-12-21
 
 - Expanded the simulated quote and order journey with a live carton count, tariff and replay checks, separate buyer acceptance, a retry after cancellation, and a reorder draft. Added coverage for all 28 states and the two fulfillment balances.

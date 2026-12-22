@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "cotitrama",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "CotiTrama | Demo de cotizaciones versionadas | ZooBeriah Systems",
+    "description": "Cotiza 12 cajas, compara listas y descuentos, simula una revisión a 15 y revisa qué datos necesita Compras en CotiTrama.",
+    "canonical": "https://zooberiahsystems.com/demostraciones/cotitrama",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "CotiTrama | Demo de cotizaciones versionadas | ZooBeriah Systems",
+      "description": "Cotiza 12 cajas, compara listas y descuentos, simula una revisión a 15 y revisa qué datos necesita Compras en CotiTrama.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "CotiTrama | Demo de cotizaciones versionadas | ZooBeriah Systems",
+      "description": "Cotiza 12 cajas, compara listas y descuentos, simula una revisión a 15 y revisa qué datos necesita Compras en CotiTrama.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zooberiahsystems.com/demostraciones/cotitrama#demo",
+        "name": "CotiTrama | Demo de cotizaciones versionadas | ZooBeriah Systems",
+        "description": "Cotiza 12 cajas, compara listas y descuentos, simula una revisión a 15 y revisa qué datos necesita Compras en CotiTrama.",
+        "url": "https://zooberiahsystems.com/demostraciones/cotitrama",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://zooberiahsystems.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Productos",
+            "item": "https://zooberiahsystems.com/productos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Demostraciones",
+            "item": "https://zooberiahsystems.com/demostraciones"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "CotiTrama",
+            "item": "https://zooberiahsystems.com/demostraciones/cotitrama"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "simulacion",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

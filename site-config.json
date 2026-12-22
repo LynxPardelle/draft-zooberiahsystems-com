@@ -57,6 +57,16 @@
       "label": "Demostraciones"
     },
     {
+      "path": "/demostraciones/cotitrama",
+      "pageId": "cotitrama",
+      "label": "CotiTrama"
+    },
+    {
+      "path": "/demostraciones/surtironda",
+      "pageId": "surtironda",
+      "label": "SurtiRonda"
+    },
+    {
       "path": "/servicios/zoolandingpage",
       "pageId": "servicios-zoolandingpage",
       "label": "ZooLandingPage"

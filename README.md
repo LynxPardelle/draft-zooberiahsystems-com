@@ -38,6 +38,8 @@ Read only the task-specific route in `AGENTS.md`; do not duplicate shared hub pr
 - Custom operations consultations: `/soluciones-para-negocios/restaurantes`, `/soluciones-para-negocios/inventario`, and `/soluciones-para-negocios/seguimiento-de-solicitudes`
 - B2B consulting starts at `/servicios/consultoria-b2b`. Its decision guides live under `/servicios/` at `integracion-pedidos-erp`, `automatizacion-de-procesos`, `aplicaciones-empresariales`, `ia-documental`, `analitica-operativa` and `arquitectura-aws`. The existing store, inventory and quotation pages cover related steps.
 - `/demostraciones` uses local interaction scopes. The quote and fulfillment walkthrough simulates two independent products. No external orders, account access or ERP operations occur. Keep external examples separate from simulations and private pilots.
+- Full simulations at `/demostraciones/cotitrama` and `/demostraciones/surtironda` open in separate tabs. Use document media for these links because the normal internal link component navigates in the current tab. Keep resource paths relative to the site root. Each page uses its own in-memory scope and fictional points with no monetary value.
+- Edit `tools/build-product-demos.mjs` and run `node tools/build-product-demos.mjs` from the draft root to regenerate both simulators. The generator reuses the diagram styles, buttons, evaluation link and page structure from `demostraciones`. Run `node tools/build-product-demos.mjs --check` and `node --test tests/*.test.mjs` before release. Only JSON content is deployed.
 - Language: Spanish (`es`)
 - Environments: protected `test` and `production` promotion
 - Shared preview: `https://test.zoolandingpage.com.mx/?draftDomain=zooberiahsystems.com`
