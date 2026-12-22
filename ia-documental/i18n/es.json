@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "ia-documental",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "flowLabel": "IA documental con revisión humana",
+      "flowTitle": "Un PDF dice «12». ¿Piezas o cajas?",
+      "flowLead": "Evaluamos si la IA puede preparar un borrador de pedido. La persona que revisa ve el documento y confirma la unidad antes de enviar datos al ERP.",
+      "flowBack": "Consultoría para distribuidoras",
+      "flowDemo": "Probar la simulación",
+      "orderSlipKey2": "Referencia",
+      "orderSlipValue2": "REF-104",
+      "orderSlipKey4": "Unidad",
+      "orderSlipValue4": "Sin confirmar",
+      "orderSlipKey6": "Envío al ERP",
+      "orderSlipValue6": "Detenido",
+      "orderSlipLabel": "Orden de compra · PDF",
+      "orderSlipNumber": "12 ¿qué?",
+      "orderSlipNote": "Ejemplo ficticio",
+      "flowHeading": "Cómo saber si la lectura asistida sirve",
+      "flowStepsItem0Index": "01",
+      "flowStepsItem0Title": "Comparar con una regla sencilla",
+      "flowStepsItem0Text": "Usamos pedidos ficticios con formatos distintos. Si una plantilla fija ya identifica los campos, medimos esa opción antes de probar un modelo.",
+      "flowStepsItem1Index": "02",
+      "flowStepsItem1Title": "Mostrar de dónde salió cada valor",
+      "flowStepsItem1Text": "El revisor coteja el folio, la referencia y la cantidad con el fragmento original y el catálogo. Si la unidad sigue en duda, devuelve el pedido para aclaración.",
+      "flowStepsItem2Index": "03",
+      "flowStepsItem2Title": "Medir los errores que cambian el surtido",
+      "flowStepsItem2Text": "Separamos documentos de prueba y contamos cantidades incorrectas, omisiones y minutos de revisión. Una lectura dudosa nunca autoriza una compra ni modifica el ERP.",
+      "moreTitle": "En el mismo proceso",
+      "nextauto": "Automatización de procesos",
+      "nextdatos": "Datos y analítica de operación",
+      "nexterp": "Integración de pedidos con ERP",
+      "endTitle": "Acordar qué errores detienen la captura",
+      "endLead": "El resultado es una comparación por campo y un criterio para continuar o descartar el modelo. Antes de usar documentos reales, TI debe definir acceso, conservación y eliminación. La primera conversación solo requiere un ejemplo inventado.",
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
+    }
+  }
+}

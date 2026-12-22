@@ -416,7 +416,8 @@
         "components": [
           "productsEyebrow",
           "productsTitle",
-          "productsLead"
+          "productsLead",
+          "showcase"
         ]
       }
     },
@@ -465,6 +466,21 @@
           "productsWebActions"
         ]
       }
+    },
+    {
+      "id": "showcase",
+      "type": "link",
+      "config": {
+        "href": "/demostraciones",
+        "text": "",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.showcase",
+      "eventInstructions": "trackEvent:nav_click,navigation,demo,location,productos"
     }
   ]
 }

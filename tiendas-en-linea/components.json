@@ -11,6 +11,7 @@
         "classes": "zMain",
         "components": [
           "storeHero",
+          "b2bPortal",
           "storeScope",
           "storeFaq",
           "storeStart"
@@ -52,17 +53,13 @@
     },
     {
       "id": "storeHeroContact",
-      "type": "link",
-      "valueInstructions": "set:config.text,i18n,page.storeHeroContact;set:config.ariaLabel,i18n,page.storeHeroContactLabel",
-      "eventInstructions": "trackEvent:whatsapp_click,cta,storeHeroContact,location,tienda-inicio",
+      "type": "button",
       "config": {
-        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20cotizar%20una%20tienda%20en%20l%C3%ADnea%20a%20medida%20para%20mi%20negocio.",
-        "text": "",
-        "classes": "zPrimaryAction ank-color-bgColor",
-        "target": "_blank",
-        "rel": "noopener noreferrer",
-        "ariaLabel": ""
-      }
+        "type": "button",
+        "label": "Explorar portales B2B",
+        "classes": "zPrimaryAction ank-color-bgColor ank-fontSize-1rem ank-cursor-pointer"
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,storeHeroContact,location,tiendas-en-linea;skipToMain:portales-b2b"
     },
     {
       "id": "storeHeroActions",
@@ -71,7 +68,8 @@
         "tag": "div",
         "classes": "zActions",
         "components": [
-          "storeHeroContact"
+          "storeHeroContact",
+          "retailScope"
         ]
       }
     },
@@ -196,12 +194,13 @@
       "id": "storeCatalog",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow ank-gridTemplateColumns-34px__minmaxSD0COM1frED",
         "components": [
           "storeCatalogIcon",
           "storeCatalogCopy"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -249,12 +248,13 @@
       "id": "storePayment",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow ank-gridTemplateColumns-34px__minmaxSD0COM1frED",
         "components": [
           "storePaymentIcon",
           "storePaymentCopy"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -302,19 +302,20 @@
       "id": "storeDelivery",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow ank-gridTemplateColumns-34px__minmaxSD0COM1frED",
         "components": [
           "storeDeliveryIcon",
           "storeDeliveryCopy"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "storeScopeList",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "zList",
         "components": [
           "storeCatalog",
@@ -346,7 +347,11 @@
         "components": [
           "storeScopeShell"
         ],
-        "id": "alcance-de-la-tienda"
+        "id": "alcance-de-la-tienda",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
       }
     },
     {
@@ -634,6 +639,160 @@
         "href": "/blog/web/que-definir-para-tienda-en-linea-a-medida",
         "classes": "zTextLink ank-color-linkColor"
       }
+    },
+    {
+      "id": "portalKicker",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zEyebrow",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.portalKicker"
+    },
+    {
+      "id": "portalTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.portalTitle"
+    },
+    {
+      "id": "portalLead",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zLead",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.portalLead"
+    },
+    {
+      "id": "portalCheck",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.portalCheck"
+    },
+    {
+      "id": "portalDemo",
+      "type": "link",
+      "config": {
+        "href": "/demostraciones",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.portalDemo",
+      "eventInstructions": "trackEvent:nav_click,navigation,demo,location,tiendas-en-linea"
+    },
+    {
+      "id": "portalStock",
+      "type": "link",
+      "config": {
+        "href": "/soluciones-para-negocios/inventario",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.portalStock",
+      "eventInstructions": "trackEvent:nav_click,navigation,inventario,location,tiendas-en-linea"
+    },
+    {
+      "id": "portalRoute",
+      "type": "link",
+      "config": {
+        "href": "/servicios/integracion-pedidos-erp",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.portalRoute",
+      "eventInstructions": "trackEvent:nav_click,navigation,erp,location,tiendas-en-linea"
+    },
+    {
+      "id": "portalLinks",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions ank-gap-24px",
+        "components": [
+          "portalDemo",
+          "portalStock",
+          "portalRoute"
+        ]
+      }
+    },
+    {
+      "id": "b2bPortalInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zProse ank-gap-24px",
+        "components": [
+          "portalKicker",
+          "portalTitle",
+          "portalLead",
+          "portalCheck",
+          "portalLinks",
+          "evaluateFlow"
+        ]
+      }
+    },
+    {
+      "id": "b2bPortal",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection zBand",
+        "components": [
+          "b2bPortalInner"
+        ],
+        "id": "portales-b2b",
+        "tabindex": -1,
+        "styles": {
+          "scrollMarginTop": "144px"
+        }
+      }
+    },
+    {
+      "id": "retailScope",
+      "type": "button",
+      "config": {
+        "type": "button",
+        "label": "Ver tienda en línea",
+        "classes": "zTextLink ank-color-linkColor ank-fontSize-1rem ank-cursor-pointer ank-bg-transparent ank-border-none ank-p-0"
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,retailScope,location,tiendas-en-linea;skipToMain:alcance-de-la-tienda"
+    },
+    {
+      "id": "evaluateFlow",
+      "type": "link",
+      "config": {
+        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20evaluar%20el%20flujo%20de%20cotizaci%C3%B3n%20a%20pedido%20con%20Operaciones%20y%20TI.%20%C2%BFPodemos%20revisar%20un%20ejemplo%20ficticio%3F",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "text": "",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Evaluar el flujo con Operaciones y TI por WhatsApp (se abre en una pestaña nueva)"
+      },
+      "valueInstructions": "set:config.text,i18n,page.evaluateFlow",
+      "eventInstructions": "trackEvent:whatsapp_click,cta,evaluar_flujo,location,tiendas-en-linea"
     }
   ]
 }

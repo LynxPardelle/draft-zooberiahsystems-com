@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "consultoria-b2b",
+  "variables": {
+    "activeNav": "servicios",
+    "activePageNav": "servicios"
+  }
+}

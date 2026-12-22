@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "analitica-operativa",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Datos y analítica operativa para distribuidoras | ZooBeriah Systems",
+    "description": "Concilia cotizaciones, pedidos y entregas por sucursal. Define tiempos de ciclo, pendientes y excepciones con indicadores que se puedan comprobar.",
+    "canonical": "https://zooberiahsystems.com/servicios/analitica-operativa",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Datos y analítica operativa para distribuidoras | ZooBeriah Systems",
+      "description": "Concilia cotizaciones, pedidos y entregas por sucursal. Define tiempos de ciclo, pendientes y excepciones con indicadores que se puedan comprobar.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Datos y analítica operativa para distribuidoras | ZooBeriah Systems",
+      "description": "Concilia cotizaciones, pedidos y entregas por sucursal. Define tiempos de ciclo, pendientes y excepciones con indicadores que se puedan comprobar.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://zooberiahsystems.com/servicios/analitica-operativa#servicio",
+        "name": "Datos y analítica operativa para distribuidoras",
+        "description": "Concilia cotizaciones, pedidos y entregas por sucursal. Define tiempos de ciclo, pendientes y excepciones con indicadores que se puedan comprobar.",
+        "url": "https://zooberiahsystems.com/servicios/analitica-operativa",
+        "serviceType": "Datos y analítica de operación",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://zooberiahsystems.com/#organization",
+          "name": "ZooBeriah Systems",
+          "url": "https://zooberiahsystems.com/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "https://zooberiahsystems.com/servicios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Consultoría B2B",
+            "item": "https://zooberiahsystems.com/servicios/consultoria-b2b"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Datos y analítica de operación",
+            "item": "https://zooberiahsystems.com/servicios/analitica-operativa"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "situacion",
+      "proceso",
+      "relacionados",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

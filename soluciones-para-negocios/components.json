@@ -61,7 +61,8 @@
         "classes": "zActions",
         "components": [
           "businessContact",
-          "businessCasesLink"
+          "businessCasesLink",
+          "applicationFlow"
         ]
       }
     },
@@ -197,11 +198,12 @@
       "id": "restaurantFeature1",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "restaurantFeature1Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -218,11 +220,12 @@
       "id": "restaurantFeature2",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "restaurantFeature2Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -239,24 +242,26 @@
       "id": "restaurantFeature3",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "restaurantFeature3Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "restaurantFeatureItems",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "ank-m-0 ank-paddingInlineStart-22px ank-display-grid ank-gap-10px ank-color-textColor ank-lineHeight-1_55",
         "components": [
           "restaurantFeature1",
           "restaurantFeature2",
           "restaurantFeature3"
-        ]
+        ],
+        "role": "list"
       }
     },
     {
@@ -383,11 +388,12 @@
       "id": "inventoryFeature1",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "inventoryFeature1Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -404,11 +410,12 @@
       "id": "inventoryFeature2",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "inventoryFeature2Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -425,24 +432,26 @@
       "id": "inventoryFeature3",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "inventoryFeature3Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "inventoryFeatureItems",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "ank-m-0 ank-paddingInlineStart-22px ank-display-grid ank-gap-10px ank-color-textColor ank-lineHeight-1_55",
         "components": [
           "inventoryFeature1",
           "inventoryFeature2",
           "inventoryFeature3"
-        ]
+        ],
+        "role": "list"
       }
     },
     {
@@ -569,11 +578,12 @@
       "id": "requestsFeature1",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "requestsFeature1Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -590,11 +600,12 @@
       "id": "requestsFeature2",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "requestsFeature2Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -611,24 +622,26 @@
       "id": "requestsFeature3",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "ank-m-0",
         "components": [
           "requestsFeature3Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "requestsFeatureItems",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "ank-m-0 ank-paddingInlineStart-22px ank-display-grid ank-gap-10px ank-color-textColor ank-lineHeight-1_55",
         "components": [
           "requestsFeature1",
           "requestsFeature2",
           "requestsFeature3"
-        ]
+        ],
+        "role": "list"
       }
     },
     {
@@ -713,12 +726,13 @@
       "id": "businessFaqQuestion1",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "businessFaqQuestion1Title",
           "businessFaqQuestion1Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -745,12 +759,13 @@
       "id": "businessFaqQuestion2",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "businessFaqQuestion2Title",
           "businessFaqQuestion2Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -777,25 +792,27 @@
       "id": "businessFaqQuestion3",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "businessFaqQuestion3Title",
           "businessFaqQuestion3Text"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "businessFaqQuestionItems",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "zList",
         "components": [
           "businessFaqQuestion1",
           "businessFaqQuestion2",
           "businessFaqQuestion3"
-        ]
+        ],
+        "role": "list"
       }
     },
     {
@@ -894,6 +911,21 @@
         "id": "main-content",
         "tabindex": -1
       }
+    },
+    {
+      "id": "applicationFlow",
+      "type": "link",
+      "config": {
+        "href": "/servicios/aplicaciones-empresariales",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.applicationFlow",
+      "eventInstructions": "trackEvent:nav_click,navigation,apps,location,soluciones-para-negocios"
     }
   ]
 }

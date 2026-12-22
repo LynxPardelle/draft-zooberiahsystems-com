@@ -9,12 +9,12 @@
     "siteFooter"
   ],
   "seo": {
-    "title": "Tiendas en línea a medida | ZooBeriah Systems",
-    "description": "Diseñamos y desarrollamos tiendas en línea a medida para negocios. Cuéntanos por WhatsApp qué vendes y define el alcance de tu tienda con ZooBeriah Systems.",
+    "title": "Tiendas en línea y portales B2B | ZooBeriah Systems",
+    "description": "Diseñamos tiendas en línea y portales B2B a medida. Define cómo mostrar el catálogo por cuenta, autorizar compras y confirmar pedidos con tu ERP.",
     "canonical": "https://zooberiahsystems.com/tiendas-en-linea",
     "openGraph": {
-      "title": "Tiendas en línea a medida | ZooBeriah Systems",
-      "description": "Diseñamos y desarrollamos tiendas en línea a medida para negocios. Cuéntanos por WhatsApp qué vendes y define el alcance de tu tienda con ZooBeriah Systems.",
+      "title": "Tiendas en línea y portales B2B | ZooBeriah Systems",
+      "description": "Diseñamos tiendas en línea y portales B2B a medida. Define cómo mostrar el catálogo por cuenta, autorizar compras y confirmar pedidos con tu ERP.",
       "image": "https://assets.zoolandingpage.com.mx/zooberiahsystems.com/shared/images/commerce.webp",
       "type": "website",
       "locale": "es_MX",
@@ -22,8 +22,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Tiendas en línea a medida | ZooBeriah Systems",
-      "description": "Diseñamos y desarrollamos tiendas en línea a medida para negocios. Cuéntanos por WhatsApp qué vendes y define el alcance de tu tienda con ZooBeriah Systems.",
+      "title": "Tiendas en línea y portales B2B | ZooBeriah Systems",
+      "description": "Diseñamos tiendas en línea y portales B2B a medida. Define cómo mostrar el catálogo por cuenta, autorizar compras y confirmar pedidos con tu ERP.",
       "image": "https://assets.zoolandingpage.com.mx/zooberiahsystems.com/shared/images/commerce.webp",
       "image:alt": "Una comerciante prepara un pedido en su mesa de trabajo junto a una tableta."
     }
@@ -34,9 +34,9 @@
         "@context": "https://schema.org",
         "@type": "Service",
         "@id": "https://zooberiahsystems.com/tiendas-en-linea#servicio",
-        "name": "Diseño y desarrollo de tiendas en línea a medida",
+        "name": "Tiendas en línea y portales B2B",
         "serviceType": "Desarrollo de comercio electrónico",
-        "description": "Diseñamos y desarrollamos tiendas en línea a medida para negocios. Cuéntanos por WhatsApp qué vendes y define el alcance de tu tienda con ZooBeriah Systems.",
+        "description": "Diseñamos tiendas en línea y portales B2B a medida. Define cómo mostrar el catálogo por cuenta, autorizar compras y confirmar pedidos con tu ERP.",
         "url": "https://zooberiahsystems.com/tiendas-en-linea",
         "provider": {
           "@type": "Organization",
@@ -68,6 +68,7 @@
   "analytics": {
     "sectionIds": [
       "tienda-inicio",
+      "portales-b2b",
       "alcance-de-la-tienda",
       "preguntas-sobre-tiendas",
       "consultar-por-whatsapp"

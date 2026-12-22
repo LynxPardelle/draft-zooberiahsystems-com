@@ -62,7 +62,11 @@
         "classes": "zProse",
         "components": [
           "technologyDescription",
-          "technologyExample"
+          "technologyExample",
+          "technologyDetails",
+          "processDetails",
+          "appDetails",
+          "cloudDetails"
         ]
       }
     },
@@ -138,7 +142,8 @@
         "classes": "zProse",
         "components": [
           "dataDescription",
-          "dataExample"
+          "dataExample",
+          "dataDetails"
         ]
       }
     },
@@ -214,7 +219,8 @@
         "classes": "zProse",
         "components": [
           "aiDescription",
-          "aiExample"
+          "aiExample",
+          "aiDetails"
         ]
       }
     },
@@ -255,12 +261,13 @@
       "id": "step1Row",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "step1Title",
           "step1Detail"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -287,12 +294,13 @@
       "id": "step2Row",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "step2Title",
           "step2Detail"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -319,12 +327,13 @@
       "id": "step3Row",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "step3Title",
           "step3Detail"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -363,14 +372,15 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.servicesContact",
       "config": {
-        "href": "/contacto",
+        "href": "/servicios/consultoria-b2b",
         "text": "",
         "classes": "zPrimaryAction ank-color-bgColor",
         "scrollRestoration": {
           "mode": "top",
           "behavior": "auto"
         }
-      }
+      },
+      "eventInstructions": "trackEvent:nav_click,navigation,hub,location,servicios"
     },
     {
       "id": "servicesHeroActions",
@@ -379,7 +389,8 @@
         "tag": "div",
         "classes": "zActions",
         "components": [
-          "servicesContact"
+          "servicesContact",
+          "serviceDemo"
         ]
       }
     },
@@ -649,14 +660,14 @@
       "type": "link",
       "valueInstructions": "set:config.text,i18n,page.methodContact",
       "config": {
-        "href": "/contacto",
+        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20evaluar%20el%20flujo%20de%20cotizaci%C3%B3n%20a%20pedido%20con%20Operaciones%20y%20TI.%20%C2%BFPodemos%20revisar%20un%20ejemplo%20ficticio%3F",
+        "classes": "zPrimaryAction ank-color-bgColor",
         "text": "",
-        "classes": "zTextLink",
-        "scrollRestoration": {
-          "mode": "top",
-          "behavior": "auto"
-        }
-      }
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Evaluar el flujo con Operaciones y TI por WhatsApp (se abre en una pestaña nueva)"
+      },
+      "eventInstructions": "trackEvent:whatsapp_click,cta,evaluar_flujo,location,servicios"
     },
     {
       "id": "methodCopy",
@@ -675,7 +686,7 @@
       "id": "methodList",
       "type": "container",
       "config": {
-        "tag": "ol",
+        "tag": "div",
         "classes": "zList",
         "components": [
           "step1Row",
@@ -785,13 +796,14 @@
       "id": "webService0",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "webService0Title",
           "webService0Description",
           "webService0Link"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -825,13 +837,14 @@
       "id": "webService1",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "webService1Title",
           "webService1Description",
           "webService1Link"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -865,13 +878,14 @@
       "id": "webService2",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "webService2Title",
           "webService2Description",
           "webService2Link"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -906,28 +920,135 @@
       "id": "webService3",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow",
         "components": [
           "webService3Title",
           "webService3Description",
           "webService3Link"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "webServiceList",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "zList",
         "components": [
           "webService0",
           "webService1",
           "webService2",
           "webService3"
-        ]
+        ],
+        "role": "list"
       }
+    },
+    {
+      "id": "serviceDemo",
+      "type": "link",
+      "config": {
+        "href": "/demostraciones",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.serviceDemo",
+      "eventInstructions": "trackEvent:nav_click,navigation,demo,location,servicios"
+    },
+    {
+      "id": "technologyDetails",
+      "type": "link",
+      "config": {
+        "href": "/servicios/integracion-pedidos-erp",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.technologyDetails",
+      "eventInstructions": "trackEvent:nav_click,navigation,erp,location,servicios"
+    },
+    {
+      "id": "dataDetails",
+      "type": "link",
+      "config": {
+        "href": "/servicios/analitica-operativa",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.dataDetails",
+      "eventInstructions": "trackEvent:nav_click,navigation,datos,location,servicios"
+    },
+    {
+      "id": "aiDetails",
+      "type": "link",
+      "config": {
+        "href": "/servicios/ia-documental",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.aiDetails",
+      "eventInstructions": "trackEvent:nav_click,navigation,ia,location,servicios"
+    },
+    {
+      "id": "processDetails",
+      "type": "link",
+      "config": {
+        "href": "/servicios/automatizacion-de-procesos",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.processDetails",
+      "eventInstructions": "trackEvent:nav_click,navigation,auto,location,servicios"
+    },
+    {
+      "id": "appDetails",
+      "type": "link",
+      "config": {
+        "href": "/servicios/aplicaciones-empresariales",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.appDetails",
+      "eventInstructions": "trackEvent:nav_click,navigation,apps,location,servicios"
+    },
+    {
+      "id": "cloudDetails",
+      "type": "link",
+      "config": {
+        "href": "/servicios/arquitectura-aws",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.cloudDetails",
+      "eventInstructions": "trackEvent:nav_click,navigation,aws,location,servicios"
     }
   ]
 }

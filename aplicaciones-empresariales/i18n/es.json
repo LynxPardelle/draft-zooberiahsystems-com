@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "aplicaciones-empresariales",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "flowLabel": "Aplicaciones empresariales a medida",
+      "flowTitle": "Una aplicación para surtir por entregas",
+      "flowLead": "Cuando un pedido sale en varios viajes, cada turno necesita ver lo entregado, lo cancelado y lo que todavía puede preparar.",
+      "flowBack": "Consultoría para distribuidoras",
+      "flowDemo": "Probar la simulación",
+      "orderSlipKey2": "Solicitadas",
+      "orderSlipValue2": "12 cajas",
+      "orderSlipKey4": "Entregadas",
+      "orderSlipValue4": "7 cajas",
+      "orderSlipKey6": "Cancelada",
+      "orderSlipValue6": "1 caja",
+      "orderSlipLabel": "Orden O-104 · Almacén",
+      "orderSlipNumber": "4 pendientes",
+      "orderSlipNote": "Ejemplo ficticio",
+      "flowHeading": "Del cuaderno del turno a un módulo de surtido",
+      "flowStepsItem0Index": "01",
+      "flowStepsItem0Title": "Una pantalla por tarea",
+      "flowStepsItem0Text": "Almacén registra la entrega contra el folio. Ventas consulta el saldo. Solo una jefatura puede descontar una cancelación y debe dejar el motivo.",
+      "flowStepsItem1Index": "02",
+      "flowStepsItem1Title": "Dos personas abren la misma orden",
+      "flowStepsItem1Text": "Si alguien ya registró una salida, la segunda captura se detiene y muestra el saldo actualizado. El operador revisa la diferencia antes de confirmar.",
+      "flowStepsItem2Index": "03",
+      "flowStepsItem2Title": "Probar la salida del piloto",
+      "flowStepsItem2Text": "Acordamos cómo exportar movimientos, volver al registro anterior y conciliar el cierre del turno. La primera entrega cubre una sucursal y un tipo de pedido.",
+      "moreTitle": "En el mismo proceso",
+      "nextinventario": "Existencias por sucursal",
+      "nextportal": "Portales de compra B2B",
+      "nextsoftware": "Otros sistemas a medida",
+      "nextdatos": "Datos y analítica de operación",
+      "endTitle": "¿Hace falta una aplicación nueva?",
+      "endLead": "Comparamos el módulo actual con un prototipo navegable y una matriz de permisos. Para aceptar el piloto, dos operadores deben obtener el mismo saldo sin registrar una entrega de más.",
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
+    }
+  }
+}

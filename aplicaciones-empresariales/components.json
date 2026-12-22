@@ -1,0 +1,719 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "aplicaciones-empresariales",
+  "components": [
+    {
+      "id": "flowLabel",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zEyebrow",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowLabel"
+    },
+    {
+      "id": "flowTitle",
+      "type": "text",
+      "config": {
+        "tag": "h1",
+        "classes": "zPageTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowTitle"
+    },
+    {
+      "id": "flowLead",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "zLead",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowLead"
+    },
+    {
+      "id": "flowBack",
+      "type": "link",
+      "config": {
+        "href": "/servicios/consultoria-b2b",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowBack",
+      "eventInstructions": "trackEvent:nav_click,navigation,hub,location,aplicaciones-empresariales"
+    },
+    {
+      "id": "flowDemo",
+      "type": "link",
+      "config": {
+        "href": "/demostraciones",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowDemo",
+      "eventInstructions": "trackEvent:nav_click,navigation,demo,location,aplicaciones-empresariales"
+    },
+    {
+      "id": "flowLinks",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "flowBack",
+          "flowDemo"
+        ]
+      }
+    },
+    {
+      "id": "flowIntro",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse",
+        "components": [
+          "flowLabel",
+          "flowTitle",
+          "flowLead",
+          "flowLinks"
+        ]
+      }
+    },
+    {
+      "id": "orderSlipKey2",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipKey2"
+    },
+    {
+      "id": "orderSlipValue2",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontWeight-700 ank-color-titleColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipValue2"
+    },
+    {
+      "id": "orderSlipLine2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-gap-8px ank-paddingBlock-13px ank-borderTop-1px__solid__HASH28505A",
+        "components": [
+          "orderSlipKey2",
+          "orderSlipValue2"
+        ]
+      }
+    },
+    {
+      "id": "orderSlipKey4",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipKey4"
+    },
+    {
+      "id": "orderSlipValue4",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontWeight-700 ank-color-titleColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipValue4"
+    },
+    {
+      "id": "orderSlipLine4",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-gap-8px ank-paddingBlock-13px ank-borderTop-1px__solid__HASH28505A",
+        "components": [
+          "orderSlipKey4",
+          "orderSlipValue4"
+        ]
+      }
+    },
+    {
+      "id": "orderSlipKey6",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipKey6"
+    },
+    {
+      "id": "orderSlipValue6",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontWeight-700 ank-color-HASHB3F71F",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipValue6"
+    },
+    {
+      "id": "orderSlipLine6",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-display-flex ank-flexWrap-wrap ank-alignItems-center ank-justifyContent-spaceMINbetween ank-gap-8px ank-paddingBlock-13px ank-borderTop-1px__solid__HASH28505A",
+        "components": [
+          "orderSlipKey6",
+          "orderSlipValue6"
+        ]
+      }
+    },
+    {
+      "id": "orderSlipLabel",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_84rem ank-fontWeight-700 ank-letterSpacing-0_08em ank-textTransform-uppercase ank-color-linkColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipLabel"
+    },
+    {
+      "id": "orderSlipNumber",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontFamily-RajdhaniCOMArialCOMsansMINserif ank-fontSize-2_4rem ank-fontSize-md-3_4rem ank-fontWeight-700 ank-lineHeight-1_1 ank-paddingBlock-14px",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipNumber"
+    },
+    {
+      "id": "orderSlipNote",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-fontSize-0_86rem ank-color-secondaryTextColor",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.orderSlipNote"
+    },
+    {
+      "id": "orderSlipBars",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-height-24px ank-width-88px",
+        "components": [],
+        "styles": {
+          "background": "repeating-linear-gradient(90deg,#76c7c8 0 2px,transparent 2px 5px,#76c7c8 5px 6px,transparent 6px 8px,#76c7c8 8px 12px,transparent 12px 15px)"
+        }
+      }
+    },
+    {
+      "id": "orderSlipRail",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-borderTop-1px__dashed__HASH51868B ank-paddingTop-16px ank-display-flex ank-justifyContent-spaceMINbetween ank-alignItems-center ank-gap-12px",
+        "components": [
+          "orderSlipNote",
+          "orderSlipBars"
+        ]
+      }
+    },
+    {
+      "id": "orderSlip",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "ank-width-100per ank-minWidth-0 ank-boxSizing-borderMINbox ank-padding-22px ank-padding-md-36px ank-borderTop-3px__solid__accentColor",
+        "components": [
+          "orderSlipLabel",
+          "orderSlipNumber",
+          "orderSlipLine2",
+          "orderSlipLine4",
+          "orderSlipLine6",
+          "orderSlipRail"
+        ],
+        "styles": {
+          "background": "#041c22",
+          "boxShadow": "0 24px 54px rgba(0,0,0,.35)"
+        }
+      }
+    },
+    {
+      "id": "flowGrid",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zSplit",
+        "components": [
+          "flowIntro",
+          "orderSlip"
+        ]
+      }
+    },
+    {
+      "id": "flowHero",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zPageHero",
+        "components": [
+          "flowGrid"
+        ],
+        "id": "situacion",
+        "styles": {
+          "background": "radial-gradient(ellipse at 76% 55%, #063138 0%, transparent 54%), linear-gradient(125deg, #00171c, #000 62%)"
+        }
+      }
+    },
+    {
+      "id": "flowHeading",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowHeading"
+    },
+    {
+      "id": "flowStepsItem0Index",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem0Index"
+    },
+    {
+      "id": "flowStepsItem0Title",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem0Title"
+    },
+    {
+      "id": "flowStepsItem0Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "flowStepsItem0Index",
+          "flowStepsItem0Title"
+        ]
+      }
+    },
+    {
+      "id": "flowStepsItem0Text",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem0Text"
+    },
+    {
+      "id": "flowStepsItem0Body",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "flowStepsItem0Text"
+        ]
+      }
+    },
+    {
+      "id": "flowStepsItem0",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "flowStepsItem0Head",
+          "flowStepsItem0Body"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "flowStepsItem1Index",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem1Index"
+    },
+    {
+      "id": "flowStepsItem1Title",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem1Title"
+    },
+    {
+      "id": "flowStepsItem1Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "flowStepsItem1Index",
+          "flowStepsItem1Title"
+        ]
+      }
+    },
+    {
+      "id": "flowStepsItem1Text",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem1Text"
+    },
+    {
+      "id": "flowStepsItem1Body",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "flowStepsItem1Text"
+        ]
+      }
+    },
+    {
+      "id": "flowStepsItem1",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "flowStepsItem1Head",
+          "flowStepsItem1Body"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "flowStepsItem2Index",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-HASHB3F71F ank-fontWeight-700 ank-fontSize-0_82rem ank-textTransform-uppercase ank-letterSpacing-0_09em",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem2Index"
+    },
+    {
+      "id": "flowStepsItem2Title",
+      "type": "text",
+      "config": {
+        "tag": "h3",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700 ank-fontSize-1_32rem ank-lineHeight-1_3",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem2Title"
+    },
+    {
+      "id": "flowStepsItem2Head",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-6px",
+        "components": [
+          "flowStepsItem2Index",
+          "flowStepsItem2Title"
+        ]
+      }
+    },
+    {
+      "id": "flowStepsItem2Text",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.flowStepsItem2Text"
+    },
+    {
+      "id": "flowStepsItem2Body",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zProse ank-gap-4px",
+        "components": [
+          "flowStepsItem2Text"
+        ]
+      }
+    },
+    {
+      "id": "flowStepsItem2",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zRow ank-gridTemplateColumns-md-minmaxSD0COM1frED__minmaxSD0COM1_4frED ank-gap-md-44px",
+        "components": [
+          "flowStepsItem2Head",
+          "flowStepsItem2Body"
+        ],
+        "role": "listitem"
+      }
+    },
+    {
+      "id": "flowSteps",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zList",
+        "components": [
+          "flowStepsItem0",
+          "flowStepsItem1",
+          "flowStepsItem2"
+        ],
+        "role": "list"
+      }
+    },
+    {
+      "id": "flowDetailInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zProse ank-gap-24px",
+        "components": [
+          "flowHeading",
+          "flowSteps"
+        ]
+      }
+    },
+    {
+      "id": "flowDetail",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection",
+        "components": [
+          "flowDetailInner"
+        ],
+        "id": "proceso"
+      }
+    },
+    {
+      "id": "moreTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.moreTitle"
+    },
+    {
+      "id": "nextinventario",
+      "type": "link",
+      "config": {
+        "href": "/soluciones-para-negocios/inventario",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.nextinventario",
+      "eventInstructions": "trackEvent:nav_click,navigation,inventario,location,aplicaciones-empresariales"
+    },
+    {
+      "id": "nextportal",
+      "type": "link",
+      "config": {
+        "href": "/tiendas-en-linea",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.nextportal",
+      "eventInstructions": "trackEvent:nav_click,navigation,portal,location,aplicaciones-empresariales"
+    },
+    {
+      "id": "nextsoftware",
+      "type": "link",
+      "config": {
+        "href": "/soluciones-para-negocios",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.nextsoftware",
+      "eventInstructions": "trackEvent:nav_click,navigation,software,location,aplicaciones-empresariales"
+    },
+    {
+      "id": "nextdatos",
+      "type": "link",
+      "config": {
+        "href": "/servicios/analitica-operativa",
+        "text": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.nextdatos",
+      "eventInstructions": "trackEvent:nav_click,navigation,datos,location,aplicaciones-empresariales"
+    },
+    {
+      "id": "moreLinks",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions ank-gap-24px",
+        "components": [
+          "nextinventario",
+          "nextportal",
+          "nextsoftware",
+          "nextdatos"
+        ]
+      }
+    },
+    {
+      "id": "flowMoreInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zProse ank-gap-24px",
+        "components": [
+          "moreTitle",
+          "moreLinks"
+        ]
+      }
+    },
+    {
+      "id": "flowMore",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection zBand",
+        "components": [
+          "flowMoreInner"
+        ],
+        "id": "relacionados"
+      }
+    },
+    {
+      "id": "endTitle",
+      "type": "text",
+      "config": {
+        "tag": "h2",
+        "classes": "zSectionTitle",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.endTitle"
+    },
+    {
+      "id": "endLead",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-secondaryTextColor ank-lineHeight-1_65 ank-maxWidth-65ch",
+        "text": ""
+      },
+      "valueInstructions": "set:config.text,i18n,page.endLead"
+    },
+    {
+      "id": "evaluateFlow",
+      "type": "link",
+      "config": {
+        "href": "https://wa.me/525522699563?text=Hola%2C%20ZooBeriah%20Systems.%20Quiero%20evaluar%20el%20flujo%20de%20cotizaci%C3%B3n%20a%20pedido%20con%20Operaciones%20y%20TI.%20%C2%BFPodemos%20revisar%20un%20ejemplo%20ficticio%3F",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "text": "",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "ariaLabel": "Evaluar el flujo con Operaciones y TI por WhatsApp (se abre en una pestaña nueva)"
+      },
+      "valueInstructions": "set:config.text,i18n,page.evaluateFlow",
+      "eventInstructions": "trackEvent:whatsapp_click,cta,evaluar_flujo,location,aplicaciones-empresariales"
+    },
+    {
+      "id": "flowCloseInner",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zShell zProse ank-gap-24px",
+        "components": [
+          "endTitle",
+          "endLead",
+          "evaluateFlow"
+        ]
+      }
+    },
+    {
+      "id": "flowClose",
+      "type": "container",
+      "config": {
+        "tag": "section",
+        "classes": "zSection",
+        "components": [
+          "flowCloseInner"
+        ],
+        "id": "evaluacion"
+      }
+    },
+    {
+      "id": "flowMain",
+      "type": "container",
+      "config": {
+        "tag": "main",
+        "classes": "zMain",
+        "components": [
+          "flowHero",
+          "flowDetail",
+          "flowMore",
+          "flowClose"
+        ],
+        "id": "main-content",
+        "tabindex": -1
+      }
+    }
+  ]
+}

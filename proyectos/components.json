@@ -95,6 +95,7 @@
         "tag": "div",
         "classes": "zActions",
         "components": [
+          "showcase",
           "projectsProductsCatalogLink",
           "projectsLandingpagesCatalogLink"
         ]
@@ -324,12 +325,13 @@
       "id": "projectsLanding",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow ank-gridTemplateColumns-34px__minmaxSD0COM1frED",
         "components": [
           "projectsLandingIcon",
           "projectsLandingCopy"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -392,12 +394,13 @@
       "id": "projectsWeb",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow ank-gridTemplateColumns-34px__minmaxSD0COM1frED",
         "components": [
           "projectsWebIcon",
           "projectsWebCopy"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -460,12 +463,13 @@
       "id": "projectsBlog",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow ank-gridTemplateColumns-34px__minmaxSD0COM1frED",
         "components": [
           "projectsBlogIcon",
           "projectsBlogCopy"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
@@ -529,19 +533,20 @@
       "id": "projectsStore",
       "type": "container",
       "config": {
-        "tag": "li",
+        "tag": "div",
         "classes": "zRow ank-gridTemplateColumns-34px__minmaxSD0COM1frED",
         "components": [
           "projectsStoreIcon",
           "projectsStoreCopy"
-        ]
+        ],
+        "role": "listitem"
       }
     },
     {
       "id": "projectsBusinessList",
       "type": "container",
       "config": {
-        "tag": "ul",
+        "tag": "div",
         "classes": "zList",
         "components": [
           "projectsLanding",
@@ -673,6 +678,21 @@
         "text": "Registra los alimentos que tienes, revisa qué caduca pronto y comparte la lista de compras con tu hogar.",
         "classes": "zLead"
       }
+    },
+    {
+      "id": "showcase",
+      "type": "link",
+      "config": {
+        "href": "/demostraciones",
+        "text": "",
+        "classes": "zPrimaryAction ank-color-bgColor",
+        "scrollRestoration": {
+          "mode": "top",
+          "behavior": "auto"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.showcase",
+      "eventInstructions": "trackEvent:nav_click,navigation,demo,location,proyectos"
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "analitica-operativa",
+  "variables": {
+    "activeNav": "servicios",
+    "activePageNav": "servicios"
+  }
+}
