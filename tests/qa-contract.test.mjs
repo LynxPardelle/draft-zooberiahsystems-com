@@ -8,6 +8,14 @@ const DISPLAY_PHONE = '+52 55 2269 9563';
 const ROUTES = [
   { path: '/', pageId: 'default' },
   { path: '/servicios', pageId: 'servicios' },
+  { path: '/servicios/consultoria-b2b', pageId: 'consultoria-b2b' },
+  { path: '/servicios/integracion-pedidos-erp', pageId: 'integracion-pedidos-erp' },
+  { path: '/servicios/automatizacion-de-procesos', pageId: 'automatizacion-de-procesos' },
+  { path: '/servicios/aplicaciones-empresariales', pageId: 'aplicaciones-empresariales' },
+  { path: '/servicios/ia-documental', pageId: 'ia-documental' },
+  { path: '/servicios/analitica-operativa', pageId: 'analitica-operativa' },
+  { path: '/servicios/arquitectura-aws', pageId: 'arquitectura-aws' },
+  { path: '/demostraciones', pageId: 'demostraciones' },
   { path: '/servicios/zoolandingpage', pageId: 'servicios-zoolandingpage' },
   { path: '/servicios/zoositioweb', pageId: 'servicios-zoositioweb' },
   { path: '/servicios/zooblog', pageId: 'servicios-zooblog' },
@@ -59,6 +67,7 @@ const TRACK_FIELDS = ['language', 'platform', 'screenWidth', 'screenHeight', 'ti
 const GENERAL_MESSAGE = 'Hola, ZooBeriah Systems. Me interesa conocer sus servicios de consultoría tecnológica, datos e IA o una solución digital para mi negocio. ¿Podemos conversar sobre mi proyecto?';
 const WHATSAPP_MESSAGES = new Set([
   GENERAL_MESSAGE,
+  'Hola, ZooBeriah Systems. Quiero evaluar el flujo de cotización a pedido con Operaciones y TI. ¿Podemos revisar un ejemplo ficticio?',
   'Hola, ZooBeriah Systems. Quiero cotizar una tienda en línea a medida para mi negocio.',
   'Hola, ZooBeriah Systems. Me interesa conversar sobre Zooblog para mi negocio.',
   ...['un servicio', 'un producto', 'la campaña de mi agencia'].map((project) =>
@@ -458,7 +467,7 @@ test('QA-011 shares available routes across desktop, mobile, footer and first-pa
   assert.equal(readJson('site-config.json').site.icons.favicon, readJson('variables.json').variables.assets.faviconUrl);
   for (const { path, pageId } of [...MARKETING_ROUTES, { path: '/blog', pageId: 'blog' }, { path: '/blog', pageId: 'blog-article' }]) {
     const webService = pageId.startsWith('servicios-') && pageId !== 'servicios-produccion-audiovisual';
-    assert.equal(readJson(pageId + '/variables.json').variables.activeNav, webService ? 'sitios-web' : path.split('/')[1]);
+    assert.equal(readJson(pageId + '/variables.json').variables.activeNav, pageId === 'demostraciones' ? 'productos' : webService ? 'sitios-web' : path.split('/')[1]);
   }
 
   const routes = new Map(ROUTES.map(({ path, pageId }) => [path, pageId]));

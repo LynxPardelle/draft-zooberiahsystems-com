@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "aplicaciones-empresariales",
+  "variables": {
+    "activeNav": "servicios",
+    "activePageNav": "servicios"
+  }
+}

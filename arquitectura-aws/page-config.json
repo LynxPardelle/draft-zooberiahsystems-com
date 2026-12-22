@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "arquitectura-aws",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Arquitectura y modernización de aplicaciones en AWS | ZooBeriah Systems",
+    "description": "Evalúa la arquitectura en AWS de un módulo de pedidos. Prueba carga, recuperación y reversión antes de migrar una operación completa.",
+    "canonical": "https://zooberiahsystems.com/servicios/arquitectura-aws",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Arquitectura y modernización de aplicaciones en AWS | ZooBeriah Systems",
+      "description": "Evalúa la arquitectura en AWS de un módulo de pedidos. Prueba carga, recuperación y reversión antes de migrar una operación completa.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Arquitectura y modernización de aplicaciones en AWS | ZooBeriah Systems",
+      "description": "Evalúa la arquitectura en AWS de un módulo de pedidos. Prueba carga, recuperación y reversión antes de migrar una operación completa.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://zooberiahsystems.com/servicios/arquitectura-aws#servicio",
+        "name": "Arquitectura y modernización de aplicaciones en AWS",
+        "description": "Evalúa la arquitectura en AWS de un módulo de pedidos. Prueba carga, recuperación y reversión antes de migrar una operación completa.",
+        "url": "https://zooberiahsystems.com/servicios/arquitectura-aws",
+        "serviceType": "Arquitectura y modernización en AWS",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://zooberiahsystems.com/#organization",
+          "name": "ZooBeriah Systems",
+          "url": "https://zooberiahsystems.com/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "https://zooberiahsystems.com/servicios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Consultoría B2B",
+            "item": "https://zooberiahsystems.com/servicios/consultoria-b2b"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Arquitectura y modernización en AWS",
+            "item": "https://zooberiahsystems.com/servicios/arquitectura-aws"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "situacion",
+      "proceso",
+      "relacionados",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

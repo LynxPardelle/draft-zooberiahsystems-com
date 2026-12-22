@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "consultoria-b2b",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Consultoría tecnológica para distribuidoras en México | ZooBeriah Systems",
+    "description": "Consultoría B2B para distribuidoras en México. Evalúa cómo conectar cotizaciones, pedidos, ERP e inventario con Operaciones y TI.",
+    "canonical": "https://zooberiahsystems.com/servicios/consultoria-b2b",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Consultoría tecnológica para distribuidoras en México | ZooBeriah Systems",
+      "description": "Consultoría B2B para distribuidoras en México. Evalúa cómo conectar cotizaciones, pedidos, ERP e inventario con Operaciones y TI.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Consultoría tecnológica para distribuidoras en México | ZooBeriah Systems",
+      "description": "Consultoría B2B para distribuidoras en México. Evalúa cómo conectar cotizaciones, pedidos, ERP e inventario con Operaciones y TI.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://zooberiahsystems.com/servicios/consultoria-b2b#servicio",
+        "name": "Consultoría tecnológica para distribuidoras en México",
+        "description": "Consultoría B2B para distribuidoras en México. Evalúa cómo conectar cotizaciones, pedidos, ERP e inventario con Operaciones y TI.",
+        "url": "https://zooberiahsystems.com/servicios/consultoria-b2b",
+        "serviceType": "Consultoría B2B",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://zooberiahsystems.com/#organization",
+          "name": "ZooBeriah Systems",
+          "url": "https://zooberiahsystems.com/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "https://zooberiahsystems.com/servicios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Consultoría B2B",
+            "item": "https://zooberiahsystems.com/servicios/consultoria-b2b"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "situacion",
+      "proceso",
+      "relacionados",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

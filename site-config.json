@@ -17,6 +17,46 @@
       "label": "Servicios"
     },
     {
+      "path": "/servicios/consultoria-b2b",
+      "pageId": "consultoria-b2b",
+      "label": "Consultoría B2B"
+    },
+    {
+      "path": "/servicios/integracion-pedidos-erp",
+      "pageId": "integracion-pedidos-erp",
+      "label": "Integración de pedidos con ERP"
+    },
+    {
+      "path": "/servicios/automatizacion-de-procesos",
+      "pageId": "automatizacion-de-procesos",
+      "label": "Automatización de procesos"
+    },
+    {
+      "path": "/servicios/aplicaciones-empresariales",
+      "pageId": "aplicaciones-empresariales",
+      "label": "Aplicaciones empresariales a medida"
+    },
+    {
+      "path": "/servicios/ia-documental",
+      "pageId": "ia-documental",
+      "label": "IA documental con revisión humana"
+    },
+    {
+      "path": "/servicios/analitica-operativa",
+      "pageId": "analitica-operativa",
+      "label": "Datos y analítica de operación"
+    },
+    {
+      "path": "/servicios/arquitectura-aws",
+      "pageId": "arquitectura-aws",
+      "label": "Arquitectura y modernización en AWS"
+    },
+    {
+      "path": "/demostraciones",
+      "pageId": "demostraciones",
+      "label": "Demostraciones"
+    },
+    {
       "path": "/servicios/zoolandingpage",
       "pageId": "servicios-zoolandingpage",
       "label": "ZooLandingPage"

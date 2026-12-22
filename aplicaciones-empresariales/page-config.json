@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "aplicaciones-empresariales",
+  "rootIds": [
+    "skipToMainLink",
+    "siteHeader",
+    "flowMain",
+    "siteFooter"
+  ],
+  "seo": {
+    "title": "Desarrollo de aplicaciones empresariales a medida | ZooBeriah Systems",
+    "description": "Define una aplicación empresarial a medida para entregas parciales. Prueba permisos, saldos y cambios simultáneos con un solo equipo de almacén.",
+    "canonical": "https://zooberiahsystems.com/servicios/aplicaciones-empresariales",
+    "robots": "index,follow",
+    "openGraph": {
+      "title": "Desarrollo de aplicaciones empresariales a medida | ZooBeriah Systems",
+      "description": "Define una aplicación empresarial a medida para entregas parciales. Prueba permisos, saldos y cambios simultáneos con un solo equipo de almacén.",
+      "type": "website",
+      "locale": "es_MX"
+    },
+    "twitter": {
+      "title": "Desarrollo de aplicaciones empresariales a medida | ZooBeriah Systems",
+      "description": "Define una aplicación empresarial a medida para entregas parciales. Prueba permisos, saldos y cambios simultáneos con un solo equipo de almacén.",
+      "card": "summary_large_image"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://zooberiahsystems.com/servicios/aplicaciones-empresariales#servicio",
+        "name": "Desarrollo de aplicaciones empresariales a medida",
+        "description": "Define una aplicación empresarial a medida para entregas parciales. Prueba permisos, saldos y cambios simultáneos con un solo equipo de almacén.",
+        "url": "https://zooberiahsystems.com/servicios/aplicaciones-empresariales",
+        "serviceType": "Aplicaciones empresariales a medida",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://zooberiahsystems.com/#organization",
+          "name": "ZooBeriah Systems",
+          "url": "https://zooberiahsystems.com/"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://zooberiahsystems.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "https://zooberiahsystems.com/servicios"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Consultoría B2B",
+            "item": "https://zooberiahsystems.com/servicios/consultoria-b2b"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Aplicaciones empresariales a medida",
+            "item": "https://zooberiahsystems.com/servicios/aplicaciones-empresariales"
+          }
+        ]
+      }
+    ]
+  },
+  "analytics": {
+    "sectionIds": [
+      "situacion",
+      "proceso",
+      "relacionados",
+      "evaluacion"
+    ],
+    "scrollMilestones": [
+      25,
+      50,
+      75,
+      100
+    ]
+  }
+}

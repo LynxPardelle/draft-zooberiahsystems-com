@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "arquitectura-aws",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "flowLabel": "Arquitectura y modernización en AWS",
+      "flowTitle": "Pedidos en espera cuando el ERP se detiene",
+      "flowLead": "Evaluamos cómo recibir pedidos durante un pico de demanda y cómo reanudar el trabajo cuando el ERP vuelva a responder.",
+      "flowBack": "Consultoría para distribuidoras",
+      "flowDemo": "Probar la simulación",
+      "orderSlipKey2": "Recibidos",
+      "orderSlipValue2": "18",
+      "orderSlipKey4": "Confirmados",
+      "orderSlipValue4": "15",
+      "orderSlipKey6": "Reintento",
+      "orderSlipValue6": "Tras conciliar",
+      "orderSlipLabel": "Prueba de recuperación",
+      "orderSlipNumber": "3 en espera",
+      "orderSlipNote": "Ejemplo ficticio",
+      "flowHeading": "Qué validar antes de mover una carga",
+      "flowStepsItem0Index": "01",
+      "flowStepsItem0Title": "Medir la capacidad actual",
+      "flowStepsItem0Text": "TI identifica dependencias, ritmo de entrada y límite del ERP. Comparamos ajustar el sistema existente con separar la recepción de pedidos mediante una cola en AWS.",
+      "flowStepsItem1Index": "02",
+      "flowStepsItem1Title": "Ensayar una interrupción",
+      "flowStepsItem1Text": "En un entorno aislado detenemos el receptor. Al volver, comprobamos cada folio antes de procesarlo y enviamos los casos inciertos a revisión. Medimos el tiempo para vaciar la cola.",
+      "flowStepsItem2Index": "03",
+      "flowStepsItem2Title": "Volver al flujo anterior",
+      "flowStepsItem2Text": "Definimos quién puede detener el cambio, cómo conciliar lo pendiente y qué alertas vigilar. Revisamos permisos, respaldos y costos de operación antes de ampliar el alcance.",
+      "moreTitle": "En el mismo proceso",
+      "nexterp": "Integración de pedidos con ERP",
+      "nextdatos": "Datos y analítica de operación",
+      "nextauto": "Automatización de procesos",
+      "endTitle": "Tomar una decisión sobre un solo módulo",
+      "endLead": "Entregamos un diagrama de dependencias y un plan de prueba con criterios de recuperación y reversión. Si el cuello de botella sigue en el ERP, revisamos esa restricción antes de proponer una migración.",
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
+    }
+  }
+}

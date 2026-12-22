@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "domain": "zooberiahsystems.com",
+  "pageId": "integracion-pedidos-erp",
+  "lang": "es",
+  "dictionary": {
+    "page": {
+      "flowLabel": "Integración de pedidos con ERP",
+      "flowTitle": "Una cotización, un solo pedido en el ERP",
+      "flowLead": "Si Ventas reenvía una cotización, almacén necesita saber si ya hay una orden. Diseñamos cómo consultar el folio antes de volver a capturarla.",
+      "flowBack": "Consultoría para distribuidoras",
+      "flowDemo": "Probar la simulación",
+      "orderSlipKey2": "Cantidad",
+      "orderSlipValue2": "12 cajas",
+      "orderSlipKey4": "Avisos recibidos",
+      "orderSlipValue4": "2",
+      "orderSlipKey6": "Órdenes creadas",
+      "orderSlipValue6": "1",
+      "orderSlipLabel": "Cotización C-104 · V1",
+      "orderSlipNumber": "O-104",
+      "orderSlipNote": "Ejemplo ficticio",
+      "flowHeading": "Qué probar antes de conectar el almacén",
+      "flowStepsItem0Index": "01",
+      "flowStepsItem0Title": "¿El ERP ya lo resuelve?",
+      "flowStepsItem0Text": "TI revisa con el proveedor si el ERP admite una referencia externa única, consultas y cambios por versión. Si basta configurar el sistema actual, el trabajo termina ahí.",
+      "flowStepsItem1Index": "02",
+      "flowStepsItem1Title": "Si se pierde la respuesta",
+      "flowStepsItem1Text": "Buscamos C-104 en el ERP. Si aparece O-104, guardamos la relación. Si el resultado sigue siendo incierto, Operaciones recibe una tarea de conciliación y se bloquea el reenvío automático.",
+      "flowStepsItem2Index": "03",
+      "flowStepsItem2Title": "Si Ventas cambia la cantidad",
+      "flowStepsItem2Text": "La solicitud de 15 cajas queda en revisión. Almacén espera la decisión. Si ya salió parte del pedido, se revisa el saldo antes de modificar la orden.",
+      "moreTitle": "En el mismo proceso",
+      "nextseguimiento": "Seguimiento de cotizaciones",
+      "nextinventario": "Existencias por sucursal",
+      "nextportal": "Portales de compra B2B",
+      "nextauto": "Automatización de procesos",
+      "endTitle": "Prueba de aceptación con dos avisos",
+      "endLead": "El entregable incluye el mapa de campos, las reglas de reintento y un registro de excepciones. En un ambiente de prueba, el segundo aviso debe recuperar la misma orden. Sin una consulta fiable al ERP, acordamos una revisión manual.",
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
+    }
+  }
+}
