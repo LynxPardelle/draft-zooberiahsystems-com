@@ -5,33 +5,52 @@ function view(id, phase, title, help, record, ...actions) {
 }
 
 function inventory() {
-  const stock = (a, b, c = 0) => {
-    const last = Math.max(a, b, c);
-    return [
-      ['A · vence el 11 feb', a + ' de 3'],
-      ['B · vence el 20 feb', b + ' de 1'],
-      ...(c ? [['C · vence el 26 feb', c + ' de 4']] : []),
-      ['Compra sugerida', (10 + Math.max(0, last - 1)) + ' feb'],
-      ['Yogures disponibles', String(a + b + c)],
-    ];
+  // Buying is allowed once, on the suggested date. A zero after receipt differs
+  // from a lot that has never been received, even when both balances are zero.
+  const name = (a, b, c) => {
+    if (c === null) return ({ 31: 'lotes', 30: 'parcial', 10: 'ultima', '01': 'reponer', '00': 'cero' })['' + a + b] ?? 'saldo' + a + b;
+    if (a === 0 && c === 4) return 'compra' + b;
+    return 'resto' + a + b + c;
   };
-  return [
-    view('lotes', 1, '¿De qué lote vas a consumir?', 'Hoy es 10 de febrero. Tienes cuatro yogures en casa, pero solo tres son del lote que vence mañana.', stock(3, 1),
-      ['Probar 4 de A', 'exceso'], ['Consumir 3 de A', 'reponer'], ['Consumir 1 de B', 'parcial']),
-    view('exceso', 1, 'El lote A solo tiene tres piezas', 'Se rechazó la salida. El lote B conserva su pieza hasta que lo elijas de forma explícita.', stock(3, 1),
-      ['Consumir 3 de A', 'reponer'], ['Elegir otro lote', 'lotes']),
-    view('parcial', 2, 'El lote B quedó vacío', 'Quedan las tres piezas del lote A. Prueba un consumo parcial para ver cómo se adelanta la compra.', stock(3, 0),
-      ['Consumir 2 de A', 'ultima']),
-    view('ultima', 2, 'Queda una pieza en A', 'Con el consumo estimado de una pieza diaria, conviene reponer hoy.', stock(1, 0),
-      ['Consumir la última pieza', 'cero']),
-    ...[0, 1].flatMap(b => [
-      view(b ? 'reponer' : 'cero', 3, b ? 'Solo queda la pieza del lote B' : 'Se agotaron los dos lotes',
-        'La sugerencia se adelanta al 10 de febrero. El hogar decide comprar cuatro piezas y registrarlas en un lote separado.', stock(0, b),
-        ['Registrar 4 piezas en C', 'compra' + b]),
-      view('compra' + b, 4, 'La próxima compra se sugiere para el 13', 'El lote C duraría hasta el 14 a razón de una pieza diaria. La sugerencia se adelanta un día y cada lote mantiene su caducidad.', stock(0, b, 4),
-        ['Probar otro consumo', 'lotes']),
-    ]),
-  ];
+  const views = [];
+  function state(a, b, c, blocked = false) {
+    const received = c !== null;
+    const units = [a, b, c ?? 0];
+    const total = a + b + (c ?? 0);
+    const days = Math.max(...units);
+    const buy = 10 + Math.max(0, days - 1);
+    const id = blocked ? 'exceso' : name(a, b, c);
+    const record = [
+      ['A · vence el 11 feb', a + ' de 3'], ['B · vence el 20 feb', b + ' de 1'],
+      ...(received ? [['C · vence el 26 feb', c + ' de 4']] : []),
+      ['Compra sugerida', buy + ' feb'], ['Yogures disponibles', String(total)],
+    ];
+    const actions = [];
+    if (id === 'lotes') actions.push(['Probar 4 de A', 'exceso']);
+    if (buy === 10 && !received) actions.push(['Registrar 4 piezas en C', name(a, b, 4)]);
+    for (const [index, n] of units.entries()) {
+      for (let take = n; take > 0; take--) {
+        const next = [a, b, c];
+        next[index] -= take;
+        actions.push(['Consumir ' + take + ' de ' + 'ABC'[index], name(...next)]);
+      }
+    }
+    if (blocked || !total) actions.push(['Volver al inicio', 'lotes']);
+    const title = blocked ? 'El lote A solo tiene tres piezas' : id === 'lotes' ? '¿De qué lote vas a consumir?'
+      : !total ? 'Se agotaron las piezas' : 'Compra sugerida para el ' + buy + ' de febrero';
+    const help = blocked ? 'Salida rechazada. El lote B conserva su pieza. Selecciona por separado la cantidad de cada lote.'
+      : id === 'lotes' ? 'Hoy es 10 de febrero. Hay cuatro yogures y el lote A vence mañana. Prueba retirar cuatro de A o elige un consumo parcial.'
+      : !total ? (received ? 'Ya registraste una reposición. Puedes iniciar otra práctica.' : 'El saldo llegó a cero. Registra la compra de ejemplo para recibir el lote C.')
+      : (days === 1 ? 'Queda un día' : 'Quedan ' + days + ' días') + ' de consumo estimado a una pieza diaria por lote. La compra se sugiere un día antes del último agotamiento.';
+    const phase = received ? 4 : buy === 10 ? 3 : total === 4 ? 1 : 2;
+    views.push({ ...view(id, phase, title, help, record, ...actions), stock: { units, received, days, buy, total } });
+  }
+  for (const a of [3, 2, 1, 0]) for (const b of [1, 0]) {
+    state(a, b, null);
+    if (a <= 1) for (let c = 4; c >= 0; c--) state(a, b, c);
+  }
+  state(3, 1, null, true);
+  return views;
 }
 
 function manuals() {
@@ -59,18 +78,23 @@ function manuals() {
     const other = key === 'norte' ? 'Sur' : 'Norte';
     const change = ['Consultar en ' + other, other.toLowerCase()];
     const info = [['Manual', name], ['Revisión', key === 'norte' ? 'R03' : 'R02']];
+    const sheets = answers.filter(Boolean);
+    const open = ['Abrir manual de ' + name, key + 'manual'];
     return [
       view(key, 1, 'Consulta el manual de ' + name, 'Elige una pregunta sobre la orden O-104 o el andén de devoluciones. Cada empresa tiene su propio manual.',
-        [...info, ['Fichas', '2']], ...questions.map((q, i) => [q, key + i]), change),
+        [...info, ['Fichas', '2']], ...questions.map((q, i) => [q, key + i]), open, change),
+      { ...view(key + 'manual', 2, 'Manual de almacén · ' + name,
+        'Lee las dos fichas de esta revisión. Solo puedes fundamentar una respuesta con el manual de la organización seleccionada.',
+        [...info, ['Fichas', '2']], ['Volver a preguntas', key], ['Abrir manual de ' + other, change[1] + 'manual']), sheets },
       ...answers.flatMap((answer, i) => {
         const back = ['Volver a preguntas', key];
         const compare = [change[0], change[1] + i];
         const record = [...info, ['Ficha', answer ? answer[0] : 'Sin coincidencias']];
         return [
           view(key + i, 2, questions[i], answer ? summaries[name][i] : 'El manual de ' + name + ' no cubre esta pregunta. Consulta al responsable antes de tomar una decisión.',
-            record, ...(answer ? [['Ver cita exacta', key + 'cita' + i]] : []), compare, back),
-          ...(answer ? [view(key + 'cita' + i, 3, name + ' · Ficha ' + answer[0], '«' + answer[1] + '»',
-            [...record, ['Decisión', 'Revisión humana']], back, compare)] : []),
+            record, ...(answer ? [['Ver cita exacta', key + 'cita' + i]] : [open]), compare, back),
+          ...(answer ? [{ ...view(key + 'cita' + i, 3, name + ' · Ficha ' + answer[0], '«' + answer[1] + '»',
+            [...record, ['Decisión', 'Revisión humana']], back, compare, open), sheets, cited: answer[0] }] : []),
         ];
       }),
     ];
@@ -98,9 +122,11 @@ function visits() {
         view('visita' + b, 4, b ? 'Las visitas son consecutivas' : 'Solo la impresora tiene reserva', 'Inicia OS-41. La decisión sobre el lector se conserva mientras atiendes la impresora.', record('Asignada', 2, b),
           ['Iniciar visita OS-41', 'iniciar' + b]),
         view('iniciar' + b, 5, 'Falta la prueba de impresión', 'El cierre requiere evidencia confirmada. Genera una etiqueta de prueba para la impresora.', pending,
+          ['Simular calibración', 'etiqueta' + b], ['Probar cierre sin evidencia', 'faltante' + b]),
+        view('faltante' + b, 5, 'Falta confirmar la prueba de OS-41', 'La visita sigue abierta. Verifica la etiqueta de la impresora y confirma que corresponde a esta orden.', pending,
           ['Simular calibración', 'etiqueta' + b]),
         view('etiqueta' + b, 5, 'OS-41 · Guías alineadas', 'La etiqueta de prueba es legible y coincide con la orden de la impresora. Confírmala antes del cierre.', [...pending, ['Prueba', 'Sin confirmar']],
-          ['Adjuntar y confirmar prueba', 'confirmada' + b]),
+          ['Adjuntar y confirmar prueba', 'confirmada' + b], ['Repetir calibración', 'iniciar' + b]),
         view('confirmada' + b, 6, 'La evidencia quedó vinculada', 'La orden de la impresora está lista para cerrar. El lector conserva su estado.', [...pending, ['Prueba', 'Confirmada']],
           ['Cerrar visita', 'cierre' + b]),
         view('cierre' + b, 7, 'Visita cerrada', 'El historial conserva creación, asignación, inicio y cierre. Consultar la prueba mantiene los cuatro eventos.', done,
@@ -130,12 +156,15 @@ function branches() {
       const retry = ['Repetir cierre', 'repetir' + ok];
       const conflict = ['Intentar cambiar resultado', 'conflicto' + ok];
       const compare = ['Revisar Querétaro', 'otra' + ok];
+      const detail = ['Ver acta de Puebla', 'acta' + ok];
       return [
         view('nota' + ok, 3, 'Confirma la nota técnica', note + ' La inspección sigue pendiente hasta tu confirmación.', [...due, ['Propuesta', result]],
           ['Completar inspección', 'cerrada' + ok], ['Volver a la revisión', 'puebla']),
-        view('cerrada' + ok, 4, 'Inspección completada fuera de plazo', note + ' Se conserva el vencimiento original.', closed, retry, conflict, compare),
-        view('repetir' + ok, 4, 'El cierre ya estaba registrado', 'Se conserva una sola entrada con su hora y su nota. ' + note, closed, conflict, compare),
-        view('conflicto' + ok, 4, 'Cambio rechazado', 'El resultado confirmado se conserva. ' + note, closed, compare, retry),
+        view('cerrada' + ok, 4, 'Inspección completada fuera de plazo', note + ' Se conserva el vencimiento original.', closed, retry, conflict, compare, detail),
+        view('repetir' + ok, 4, 'El cierre ya estaba registrado', 'Se conserva una sola entrada con su hora y su nota. ' + note, closed, conflict, compare, detail),
+        view('conflicto' + ok, 4, 'Cambio rechazado', 'El resultado confirmado se conserva. ' + note, closed, compare, retry, detail),
+        view('acta' + ok, 4, 'Acta IN-041 · Puebla', note + (ok ? ' Se conserva el retraso del día 8.' : ' La inspección terminó y la incidencia sigue abierta.'),
+          closed, ['Volver al cierre', 'cerrada' + ok], compare),
         view('otra' + ok, 4, 'Querétaro conserva su cierre', 'Las dos inspecciones se registran por separado. La de Puebla sigue fuera de plazo.', other,
           ['Volver a Puebla', 'cerrada' + ok]),
       ];
@@ -156,17 +185,23 @@ function training() {
     ...[1, 2].flatMap(v => {
       const review = ['Abrir como revisor', 'revisar' + v];
       const history = ['Ver V1', 'historial2'];
+      const update = ['Corregir andén y registrar V2', 'pendiente2'];
       return [
         view('pendiente' + v, 3, 'Evidencia V' + v + ' pendiente', v === 1 ? 'La entrega por sí sola no da vigencia. Prueba la separación de funciones.' : 'La corrección al andén 04 requiere otra decisión. V1 conserva el dato anterior.', waiting(v),
-          ...(v === 1 ? [['Intentar aprobar como instructor', 'bloqueo'], review] : [review, ['Ver V1', 'original']])),
+          ...(v === 1 ? [['Intentar aprobar como instructor', 'bloqueo'], review] : [review, ['Ver V1', 'original'], ['Intentar aprobar como instructor', 'bloqueov2']])),
         view('revisar' + v, 4, 'Comprueba la evidencia V' + v, 'Como revisor, compara el grupo, la revisión R1 y la fecha de realización con la lista de la práctica.', waiting(v),
           ['Aceptar evidencia V' + v, 'vigente' + v]),
         view('vigente' + v, 5, '31 de diciembre de 2026 · Vigente', 'El último día está incluido. Los 30 días se cuentan desde la práctica registrada.', evidence(v, 'Aceptada', 'Hasta el 31 dic'),
-          ['Consultar el 1 de enero', 'vencida' + v], ...(v === 2 ? [history] : [])),
+          ['Consultar el 1 de enero', 'vencida' + v], ...(v === 2 ? [history, ['Comparar V1 y V2', 'comparar']] : [update])),
         view('vencida' + v, 6, '1 de enero de 2027 · Vencida', 'Se conserva la aceptación. Hace falta renovar la capacitación. Corregir la lista mantiene la fecha de la práctica.', evidence(v, 'Aceptada', 'Vencida'),
-          ...(v === 1 ? [['Corregir andén y registrar V2', 'pendiente2']] : [['Ver V1', 'historial1']]), ['Consultar el 31 de diciembre', 'vigente' + v]),
+          ...(v === 1 ? [update] : [['Ver V1', 'historial1'], ['Comparar V1 y V2', 'compararenero']]), ['Consultar el 31 de diciembre', 'vigente' + v]),
       ];
     }),
+    view('bloqueov2', 3, 'V2 necesita una revisión independiente', 'La aprobación de V1 no se transfiere al archivo corregido. El instructor no puede aprobar V2.', waiting(2),
+      ['Abrir como revisor', 'revisar2'], ['Ver V1', 'original']),
+    ...[['comparar', 'vigente2', 5], ['compararenero', 'vencida2', 6]].map(([id, back, phase]) =>
+      view(id, phase, 'Dos versiones de la misma práctica', 'El revisor aceptó ambas listas. La corrección cambió el andén, pero la vigencia se calcula desde el 1 de diciembre.',
+        [['V1', 'Andén 03'], ['V2', 'Andén 04'], ['Práctica', '1 dic 2026'], ['Último día', '31 dic 2026']], ['Volver a V2', back])),
     view('bloqueo', 3, 'El instructor no puede aprobar su entrega', 'La evidencia queda pendiente. Un segundo perfil debe revisar el archivo y tomar la decisión.', waiting(1),
       ['Abrir como revisor', 'revisar1']),
     ...[['original', 'pendiente2', 3], ['historial2', 'vigente2', 5], ['historial1', 'vencida2', 6]].map(([id, back, phase]) =>
@@ -177,8 +212,8 @@ function training() {
 
 function balances() {
   const file = [['AB-201 · Centro', '500 pts'], ['AB-202 · ZONA-02', '750 pts'], ['AB-202 · Copia', '750 pts']];
-  const record = (a, b) => [['Centro', 1000 - a + ' pts'], ['Valle', '1000 pts'], ['Sierra', 1000 - b + ' pts'],
-    ['Confirmado', a + b + ' pts'], ['Por cubrir', 3000 - a - b + ' pts']];
+  const record = (a, b) => [['Falta en Centro', 1000 - a + ' pts'], ['Falta en Valle', '1000 pts'], ['Falta en Sierra', 1000 - b + ' pts'],
+    ['Total confirmado', a + b + ' pts'], ['Por cubrir', 3000 - a - b + ' pts']];
   const partial = record(500, 0);
   const done = record(500, 750);
   const sierra = ['Elegir Sierra', 'sierra'];
@@ -186,8 +221,10 @@ function balances() {
   const resend = ['Reenviar el CSV', 'reenvio'];
   const close = ['Cerrar conciliación', 'cierre'];
   return [
-    view('archivo', 1, 'Concilia tres aportaciones', 'Cada sucursal acordó aportar 1000 puntos para el encuentro. El ejemplo tiene tres filas. Identifica cuáles se pueden aplicar.', file,
-      ['Importar ejemplo', 'importado']),
+    view('archivo', 1, 'Concilia el archivo de tres sucursales', 'Cada sucursal acordó aportar 1000 puntos para el encuentro. El ejemplo tiene tres filas. Identifica cuáles se pueden aplicar.', file,
+      ['Importar ejemplo', 'importado'], ['Inspeccionar CSV', 'entrada']),
+    view('entrada', 1, 'Archivo de entrada · Tres filas', 'Compara los identificadores y las referencias. La tercera fila repite el movimiento AB-202. Puedes seleccionar y copiar el ejemplo.', file,
+      ['Importar ejemplo', 'importado'], ['Volver al archivo', 'archivo']),
     view('importado', 2, 'Dos movimientos y una copia', 'AB-201 coincide con Centro. AB-202 tiene una referencia compartida y su copia quedó apartada. Falta confirmar los movimientos.', record(0, 0),
       ['Confirmar 500 pts a Centro', 'referencia']),
     view('referencia', 3, 'ZONA-02 corresponde a dos sucursales', 'Valle y Sierra usan la misma referencia. En el comprobante de AB-202 aparece Sierra. Decide a quién asignar los 750 puntos.', partial,
@@ -201,7 +238,9 @@ function balances() {
     view('cierre', 5, 'Compara el cierre con el reporte', 'Centro recibió 500 puntos, Sierra 750 y Valle sigue sin abonos. Comprueba los saldos restantes por sucursal.', done,
       ['Comprobar el reporte', 'reporte']),
     view('reporte', 6, 'Las tres filas coinciden', 'El saldo de Centro es 500, el de Valle 1000 y el de Sierra 250. Los 1750 puntos pendientes y los 1250 aplicados suman los 3000 acordados.', done,
-      ['Volver al cierre', 'cierre']),
+      ['Ver cierre en CSV', 'csv'], ['Volver al cierre', 'cierre']),
+    view('csv', 6, 'Cierre en formato CSV', 'Selecciona el texto de las tres sucursales para copiarlo. Los dos movimientos confirmados aparecen una sola vez.', done,
+      ['Volver al reporte', 'reporte']),
   ];
 }
 
@@ -224,19 +263,25 @@ function releases() {
     view('revision', 4, 'Comprueba la nueva entrega', 'Al solicitar el cambio siguen vigentes 12 cajas. Tras autorizarlo aparecen 15. La segunda revisión cumple el acuerdo.', [...decision, ['R2', 'Pendiente']],
       ['Aceptar revisión 2', 'aceptada']),
     view('aceptada', 5, 'R2 aceptada y todavía privada', 'Ahora puedes decidir qué verá una persona externa. El historial de decisiones se queda en la vista interna.', accepted,
-      fields, ['Ver evidencia de R1', 'anterior']),
+      fields, ['Ver evidencia de R1', 'anterior'], ['Ver evidencia de R2', 'corregida']),
+    view('corregida', 5, 'Historial de R2', 'Operaciones comprobó que la cantidad original se mantiene hasta autorizar el ajuste. La revisión fue aceptada a las 09:18.', accepted,
+      ['Volver a R2', 'aceptada']),
     view('anterior', 5, 'Historial de R1', 'La versión original cambió la cantidad inmediatamente. El motivo de la corrección sigue disponible tras aceptar R2.', accepted,
       ['Volver a R2', 'aceptada']),
     view('campos', 5, 'Elige qué incluir con el título', 'El alcance contiene el folio y las cantidades. La lista de cambios describe la corrección. Revisa la vista previa antes de compartir.', accepted,
       ['Solo la lista de cambios', 'vista1'], ['Solo el alcance', 'vista2'], ['Ambos campos', 'vista3'], ['Solo el título', 'vista0']),
     ...[0, 1, 2, 3].flatMap(n => {
-      const record = [['Título', 'Módulo de pedidos'], ...(n & 2 ? [['Alcance', 'O-104 · 12 a 15 cajas']] : []),
+      const record = [['Título', 'Módulo de pedidos'], ['Revisión', 'R2 · Aceptada'], ...(n & 2 ? [['Alcance', 'O-104 · 12 a 15 cajas']] : []),
         ...(n & 1 ? [['Cambios', 'Autorización previa']] : [])];
       return [
         view('vista' + n, 5, 'Vista previa de R2', n & 2 ? 'El alcance deja visible el folio O-104 y las dos cantidades. Puedes quitarlo antes de continuar.' : 'Los folios quedan fuera de esta selección. Revisa los campos de la ficha.', record,
-          ['Simular publicación', 'lectura' + n], fields),
+          ['Simular publicación', 'lectura' + n],
+          [n & 2 ? 'Quitar alcance' : 'Incluir alcance', 'vista' + (n ^ 2)],
+          [n & 1 ? 'Quitar lista de cambios' : 'Incluir lista de cambios', 'vista' + (n ^ 1)], fields),
         view('lectura' + n, 6, 'Lectura externa simulada', 'El lector solo ve los campos seleccionados. Puedes retirar esta vista y comprobar qué ocurre en la siguiente consulta.', record,
-          ['Retirar publicación local', 'retirada']),
+          ['Ver campos en JSON', 'json' + n], ['Retirar publicación local', 'retirada']),
+        view('json' + n, 6, 'Campos visibles de R2', 'Esta vista reproduce la selección de la ficha compartida. Las decisiones internas se conservan por separado.', record,
+          ['Ver ficha', 'lectura' + n], ['Retirar publicación local', 'retirada']),
       ];
     }),
     view('retirada', 6, 'La consulta ya no devuelve la entrega', 'Se retiró el acceso simulado. Las dos decisiones siguen disponibles en el historial interno.', [...accepted, ['Consulta', '404 · Sin resultado']],
@@ -259,6 +304,8 @@ function packaging() {
       const request = ['Solicitar ' + next + ' cajas', 'cambio' + pack];
       const resend = ['Reenviar C-104', 'reenvio' + pack];
       const change = ['Cambiar presentación', 'catalogo'];
+      const check = ['Reenviar C-104 original', 'validar' + pack];
+      const replay = ['Reenviar C-104 original', 'conservar' + pack];
       return [
         view('guia' + pack, 3, 'Calcula con la guía de empaque', 'Para 72 rollos necesitas ' + qty + ' cajas. Si la demanda sube a 90, hacen falta ' + next + ' cajas' + (pack === 12 ? ' y sobran seis rollos.' : ' exactas.'),
           [...base, ['72 rollos', qty + ' cajas'], ['90 rollos', next + ' cajas']], ['Revisar cotización C-104', 'cotizacion' + pack], change),
@@ -269,9 +316,12 @@ function packaging() {
           [...order(qty, 1), ['Reenvíos', String(n)]], request, ...(n === 1 ? [['Reenviar otra vez', 'segundo' + pack]] : []))),
         view('cambio' + pack, 6, 'Cambio pendiente de autorización', 'Las ' + qty + ' cajas originales siguen vigentes. La propuesta sube a ' + next + ' cajas, equivalentes a ' + next * pack + ' rollos.', order(qty, 1),
           ['Autorizar ' + next + ' cajas', 'aprobado' + pack], ['Conservar ' + qty + ' cajas', 'rechazado' + pack]),
-        view('rechazado' + pack, 6, 'Se conserva la cantidad original', 'El pedido sigue en su primera revisión. Vuelve a solicitar el ajuste para probar la autorización.', order(qty, 1), request),
+        view('rechazado' + pack, 6, 'Se conserva la cantidad original', 'El pedido sigue en su primera revisión. Vuelve a solicitar el ajuste para probar la autorización.', order(qty, 1), request, replay),
+        view('conservar' + pack, 6, 'El reenvío conserva la revisión 1', 'C-104 ya tiene un pedido. Tras rechazar el aumento se mantienen las ' + qty + ' cajas originales.', order(qty, 1), request),
         view('aprobado' + pack, 7, 'O-104 se actualiza a la revisión 2', 'Se conserva el folio y la presentación ' + ref + '. El pedido ahora cubre ' + next * pack + ' rollos en ' + next + ' cajas.', order(next, 2),
-          ['Probar otra presentación', 'catalogo']),
+          check, ['Probar otra presentación', 'catalogo']),
+        view('validar' + pack, 7, 'El reenvío conserva la revisión 2', 'La cotización original indicaba ' + qty + ' cajas. Reenviarla mantiene el mismo pedido con las ' + next + ' cajas autorizadas. Se conserva la presentación ' + ref + '.', order(next, 2),
+          ['Ver pedido actualizado', 'aprobado' + pack], ['Probar otra presentación', 'catalogo']),
       ];
     }),
   ];
@@ -320,9 +370,9 @@ export const exercises = [
   },
   {
     problem: 'abonos', slug: 'saldoevento', brand: 'SaldoEvento', caption: 'Conciliación · Tres sucursales',
-    title: 'Conciliación de abonos', sheet: 'Encuentro · Puntos por cubrir',
+    title: 'Conciliación de abonos', sheet: 'Encuentro · Conciliación',
     description: 'Detecta una copia en SaldoEvento, decide entre dos sucursales con la misma referencia y compara los saldos después de reenviar un archivo.',
-    limit: 'Puntos sin valor monetario. La lectura del archivo y el reporte son simulados. No se realizan cobros.',
+    limit: 'Puntos sin valor monetario. El CSV es un ejemplo que puedes copiar. No se realizan cobros.',
     question: '¿Qué referencia identifica cada abono y quién confirma las coincidencias dudosas? Podemos ensayar con movimientos ficticios.',
     phases: ['Archivo', 'Importación', 'Revisión', 'Confirmación', 'Cierre', 'Reporte'], views: balances(),
   },

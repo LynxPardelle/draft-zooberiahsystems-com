@@ -77,6 +77,9 @@ const TRACK_FIELDS = ['language', 'platform', 'screenWidth', 'screenHeight', 'ti
 const GENERAL_MESSAGE = 'Hola, ZooBeriah Systems. Me interesa conocer sus servicios de consultoría tecnológica, datos e IA o una solución digital para mi negocio. ¿Podemos conversar sobre mi proyecto?';
 const WHATSAPP_MESSAGES = new Set([
   GENERAL_MESSAGE,
+  ...['DespensaLista', 'CitaTrama', 'TrazaVisita', 'SedePulso', 'AulaTraza', 'SaldoEvento', 'Logs of Change', 'Suite web ZooBeriah']
+    .map(brand => 'Hola, ZooBeriah Systems. Quiero evaluar el flujo de ' + brand +
+      ' con Operaciones y TI. ¿Podemos revisar un ejemplo ficticio?'),
   'Hola, ZooBeriah Systems. Quiero evaluar el flujo de cotización a pedido con Operaciones y TI. ¿Podemos revisar un ejemplo ficticio?',
   'Hola, ZooBeriah Systems. Quiero cotizar una tienda en línea a medida para mi negocio.',
   'Hola, ZooBeriah Systems. Me interesa conversar sobre Zooblog para mi negocio.',
