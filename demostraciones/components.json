@@ -4543,10 +4543,11 @@
           "demoTitle",
           "demoLead",
           "demoLimit",
+          "launchDemos",
           "quickNav"
         ],
         "styles": {
-          "gap": "clamp(8px,1.2vw,20px)"
+          "gap": "clamp(6px, 1vw, 16px)"
         }
       }
     },
@@ -4561,7 +4562,7 @@
           "orderSimulator"
         ],
         "styles": {
-          "rowGap": "16px"
+          "rowGap": "10px"
         }
       }
     },
@@ -4576,7 +4577,8 @@
         ],
         "id": "pedido",
         "styles": {
-          "background": "radial-gradient(ellipse at 76% 55%, #063138 0%, transparent 54%), linear-gradient(125deg, #00171c, #000 62%)"
+          "background": "radial-gradient(ellipse at 76% 55%, #063138 0%, transparent 54%), linear-gradient(125deg, #00171c, #000 62%)",
+          "paddingTop": "clamp(16px, 4vw, 58px)"
         }
       }
     },
@@ -6600,6 +6602,7 @@
         "classes": "zProse ank-gap-4px",
         "components": [
           "sample0Description",
+          "catalogCotiTrama",
           "sample0Link"
         ]
       }
@@ -6682,6 +6685,7 @@
         "classes": "zProse ank-gap-4px",
         "components": [
           "sample1Description",
+          "catalogSurtiRonda",
           "sample1Link"
         ]
       }
@@ -7079,6 +7083,111 @@
         ],
         "id": "main-content",
         "tabindex": -1
+      }
+    },
+    {
+      "id": "launchCotiTrama",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/cotitrama",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.launchCotiTrama"
+    },
+    {
+      "id": "catalogCotiTrama",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/cotitrama",
+        "alt": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "styles": {
+          "textUnderlineOffset": "4px"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.catalogCotiTrama"
+    },
+    {
+      "id": "launchSurtiRonda",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/surtironda",
+        "alt": "",
+        "classes": "zSecondaryAction ank-color-titleColor",
+        "styles": {
+          "minHeight": "44px",
+          "paddingInline": "clamp(9px, 2vw, 18px)",
+          "paddingBlock": "9px",
+          "fontSize": "clamp(0.9rem, 2vw, 1rem)"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.launchSurtiRonda"
+    },
+    {
+      "id": "catalogSurtiRonda",
+      "type": "media",
+      "config": {
+        "tag": "document",
+        "src": "/demostraciones/surtironda",
+        "alt": "",
+        "classes": "zTextLink ank-color-linkColor",
+        "styles": {
+          "textUnderlineOffset": "4px"
+        }
+      },
+      "valueInstructions": "set:config.alt,i18n,page.catalogSurtiRonda"
+    },
+    {
+      "id": "launchNote",
+      "type": "text",
+      "config": {
+        "tag": "p",
+        "classes": "ank-m-0 ank-color-titleColor ank-fontWeight-700",
+        "text": "",
+        "styles": {
+          "fontSize": "0.94rem"
+        }
+      },
+      "valueInstructions": "set:config.text,i18n,page.launchNote"
+    },
+    {
+      "id": "launchLinks",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "classes": "zActions",
+        "components": [
+          "launchCotiTrama",
+          "launchSurtiRonda"
+        ],
+        "styles": {
+          "gap": "8px"
+        }
+      }
+    },
+    {
+      "id": "launchDemos",
+      "type": "container",
+      "config": {
+        "tag": "div",
+        "components": [
+          "launchNote",
+          "launchLinks"
+        ],
+        "classes": "zProse",
+        "styles": {
+          "gap": "8px"
+        }
       }
     }
   ]

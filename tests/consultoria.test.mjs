@@ -6,7 +6,7 @@ const load = (name) => JSON.parse(readFileSync(new URL('../' + name + '.json', i
 const site = load('site-config');
 const allRoutes = new Map(site.routes.map(({ path, pageId }) => [path, pageId]));
 const pages = ['consultoria-b2b', 'integracion-pedidos-erp', 'automatizacion-de-procesos',
-  'aplicaciones-empresariales', 'ia-documental', 'analitica-operativa', 'arquitectura-aws', 'demostraciones'];
+  'aplicaciones-empresariales', 'ia-documental', 'analitica-operativa', 'arquitectura-aws', 'demostraciones', 'cotitrama', 'surtironda'];
 const pageComponents = (page) => load(page + '/components').components;
 const labels = (page) => load(page + '/i18n/es').dictionary.page;
 const index = (page) => new Map(pageComponents(page).map(entry => [entry.id, entry]));
@@ -20,6 +20,7 @@ test('Each consultation is reachable and has one explicit, consent-tracked evalu
   for (const { pageId } of site.routes) {
     for (const component of pageComponents(pageId)) {
       const href = component.config?.href;
+      if (component.type === 'media' && component.config.tag === 'document') incoming.add(allRoutes.get(component.config.src));
       if (href?.startsWith('/')) incoming.add(allRoutes.get(href.split('#')[0]));
     }
   }
