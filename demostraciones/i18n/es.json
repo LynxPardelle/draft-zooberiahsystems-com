@@ -249,7 +249,12 @@
       "demoBack": "Explorar consultoría para distribuidoras",
       "endTitle": "¿Qué cambiaría en tu operación?",
       "endLead": "Podemos repetir el caso con las reglas de tu empresa. Basta describir qué área autoriza, cómo se identifica un pedido y qué recibe almacén. Usa un ejemplo ficticio, sin compartir documentos ni accesos.",
-      "evaluateFlow": "Evaluar el flujo con Operaciones y TI"
+      "evaluateFlow": "Evaluar el flujo con Operaciones y TI",
+      "launchCotiTrama": "CotiTrama ↗",
+      "catalogCotiTrama": "Abrir CotiTrama en otra pestaña ↗",
+      "launchSurtiRonda": "SurtiRonda ↗",
+      "catalogSurtiRonda": "Abrir SurtiRonda en otra pestaña ↗",
+      "launchNote": "Demos completas · Nueva pestaña"
     }
   }
 }
